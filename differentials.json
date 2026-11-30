@@ -2,15 +2,15 @@
   "season": "2026/27",
   "data_gameweek": 12,
   "next_gameweek": 13,
-  "generated_at_utc": "2026-11-30T08:48:17.282212+00:00",
+  "generated_at_utc": "2026-11-30T22:44:37.931816+00:00",
   "picks": [
     {
       "name": "Barcola",
       "team": "Liverpool",
       "position": "Midfielder",
-      "ownership": 4.5,
+      "ownership": 4.4,
       "prediction": 5.140908,
-      "differential_score": 4.91,
+      "differential_score": 4.915,
       "price": 8.1,
       "form": 3.2,
       "fixture": {
@@ -19,23 +19,6 @@
         "is_home": true,
         "kickoff": "2026-12-02T19:30:00",
         "match_id": "26-27-prem-liverpool-vs-sunderland"
-      }
-    },
-    {
-      "name": "Gibbs-White",
-      "team": "Nott'm Forest",
-      "position": "Midfielder",
-      "ownership": 9.7,
-      "prediction": 5.294941,
-      "differential_score": 4.781,
-      "price": 7.8,
-      "form": 5.5,
-      "fixture": {
-        "home": "Hull City",
-        "away": "Nott'm Forest",
-        "is_home": false,
-        "kickoff": "2026-12-02T19:30:00",
-        "match_id": "26-27-prem-hull-city-vs-nottingham-forest"
       }
     },
     {
@@ -56,14 +39,31 @@
       }
     },
     {
+      "name": "Kudus",
+      "team": "Spurs",
+      "position": "Midfielder",
+      "ownership": 2.2,
+      "prediction": 4.396127,
+      "differential_score": 4.299,
+      "price": 6.6,
+      "form": 2.3,
+      "fixture": {
+        "home": "Spurs",
+        "away": "Fulham",
+        "is_home": true,
+        "kickoff": "2026-12-03T20:00:00",
+        "match_id": "26-27-prem-tottenham-hotspur-vs-fulham"
+      }
+    },
+    {
       "name": "Murillo",
       "team": "Nott'm Forest",
       "position": "Defender",
-      "ownership": 1.9,
+      "ownership": 2.0,
       "prediction": 4.38085,
-      "differential_score": 4.298,
+      "differential_score": 4.293,
       "price": 5.5,
-      "form": 2.5,
+      "form": 2.3,
       "fixture": {
         "home": "Hull City",
         "away": "Nott'm Forest",
@@ -73,20 +73,20 @@
       }
     },
     {
-      "name": "Kudus",
-      "team": "Spurs",
-      "position": "Midfielder",
-      "ownership": 2.3,
-      "prediction": 4.396127,
-      "differential_score": 4.295,
-      "price": 6.6,
-      "form": 3.5,
+      "name": "Strand Larsen",
+      "team": "Crystal Palace",
+      "position": "Forward",
+      "ownership": 0.5,
+      "prediction": 4.301796,
+      "differential_score": 4.28,
+      "price": 5.9,
+      "form": 6.0,
       "fixture": {
-        "home": "Spurs",
-        "away": "Fulham",
-        "is_home": true,
-        "kickoff": "2026-12-03T20:00:00",
-        "match_id": "26-27-prem-tottenham-hotspur-vs-fulham"
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "is_home": false,
+        "kickoff": "2026-12-02T19:30:00",
+        "match_id": "26-27-prem-chelsea-vs-crystal-palace"
       }
     }
   ]
