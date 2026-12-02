@@ -1,92 +1,92 @@
 {
   "season": "2026/27",
-  "data_gameweek": 12,
-  "next_gameweek": 13,
-  "generated_at_utc": "2026-12-01T16:14:10.694427+00:00",
+  "data_gameweek": 13,
+  "next_gameweek": 14,
+  "generated_at_utc": "2026-12-02T15:20:25.768582+00:00",
   "picks": [
+    {
+      "name": "Thomas-Asante",
+      "team": "Coventry City",
+      "position": "Forward",
+      "ownership": 0.8,
+      "prediction": 4.377957,
+      "differential_score": 4.343,
+      "price": 5.0,
+      "form": 4.8,
+      "fixture": {
+        "home": "Man Utd",
+        "away": "Coventry City",
+        "is_home": false,
+        "kickoff": "2026-12-05T15:00:00",
+        "match_id": "26-27-prem-manchester-united-vs-coventry-city"
+      }
+    },
     {
       "name": "Barcola",
       "team": "Liverpool",
       "position": "Midfielder",
       "ownership": 4.3,
-      "prediction": 5.140908,
-      "differential_score": 4.92,
+      "prediction": 4.431252,
+      "differential_score": 4.241,
       "price": 8.1,
-      "form": 3.2,
-      "fixture": {
-        "home": "Liverpool",
-        "away": "Sunderland",
-        "is_home": true,
-        "kickoff": "2026-12-02T19:30:00",
-        "match_id": "26-27-prem-liverpool-vs-sunderland"
-      }
-    },
-    {
-      "name": "Araujo",
-      "team": "Liverpool",
-      "position": "Defender",
-      "ownership": 5.4,
-      "prediction": 4.831241,
-      "differential_score": 4.57,
-      "price": 5.5,
-      "form": 4.5,
-      "fixture": {
-        "home": "Liverpool",
-        "away": "Sunderland",
-        "is_home": true,
-        "kickoff": "2026-12-02T19:30:00",
-        "match_id": "26-27-prem-liverpool-vs-sunderland"
-      }
-    },
-    {
-      "name": "Kudus",
-      "team": "Spurs",
-      "position": "Midfielder",
-      "ownership": 2.1,
-      "prediction": 4.396127,
-      "differential_score": 4.304,
-      "price": 6.6,
-      "form": 2.3,
-      "fixture": {
-        "home": "Spurs",
-        "away": "Fulham",
-        "is_home": true,
-        "kickoff": "2026-12-03T20:00:00",
-        "match_id": "26-27-prem-tottenham-hotspur-vs-fulham"
-      }
-    },
-    {
-      "name": "Murillo",
-      "team": "Nott'm Forest",
-      "position": "Defender",
-      "ownership": 2.0,
-      "prediction": 4.38085,
-      "differential_score": 4.293,
-      "price": 5.5,
-      "form": 2.3,
-      "fixture": {
-        "home": "Hull City",
-        "away": "Nott'm Forest",
-        "is_home": false,
-        "kickoff": "2026-12-02T19:30:00",
-        "match_id": "26-27-prem-hull-city-vs-nottingham-forest"
-      }
-    },
-    {
-      "name": "Strand Larsen",
-      "team": "Crystal Palace",
-      "position": "Forward",
-      "ownership": 0.5,
-      "prediction": 4.301796,
-      "differential_score": 4.28,
-      "price": 5.9,
-      "form": 6.0,
+      "form": 3.0,
       "fixture": {
         "home": "Chelsea",
-        "away": "Crystal Palace",
+        "away": "Liverpool",
         "is_home": false,
-        "kickoff": "2026-12-02T19:30:00",
-        "match_id": "26-27-prem-chelsea-vs-crystal-palace"
+        "kickoff": "2026-12-05T12:30:00",
+        "match_id": "26-27-prem-chelsea-vs-liverpool"
+      }
+    },
+    {
+      "name": "Manzambi",
+      "team": "Aston Villa",
+      "position": "Midfielder",
+      "ownership": 9.1,
+      "prediction": 4.589219,
+      "differential_score": 4.172,
+      "price": 6.2,
+      "form": 3.0,
+      "fixture": {
+        "home": "Aston Villa",
+        "away": "Crystal Palace",
+        "is_home": true,
+        "kickoff": "2026-12-05T15:00:00",
+        "match_id": "26-27-prem-aston-villa-vs-crystal-palace"
+      }
+    },
+    {
+      "name": "Belloumi",
+      "team": "Hull City",
+      "position": "Midfielder",
+      "ownership": 8.8,
+      "prediction": 4.524717,
+      "differential_score": 4.127,
+      "price": 5.2,
+      "form": 2.5,
+      "fixture": {
+        "home": "Bournemouth",
+        "away": "Hull City",
+        "is_home": false,
+        "kickoff": "2026-12-05T15:00:00",
+        "match_id": "26-27-prem-afc-bournemouth-vs-hull-city"
+      }
+    },
+    {
+      "name": "Silva",
+      "team": "Bournemouth",
+      "position": "Defender",
+      "ownership": 4.5,
+      "prediction": 4.260952,
+      "differential_score": 4.069,
+      "price": 5.1,
+      "form": 3.8,
+      "fixture": {
+        "home": "Bournemouth",
+        "away": "Hull City",
+        "is_home": true,
+        "kickoff": "2026-12-05T15:00:00",
+        "match_id": "26-27-prem-afc-bournemouth-vs-hull-city"
       }
     }
   ]

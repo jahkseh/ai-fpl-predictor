@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "gameweek_count": 6,
+  "gameweek_count": 7,
   "gameweeks": [
     {
       "gameweek": 8,
@@ -30821,6 +30821,6148 @@
               "prediction": 0.017423,
               "prediction_p10": 0.012016,
               "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Gunter",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "Souza",
+              "prediction": 0.012701,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.012701,
+              "confidence": "high",
+              "expected_minutes": 0.429172
+            },
+            {
+              "rank": 67,
+              "name": "Olusesi",
+              "prediction": 0.011774,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.011774,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 68,
+              "name": "Rowswell",
+              "prediction": 0.008195,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.008195,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 69,
+              "name": "Moore",
+              "prediction": 0.006336,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.006336,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 70,
+              "name": "Byfield",
+              "prediction": 0.003451,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.003451,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameweek": 14,
+      "prediction_scope": "full_player_pool",
+      "players_expected": 675,
+      "predictions": [
+        {
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Manzambi",
+              "prediction": 4.589219,
+              "prediction_p10": 0.582143,
+              "prediction_p90": 9.125833,
+              "confidence": "low",
+              "expected_minutes": 34.815562
+            },
+            {
+              "rank": 2,
+              "name": "N.Jackson",
+              "prediction": 3.933251,
+              "prediction_p10": 0.635227,
+              "prediction_p90": 8.0,
+              "confidence": "low",
+              "expected_minutes": 26.3039
+            },
+            {
+              "rank": 3,
+              "name": "Strand Larsen",
+              "prediction": 3.303499,
+              "prediction_p10": 0.436607,
+              "prediction_p90": 8.252273,
+              "confidence": "low",
+              "expected_minutes": 60.490194
+            },
+            {
+              "rank": 4,
+              "name": "Gomes",
+              "prediction": 3.19531,
+              "prediction_p10": 0.33,
+              "prediction_p90": 6.551282,
+              "confidence": "low",
+              "expected_minutes": 36.694217
+            },
+            {
+              "rank": 5,
+              "name": "Goretzka",
+              "prediction": 2.981025,
+              "prediction_p10": 0.218182,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 23.368746
+            },
+            {
+              "rank": 6,
+              "name": "McGinn",
+              "prediction": 2.666881,
+              "prediction_p10": 0.152747,
+              "prediction_p90": 6.193636,
+              "confidence": "low",
+              "expected_minutes": 44.796668
+            },
+            {
+              "rank": 7,
+              "name": "Alysson",
+              "prediction": 2.532704,
+              "prediction_p10": 0.180303,
+              "prediction_p90": 5.803333,
+              "confidence": "low",
+              "expected_minutes": 37.869475
+            },
+            {
+              "rank": 8,
+              "name": "Buendía",
+              "prediction": 2.53011,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.666667,
+              "confidence": "low",
+              "expected_minutes": 41.625691
+            },
+            {
+              "rank": 9,
+              "name": "Mitchell",
+              "prediction": 2.515115,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.008333,
+              "confidence": "low",
+              "expected_minutes": 64.840588
+            },
+            {
+              "rank": 10,
+              "name": "Khalaili",
+              "prediction": 2.495628,
+              "prediction_p10": 0.247222,
+              "prediction_p90": 5.188636,
+              "confidence": "low",
+              "expected_minutes": 50.600058
+            },
+            {
+              "rank": 11,
+              "name": "Mbaye",
+              "prediction": 2.454939,
+              "prediction_p10": 0.4,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 23.89217
+            },
+            {
+              "rank": 12,
+              "name": "Suzuki",
+              "prediction": 2.42381,
+              "prediction_p10": 0.05625,
+              "prediction_p90": 5.810526,
+              "confidence": "low",
+              "expected_minutes": 61.265602
+            },
+            {
+              "rank": 13,
+              "name": "Yeremy",
+              "prediction": 2.413946,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.909848,
+              "confidence": "low",
+              "expected_minutes": 36.167174
+            },
+            {
+              "rank": 14,
+              "name": "Kamada",
+              "prediction": 2.347352,
+              "prediction_p10": 0.285714,
+              "prediction_p90": 4.9,
+              "confidence": "low",
+              "expected_minutes": 49.381643
+            },
+            {
+              "rank": 15,
+              "name": "Pau",
+              "prediction": 2.346966,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.759615,
+              "confidence": "low",
+              "expected_minutes": 50.891713
+            },
+            {
+              "rank": 16,
+              "name": "Osorio",
+              "prediction": 2.332352,
+              "prediction_p10": 0.076923,
+              "prediction_p90": 5.645455,
+              "confidence": "low",
+              "expected_minutes": 17.157119
+            },
+            {
+              "rank": 17,
+              "name": "Wharton",
+              "prediction": 2.304366,
+              "prediction_p10": 0.095263,
+              "prediction_p90": 5.346667,
+              "confidence": "low",
+              "expected_minutes": 58.468246
+            },
+            {
+              "rank": 18,
+              "name": "Kamara",
+              "prediction": 2.199052,
+              "prediction_p10": 0.11,
+              "prediction_p90": 5.183636,
+              "confidence": "low",
+              "expected_minutes": 60.103148
+            },
+            {
+              "rank": 19,
+              "name": "Richards",
+              "prediction": 2.162252,
+              "prediction_p10": 0.083333,
+              "prediction_p90": 4.808889,
+              "confidence": "low",
+              "expected_minutes": 56.85305
+            },
+            {
+              "rank": 20,
+              "name": "Timber",
+              "prediction": 2.107875,
+              "prediction_p10": 0.058824,
+              "prediction_p90": 5.258333,
+              "confidence": "low",
+              "expected_minutes": 52.954827
+            },
+            {
+              "rank": 21,
+              "name": "Henderson",
+              "prediction": 2.049541,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.75,
+              "confidence": "low",
+              "expected_minutes": 51.403654
+            },
+            {
+              "rank": 22,
+              "name": "McNeil",
+              "prediction": 2.037376,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.0875,
+              "confidence": "low",
+              "expected_minutes": 49.373291
+            },
+            {
+              "rank": 23,
+              "name": "Wan-Bissaka",
+              "prediction": 2.031795,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.655921,
+              "confidence": "low",
+              "expected_minutes": 50.80609
+            },
+            {
+              "rank": 24,
+              "name": "Harwood-Bellis",
+              "prediction": 2.030876,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.459091,
+              "confidence": "low",
+              "expected_minutes": 38.115145
+            },
+            {
+              "rank": 25,
+              "name": "Maatsen",
+              "prediction": 1.977815,
+              "prediction_p10": 0.052941,
+              "prediction_p90": 5.1325,
+              "confidence": "low",
+              "expected_minutes": 35.248053
+            },
+            {
+              "rank": 26,
+              "name": "Disasi",
+              "prediction": 1.882833,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.9375,
+              "confidence": "low",
+              "expected_minutes": 41.527853
+            },
+            {
+              "rank": 27,
+              "name": "Lindelöf",
+              "prediction": 1.791355,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.007692,
+              "confidence": "low",
+              "expected_minutes": 30.717601
+            },
+            {
+              "rank": 28,
+              "name": "Madjo",
+              "prediction": 1.770389,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.401667,
+              "confidence": "medium",
+              "expected_minutes": 21.05823
+            },
+            {
+              "rank": 29,
+              "name": "Guessand",
+              "prediction": 1.598308,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.0,
+              "confidence": "medium",
+              "expected_minutes": 66.820556
+            },
+            {
+              "rank": 30,
+              "name": "Lerma",
+              "prediction": 1.302966,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.580952,
+              "confidence": "medium",
+              "expected_minutes": 37.600547
+            },
+            {
+              "rank": 31,
+              "name": "Gozo",
+              "prediction": 1.274254,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.336364,
+              "confidence": "medium",
+              "expected_minutes": 9.023199
+            },
+            {
+              "rank": 32,
+              "name": "Canvot",
+              "prediction": 1.243894,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.775,
+              "confidence": "low",
+              "expected_minutes": 37.070032
+            },
+            {
+              "rank": 33,
+              "name": "Cash",
+              "prediction": 1.208543,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.316923,
+              "confidence": "medium",
+              "expected_minutes": 50.900171
+            },
+            {
+              "rank": 34,
+              "name": "Mingueza",
+              "prediction": 1.18955,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.614286,
+              "confidence": "medium",
+              "expected_minutes": 19.837462
+            },
+            {
+              "rank": 35,
+              "name": "Nketiah",
+              "prediction": 1.125719,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.91,
+              "confidence": "medium",
+              "expected_minutes": 21.636687
+            },
+            {
+              "rank": 36,
+              "name": "Barkley",
+              "prediction": 0.969788,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.595,
+              "confidence": "medium",
+              "expected_minutes": 27.95256
+            },
+            {
+              "rank": 37,
+              "name": "Mateta",
+              "prediction": 0.943007,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.758333,
+              "confidence": "medium",
+              "expected_minutes": 10.482958
+            },
+            {
+              "rank": 38,
+              "name": "Garnacho",
+              "prediction": 0.92602,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.707778,
+              "confidence": "medium",
+              "expected_minutes": 2.735833
+            },
+            {
+              "rank": 39,
+              "name": "Benitez",
+              "prediction": 0.704393,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.225,
+              "confidence": "medium",
+              "expected_minutes": 16.813681
+            },
+            {
+              "rank": 40,
+              "name": "Ruggeri",
+              "prediction": 0.632471,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.274026,
+              "confidence": "medium",
+              "expected_minutes": 13.50329
+            },
+            {
+              "rank": 41,
+              "name": "Hughes",
+              "prediction": 0.600112,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.606667,
+              "confidence": "high",
+              "expected_minutes": 8.263638
+            },
+            {
+              "rank": 42,
+              "name": "Sarr",
+              "prediction": 0.593262,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.47094,
+              "confidence": "medium",
+              "expected_minutes": 7.317107
+            },
+            {
+              "rank": 43,
+              "name": "Bailey",
+              "prediction": 0.467093,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.52924,
+              "confidence": "high",
+              "expected_minutes": 3.909561
+            },
+            {
+              "rank": 44,
+              "name": "Watkins",
+              "prediction": 0.460654,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.9,
+              "confidence": "medium",
+              "expected_minutes": 2.985388
+            },
+            {
+              "rank": 45,
+              "name": "Ahanor",
+              "prediction": 0.454897,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.626136,
+              "confidence": "medium",
+              "expected_minutes": 15.925007
+            },
+            {
+              "rank": 46,
+              "name": "Mings",
+              "prediction": 0.401277,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.336364,
+              "confidence": "high",
+              "expected_minutes": 8.955756
+            },
+            {
+              "rank": 47,
+              "name": "Abraham",
+              "prediction": 0.36809,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.093583,
+              "confidence": "high",
+              "expected_minutes": 7.894551
+            },
+            {
+              "rank": 48,
+              "name": "Digne",
+              "prediction": 0.326862,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 3.07629
+            },
+            {
+              "rank": 49,
+              "name": "Chilwell",
+              "prediction": 0.30916,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.091818,
+              "confidence": "high",
+              "expected_minutes": 10.094221
+            },
+            {
+              "rank": 50,
+              "name": "M.Bizot",
+              "prediction": 0.283813,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.011111,
+              "confidence": "high",
+              "expected_minutes": 2.752519
+            },
+            {
+              "rank": 51,
+              "name": "George Hemmings",
+              "prediction": 0.248643,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.75,
+              "confidence": "high",
+              "expected_minutes": 3.027967
+            },
+            {
+              "rank": 52,
+              "name": "Esse",
+              "prediction": 0.229882,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.67,
+              "confidence": "high",
+              "expected_minutes": 0.528526
+            },
+            {
+              "rank": 53,
+              "name": "Devenny",
+              "prediction": 0.223412,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.671429,
+              "confidence": "high",
+              "expected_minutes": 0.429172
+            },
+            {
+              "rank": 54,
+              "name": "Chadi Riad",
+              "prediction": 0.217195,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.603636,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 55,
+              "name": "Tomiyasu",
+              "prediction": 0.214496,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.6,
+              "confidence": "high",
+              "expected_minutes": 0.71178
+            },
+            {
+              "rank": 56,
+              "name": "J.Rak-Sakyi",
+              "prediction": 0.201658,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.557143,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 57,
+              "name": "Drakes-Thomas",
+              "prediction": 0.160508,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.430159,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 58,
+              "name": "A.García",
+              "prediction": 0.155831,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.579386,
+              "confidence": "high",
+              "expected_minutes": 0.588943
+            },
+            {
+              "rank": 59,
+              "name": "Bogarde",
+              "prediction": 0.132342,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.428571,
+              "confidence": "high",
+              "expected_minutes": 0.053744
+            },
+            {
+              "rank": 60,
+              "name": "Iling Jr",
+              "prediction": 0.131508,
+              "prediction_p10": 0.086095,
+              "prediction_p90": 0.190572,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 61,
+              "name": "M.França",
+              "prediction": 0.11096,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.290476,
+              "confidence": "high",
+              "expected_minutes": 1.933373
+            },
+            {
+              "rank": 62,
+              "name": "Onana",
+              "prediction": 0.098565,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.303333,
+              "confidence": "high",
+              "expected_minutes": 0.04
+            },
+            {
+              "rank": 63,
+              "name": "Nedeljkovic",
+              "prediction": 0.09555,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.252273,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "Doucouré",
+              "prediction": 0.066926,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.252273,
+              "confidence": "high",
+              "expected_minutes": 0.42874
+            },
+            {
+              "rank": 65,
+              "name": "Uche",
+              "prediction": 0.055529,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.125,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "Lynch",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Cissé",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 68,
+              "name": "Cardines",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 69,
+              "name": "Sosa",
+              "prediction": 0.017727,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.017727,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 70,
+              "name": "Rowe",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 71,
+              "name": "Wright",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 72,
+              "name": "Burrowes",
+              "prediction": 0.010276,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.010276,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 73,
+              "name": "Matthews",
+              "prediction": 0.004034,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.004034,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Hull City",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Tavernier",
+              "prediction": 4.530917,
+              "prediction_p10": 0.580556,
+              "prediction_p90": 9.539161,
+              "confidence": "low",
+              "expected_minutes": 52.787274
+            },
+            {
+              "rank": 2,
+              "name": "Belloumi",
+              "prediction": 4.524717,
+              "prediction_p10": 0.906417,
+              "prediction_p90": 8.696528,
+              "confidence": "low",
+              "expected_minutes": 51.65729
+            },
+            {
+              "rank": 3,
+              "name": "Silva",
+              "prediction": 4.260952,
+              "prediction_p10": 0.425714,
+              "prediction_p90": 8.5125,
+              "confidence": "low",
+              "expected_minutes": 61.265602
+            },
+            {
+              "rank": 4,
+              "name": "Rayan",
+              "prediction": 3.75033,
+              "prediction_p10": 0.5,
+              "prediction_p90": 8.333333,
+              "confidence": "low",
+              "expected_minutes": 57.859934
+            },
+            {
+              "rank": 5,
+              "name": "Evanilson",
+              "prediction": 3.648671,
+              "prediction_p10": 0.696667,
+              "prediction_p90": 7.860317,
+              "confidence": "low",
+              "expected_minutes": 64.102877
+            },
+            {
+              "rank": 6,
+              "name": "McBurnie",
+              "prediction": 3.530002,
+              "prediction_p10": 0.5,
+              "prediction_p90": 8.009091,
+              "confidence": "low",
+              "expected_minutes": 60.847491
+            },
+            {
+              "rank": 7,
+              "name": "Gourna-Douath",
+              "prediction": 3.420882,
+              "prediction_p10": 0.166667,
+              "prediction_p90": 7.507143,
+              "confidence": "low",
+              "expected_minutes": 44.840825
+            },
+            {
+              "rank": 8,
+              "name": "Slater",
+              "prediction": 3.418582,
+              "prediction_p10": 0.285714,
+              "prediction_p90": 8.215079,
+              "confidence": "low",
+              "expected_minutes": 41.486815
+            },
+            {
+              "rank": 9,
+              "name": "Tzolakis",
+              "prediction": 3.391228,
+              "prediction_p10": 0.198182,
+              "prediction_p90": 7.947059,
+              "confidence": "low",
+              "expected_minutes": 61.265602
+            },
+            {
+              "rank": 10,
+              "name": "Truffert",
+              "prediction": 3.069631,
+              "prediction_p10": 0.272727,
+              "prediction_p90": 7.166667,
+              "confidence": "low",
+              "expected_minutes": 53.956786
+            },
+            {
+              "rank": 11,
+              "name": "Thomas",
+              "prediction": 2.93998,
+              "prediction_p10": 0.333333,
+              "prediction_p90": 6.666667,
+              "confidence": "low",
+              "expected_minutes": 58.062312
+            },
+            {
+              "rank": 12,
+              "name": "Kluivert",
+              "prediction": 2.904801,
+              "prediction_p10": 0.375,
+              "prediction_p90": 7.1325,
+              "confidence": "low",
+              "expected_minutes": 38.632553
+            },
+            {
+              "rank": 13,
+              "name": "Stroud",
+              "prediction": 2.746425,
+              "prediction_p10": 0.198182,
+              "prediction_p90": 6.380357,
+              "confidence": "low",
+              "expected_minutes": 37.937704
+            },
+            {
+              "rank": 14,
+              "name": "Hill",
+              "prediction": 2.650364,
+              "prediction_p10": 0.186932,
+              "prediction_p90": 6.278788,
+              "confidence": "low",
+              "expected_minutes": 43.205595
+            },
+            {
+              "rank": 15,
+              "name": "Scott",
+              "prediction": 2.309742,
+              "prediction_p10": 0.164286,
+              "prediction_p90": 5.616346,
+              "confidence": "low",
+              "expected_minutes": 54.82983
+            },
+            {
+              "rank": 16,
+              "name": "Petrović",
+              "prediction": 2.183098,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.783333,
+              "confidence": "low",
+              "expected_minutes": 56.033948
+            },
+            {
+              "rank": 17,
+              "name": "Crooks",
+              "prediction": 2.170754,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.862338,
+              "confidence": "low",
+              "expected_minutes": 32.565904
+            },
+            {
+              "rank": 18,
+              "name": "Ajayi",
+              "prediction": 2.055435,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.009091,
+              "confidence": "low",
+              "expected_minutes": 61.786855
+            },
+            {
+              "rank": 19,
+              "name": "Kroupi.Jr",
+              "prediction": 2.03171,
+              "prediction_p10": 0.125,
+              "prediction_p90": 4.717857,
+              "confidence": "low",
+              "expected_minutes": 43.970001
+            },
+            {
+              "rank": 20,
+              "name": "Mendy",
+              "prediction": 2.026931,
+              "prediction_p10": 0.141071,
+              "prediction_p90": 4.840909,
+              "confidence": "low",
+              "expected_minutes": 40.10276
+            },
+            {
+              "rank": 21,
+              "name": "Cho",
+              "prediction": 2.020533,
+              "prediction_p10": 0.111111,
+              "prediction_p90": 4.74026,
+              "confidence": "low",
+              "expected_minutes": 18.235884
+            },
+            {
+              "rank": 22,
+              "name": "Christie",
+              "prediction": 2.010458,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.838889,
+              "confidence": "low",
+              "expected_minutes": 21.198945
+            },
+            {
+              "rank": 23,
+              "name": "Coyle",
+              "prediction": 1.875904,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.5,
+              "confidence": "low",
+              "expected_minutes": 25.091655
+            },
+            {
+              "rank": 24,
+              "name": "Smith",
+              "prediction": 1.857939,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 46.736574
+            },
+            {
+              "rank": 25,
+              "name": "Adams",
+              "prediction": 1.648797,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.303333,
+              "confidence": "low",
+              "expected_minutes": 47.388916
+            },
+            {
+              "rank": 26,
+              "name": "Rodríguez",
+              "prediction": 1.513203,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.8375,
+              "confidence": "medium",
+              "expected_minutes": 8.769729
+            },
+            {
+              "rank": 27,
+              "name": "Norton-Cuffy",
+              "prediction": 1.499674,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.142857,
+              "confidence": "medium",
+              "expected_minutes": 28.356497
+            },
+            {
+              "rank": 28,
+              "name": "Cook",
+              "prediction": 1.197949,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.8875,
+              "confidence": "medium",
+              "expected_minutes": 16.455504
+            },
+            {
+              "rank": 29,
+              "name": "Ansah",
+              "prediction": 1.106454,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.833333,
+              "confidence": "medium",
+              "expected_minutes": 6.537662
+            },
+            {
+              "rank": 30,
+              "name": "Adli",
+              "prediction": 1.085979,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 3.609602
+            },
+            {
+              "rank": 31,
+              "name": "Vaz",
+              "prediction": 1.030109,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.009091,
+              "confidence": "medium",
+              "expected_minutes": 2.032309
+            },
+            {
+              "rank": 32,
+              "name": "Egan",
+              "prediction": 1.029602,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.229221,
+              "confidence": "medium",
+              "expected_minutes": 37.741891
+            },
+            {
+              "rank": 33,
+              "name": "Mouzakitis",
+              "prediction": 1.0166,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.9,
+              "confidence": "medium",
+              "expected_minutes": 18.760199
+            },
+            {
+              "rank": 34,
+              "name": "Iroegbunam",
+              "prediction": 1.003126,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.138182,
+              "confidence": "medium",
+              "expected_minutes": 8.709329
+            },
+            {
+              "rank": 35,
+              "name": "Morita",
+              "prediction": 0.968778,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.7,
+              "confidence": "medium",
+              "expected_minutes": 1.669688
+            },
+            {
+              "rank": 36,
+              "name": "Diakité",
+              "prediction": 0.932233,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.375,
+              "confidence": "medium",
+              "expected_minutes": 16.608589
+            },
+            {
+              "rank": 37,
+              "name": "Brooks",
+              "prediction": 0.902325,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.3375,
+              "confidence": "medium",
+              "expected_minutes": 24.1855
+            },
+            {
+              "rank": 38,
+              "name": "Hjertø-Dahl",
+              "prediction": 0.886095,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.601538,
+              "confidence": "medium",
+              "expected_minutes": 18.157132
+            },
+            {
+              "rank": 39,
+              "name": "Giles",
+              "prediction": 0.789377,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.086111,
+              "confidence": "medium",
+              "expected_minutes": 44.904554
+            },
+            {
+              "rank": 40,
+              "name": "Gannon-Doak",
+              "prediction": 0.778974,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.857143,
+              "confidence": "high",
+              "expected_minutes": 9.137275
+            },
+            {
+              "rank": 41,
+              "name": "Herrington",
+              "prediction": 0.721125,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.285714,
+              "confidence": "medium",
+              "expected_minutes": 16.478249
+            },
+            {
+              "rank": 42,
+              "name": "Gelhardt",
+              "prediction": 0.683243,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.0,
+              "confidence": "high",
+              "expected_minutes": 8.596977
+            },
+            {
+              "rank": 43,
+              "name": "Enes Ünal",
+              "prediction": 0.522284,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.626136,
+              "confidence": "high",
+              "expected_minutes": 0.147172
+            },
+            {
+              "rank": 44,
+              "name": "Dowell",
+              "prediction": 0.333274,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.062917,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 45,
+              "name": "Jebbison",
+              "prediction": 0.115239,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.402857,
+              "confidence": "high",
+              "expected_minutes": 2.161361
+            },
+            {
+              "rank": 46,
+              "name": "Milosavljević",
+              "prediction": 0.109659,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.402857,
+              "confidence": "high",
+              "expected_minutes": 1.13861
+            },
+            {
+              "rank": 47,
+              "name": "Tóth.A",
+              "prediction": 0.102247,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.428571,
+              "confidence": "high",
+              "expected_minutes": 0.244524
+            },
+            {
+              "rank": 48,
+              "name": "Butland",
+              "prediction": 0.099565,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.333333,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 49,
+              "name": "Millar",
+              "prediction": 0.091279,
+              "prediction_p10": 0.064015,
+              "prediction_p90": 0.11947,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 50,
+              "name": "Kamara",
+              "prediction": 0.091279,
+              "prediction_p10": 0.064015,
+              "prediction_p90": 0.11947,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 51,
+              "name": "Akintola",
+              "prediction": 0.091279,
+              "prediction_p10": 0.064015,
+              "prediction_p90": 0.11947,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 52,
+              "name": "Sanchez",
+              "prediction": 0.091085,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.333333,
+              "confidence": "high",
+              "expected_minutes": 0.194014
+            },
+            {
+              "rank": 53,
+              "name": "J.Araujo",
+              "prediction": 0.089458,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.222222,
+              "confidence": "high",
+              "expected_minutes": 0.161643
+            },
+            {
+              "rank": 54,
+              "name": "Gyabi",
+              "prediction": 0.070763,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.214286,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 55,
+              "name": "Targett",
+              "prediction": 0.052016,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.181818,
+              "confidence": "high",
+              "expected_minutes": 0.415382
+            },
+            {
+              "rank": 56,
+              "name": "Zambrano",
+              "prediction": 0.04895,
+              "prediction_p10": 0.037404,
+              "prediction_p90": 0.061081,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 57,
+              "name": "Di Gregorio",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 58,
+              "name": "Matazo",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 59,
+              "name": "Destan",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 60,
+              "name": "Soler",
+              "prediction": 0.035532,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.035532,
+              "confidence": "high",
+              "expected_minutes": 7.160078
+            },
+            {
+              "rank": 61,
+              "name": "Ömür",
+              "prediction": 0.023432,
+              "prediction_p10": 0.012618,
+              "prediction_p90": 0.035347,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 62,
+              "name": "Forster",
+              "prediction": 0.02033,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.02033,
+              "confidence": "high",
+              "expected_minutes": 0.086533
+            },
+            {
+              "rank": 63,
+              "name": "Cartwright",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "Lo-Tutala",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Jacob",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "McCarthy",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Dennis",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 68,
+              "name": "Phillips",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 69,
+              "name": "Hughes",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 70,
+              "name": "McNair",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 71,
+              "name": "Burstow",
+              "prediction": 0.001744,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.001744,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 72,
+              "name": "Drameh",
+              "prediction": 0.000761,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.000761,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Brentford",
+          "away": "Man City",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Haaland",
+              "prediction": 5.100762,
+              "prediction_p10": 1.0,
+              "prediction_p90": 9.44026,
+              "confidence": "low",
+              "expected_minutes": 82.862955
+            },
+            {
+              "rank": 2,
+              "name": "Doku",
+              "prediction": 3.584063,
+              "prediction_p10": 0.465455,
+              "prediction_p90": 8.134286,
+              "confidence": "low",
+              "expected_minutes": 46.013382
+            },
+            {
+              "rank": 3,
+              "name": "Kelleher",
+              "prediction": 3.339859,
+              "prediction_p10": 0.2,
+              "prediction_p90": 7.009091,
+              "confidence": "low",
+              "expected_minutes": 58.975057
+            },
+            {
+              "rank": 4,
+              "name": "O.Dango",
+              "prediction": 3.217207,
+              "prediction_p10": 0.537949,
+              "prediction_p90": 6.78,
+              "confidence": "low",
+              "expected_minutes": 38.475793
+            },
+            {
+              "rank": 5,
+              "name": "Ndiaye",
+              "prediction": 3.141879,
+              "prediction_p10": 0.4,
+              "prediction_p90": 6.589286,
+              "confidence": "low",
+              "expected_minutes": 54.113769
+            },
+            {
+              "rank": 6,
+              "name": "Ajer",
+              "prediction": 3.068072,
+              "prediction_p10": 0.2,
+              "prediction_p90": 7.56,
+              "confidence": "low",
+              "expected_minutes": 64.988713
+            },
+            {
+              "rank": 7,
+              "name": "Anthony",
+              "prediction": 2.790693,
+              "prediction_p10": 0.362987,
+              "prediction_p90": 6.078322,
+              "confidence": "low",
+              "expected_minutes": 54.297906
+            },
+            {
+              "rank": 8,
+              "name": "Guéhi",
+              "prediction": 2.780136,
+              "prediction_p10": 0.25,
+              "prediction_p90": 6.314583,
+              "confidence": "low",
+              "expected_minutes": 59.53336
+            },
+            {
+              "rank": 9,
+              "name": "Anderson",
+              "prediction": 2.774034,
+              "prediction_p10": 0.328571,
+              "prediction_p90": 6.554545,
+              "confidence": "low",
+              "expected_minutes": 56.962174
+            },
+            {
+              "rank": 10,
+              "name": "Cherki",
+              "prediction": 2.761445,
+              "prediction_p10": 0.090909,
+              "prediction_p90": 5.833333,
+              "confidence": "low",
+              "expected_minutes": 17.660567
+            },
+            {
+              "rank": 11,
+              "name": "Lewis-Potter",
+              "prediction": 2.609098,
+              "prediction_p10": 0.33125,
+              "prediction_p90": 6.333333,
+              "confidence": "low",
+              "expected_minutes": 58.389322
+            },
+            {
+              "rank": 12,
+              "name": "Kayode",
+              "prediction": 2.596745,
+              "prediction_p10": 0.185417,
+              "prediction_p90": 6.183333,
+              "confidence": "low",
+              "expected_minutes": 44.668697
+            },
+            {
+              "rank": 13,
+              "name": "M.Sangaré",
+              "prediction": 2.547403,
+              "prediction_p10": 0.152747,
+              "prediction_p90": 5.6875,
+              "confidence": "low",
+              "expected_minutes": 22.477298
+            },
+            {
+              "rank": 14,
+              "name": "Van den Berg",
+              "prediction": 2.480957,
+              "prediction_p10": 0.099091,
+              "prediction_p90": 5.619231,
+              "confidence": "low",
+              "expected_minutes": 50.957823
+            },
+            {
+              "rank": 15,
+              "name": "Damsgaard",
+              "prediction": 2.455482,
+              "prediction_p10": 0.33,
+              "prediction_p90": 5.12,
+              "confidence": "low",
+              "expected_minutes": 48.93264
+            },
+            {
+              "rank": 16,
+              "name": "Bouaddi",
+              "prediction": 2.445406,
+              "prediction_p10": 0.285714,
+              "prediction_p90": 5.861429,
+              "confidence": "low",
+              "expected_minutes": 53.948189
+            },
+            {
+              "rank": 17,
+              "name": "Donnarumma",
+              "prediction": 2.433648,
+              "prediction_p10": 0.166667,
+              "prediction_p90": 5.69375,
+              "confidence": "low",
+              "expected_minutes": 44.468279
+            },
+            {
+              "rank": 18,
+              "name": "Wilson",
+              "prediction": 2.426243,
+              "prediction_p10": 0.362987,
+              "prediction_p90": 5.84,
+              "confidence": "low",
+              "expected_minutes": 37.807641
+            },
+            {
+              "rank": 19,
+              "name": "Enzo",
+              "prediction": 2.323714,
+              "prediction_p10": 0.083333,
+              "prediction_p90": 5.611429,
+              "confidence": "low",
+              "expected_minutes": 29.433614
+            },
+            {
+              "rank": 20,
+              "name": "Schade",
+              "prediction": 2.240247,
+              "prediction_p10": 0.076374,
+              "prediction_p90": 6.18,
+              "confidence": "low",
+              "expected_minutes": 25.441731
+            },
+            {
+              "rank": 21,
+              "name": "Janelt",
+              "prediction": 2.228143,
+              "prediction_p10": 0.216667,
+              "prediction_p90": 5.241026,
+              "confidence": "low",
+              "expected_minutes": 64.764858
+            },
+            {
+              "rank": 22,
+              "name": "O'Reilly",
+              "prediction": 2.213346,
+              "prediction_p10": 0.211039,
+              "prediction_p90": 5.5,
+              "confidence": "low",
+              "expected_minutes": 39.225884
+            },
+            {
+              "rank": 23,
+              "name": "Foden",
+              "prediction": 2.130247,
+              "prediction_p10": 0.22,
+              "prediction_p90": 5.285714,
+              "confidence": "low",
+              "expected_minutes": 35.494346
+            },
+            {
+              "rank": 24,
+              "name": "Yarmoliuk",
+              "prediction": 2.074621,
+              "prediction_p10": 0.11,
+              "prediction_p90": 5.781818,
+              "confidence": "low",
+              "expected_minutes": 32.280723
+            },
+            {
+              "rank": 25,
+              "name": "Gvardiol",
+              "prediction": 1.964426,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.947059,
+              "confidence": "low",
+              "expected_minutes": 41.666024
+            },
+            {
+              "rank": 26,
+              "name": "Khusanov",
+              "prediction": 1.889493,
+              "prediction_p10": 0.090152,
+              "prediction_p90": 4.52,
+              "confidence": "low",
+              "expected_minutes": 24.526903
+            },
+            {
+              "rank": 27,
+              "name": "Rúben",
+              "prediction": 1.821025,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.871429,
+              "confidence": "low",
+              "expected_minutes": 33.843581
+            },
+            {
+              "rank": 28,
+              "name": "Matheus N.",
+              "prediction": 1.762388,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 50.241846
+            },
+            {
+              "rank": 29,
+              "name": "Jensen",
+              "prediction": 1.636759,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.168182,
+              "confidence": "low",
+              "expected_minutes": 35.207246
+            },
+            {
+              "rank": 30,
+              "name": "Allan",
+              "prediction": 1.543294,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.879167,
+              "confidence": "medium",
+              "expected_minutes": 5.99804
+            },
+            {
+              "rank": 31,
+              "name": "Diouf",
+              "prediction": 1.417938,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.5,
+              "confidence": "medium",
+              "expected_minutes": 36.916452
+            },
+            {
+              "rank": 32,
+              "name": "Kovačić",
+              "prediction": 1.183741,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.088333,
+              "confidence": "medium",
+              "expected_minutes": 26.066649
+            },
+            {
+              "rank": 33,
+              "name": "Carvalho",
+              "prediction": 1.153458,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 8.413695
+            },
+            {
+              "rank": 34,
+              "name": "Schuster",
+              "prediction": 1.083834,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 7.373609
+            },
+            {
+              "rank": 35,
+              "name": "Rodrigo",
+              "prediction": 1.058135,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 36,
+              "name": "Thiago",
+              "prediction": 0.762402,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.287143,
+              "confidence": "medium",
+              "expected_minutes": 6.494542
+            },
+            {
+              "rank": 37,
+              "name": "Semenyo",
+              "prediction": 0.714206,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.357143,
+              "confidence": "medium",
+              "expected_minutes": 21.114372
+            },
+            {
+              "rank": 38,
+              "name": "Collins",
+              "prediction": 0.68218,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.0,
+              "confidence": "medium",
+              "expected_minutes": 10.862194
+            },
+            {
+              "rank": 39,
+              "name": "Aït-Nouri",
+              "prediction": 0.575109,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.546465,
+              "confidence": "high",
+              "expected_minutes": 2.624327
+            },
+            {
+              "rank": 40,
+              "name": "Lewis",
+              "prediction": 0.279413,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.714286,
+              "confidence": "high",
+              "expected_minutes": 1.190589
+            },
+            {
+              "rank": 41,
+              "name": "Reijnders",
+              "prediction": 0.238727,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.572619,
+              "confidence": "high",
+              "expected_minutes": 3.082279
+            },
+            {
+              "rank": 42,
+              "name": "Hickey",
+              "prediction": 0.218612,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.707778,
+              "confidence": "high",
+              "expected_minutes": 4.605383
+            },
+            {
+              "rank": 43,
+              "name": "Milambo",
+              "prediction": 0.18405,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.574286,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 44,
+              "name": "McAidoo",
+              "prediction": 0.169927,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.5,
+              "confidence": "high",
+              "expected_minutes": 3.022372
+            },
+            {
+              "rank": 45,
+              "name": "Mukasa",
+              "prediction": 0.134499,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.444444,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 46,
+              "name": "Henry",
+              "prediction": 0.096887,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.375,
+              "confidence": "high",
+              "expected_minutes": 0.592595
+            },
+            {
+              "rank": 47,
+              "name": "Alleyne",
+              "prediction": 0.088702,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.142857,
+              "confidence": "high",
+              "expected_minutes": 0.417216
+            },
+            {
+              "rank": 48,
+              "name": "Monga",
+              "prediction": 0.08702,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.166667,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 49,
+              "name": "Rulli",
+              "prediction": 0.083168,
+              "prediction_p10": 0.053201,
+              "prediction_p90": 0.115361,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 50,
+              "name": "Echeverri",
+              "prediction": 0.070564,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.2,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 51,
+              "name": "Bettinelli",
+              "prediction": 0.04895,
+              "prediction_p10": 0.037404,
+              "prediction_p90": 0.061081,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 52,
+              "name": "Samba",
+              "prediction": 0.04895,
+              "prediction_p10": 0.037404,
+              "prediction_p90": 0.061081,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 53,
+              "name": "Phillips",
+              "prediction": 0.038629,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.038629,
+              "confidence": "high",
+              "expected_minutes": 0.072081
+            },
+            {
+              "rank": 54,
+              "name": "Valdimarsson",
+              "prediction": 0.029683,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.029683,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 55,
+              "name": "Dasilva",
+              "prediction": 0.028727,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.028727,
+              "confidence": "high",
+              "expected_minutes": 0.945784
+            },
+            {
+              "rank": 56,
+              "name": "Fredrick",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 57,
+              "name": "Balcombe",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 58,
+              "name": "Braithwaite",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 59,
+              "name": "Vitor Reis",
+              "prediction": 0.008025,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.008025,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 60,
+              "name": "Ji-soo",
+              "prediction": 0.00428,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.00428,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 61,
+              "name": "Furo",
+              "prediction": 0.004124,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.004124,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 62,
+              "name": "Nunes",
+              "prediction": 0.0,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.0,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Palmer",
+              "prediction": 4.485349,
+              "prediction_p10": 0.625,
+              "prediction_p90": 9.94,
+              "confidence": "low",
+              "expected_minutes": 62.373937
+            },
+            {
+              "rank": 2,
+              "name": "Barcola",
+              "prediction": 4.431252,
+              "prediction_p10": 0.624038,
+              "prediction_p90": 9.160684,
+              "confidence": "low",
+              "expected_minutes": 35.387625
+            },
+            {
+              "rank": 3,
+              "name": "Wirtz",
+              "prediction": 4.28065,
+              "prediction_p10": 0.8,
+              "prediction_p90": 8.878409,
+              "confidence": "low",
+              "expected_minutes": 58.523943
+            },
+            {
+              "rank": 4,
+              "name": "Isak",
+              "prediction": 4.145657,
+              "prediction_p10": 0.642208,
+              "prediction_p90": 8.18,
+              "confidence": "low",
+              "expected_minutes": 36.340922
+            },
+            {
+              "rank": 5,
+              "name": "Szoboszlai",
+              "prediction": 3.754152,
+              "prediction_p10": 0.913889,
+              "prediction_p90": 7.511538,
+              "confidence": "low",
+              "expected_minutes": 56.272652
+            },
+            {
+              "rank": 6,
+              "name": "Rogers",
+              "prediction": 3.731006,
+              "prediction_p10": 0.663636,
+              "prediction_p90": 8.088571,
+              "confidence": "low",
+              "expected_minutes": 61.345667
+            },
+            {
+              "rank": 7,
+              "name": "Emegha",
+              "prediction": 3.651498,
+              "prediction_p10": 0.360606,
+              "prediction_p90": 7.278788,
+              "confidence": "low",
+              "expected_minutes": 48.449495
+            },
+            {
+              "rank": 8,
+              "name": "Jacquet",
+              "prediction": 3.411519,
+              "prediction_p10": 0.33125,
+              "prediction_p90": 7.43,
+              "confidence": "low",
+              "expected_minutes": 53.336468
+            },
+            {
+              "rank": 9,
+              "name": "Virgil",
+              "prediction": 3.365315,
+              "prediction_p10": 0.3,
+              "prediction_p90": 7.192208,
+              "confidence": "low",
+              "expected_minutes": 77.706832
+            },
+            {
+              "rank": 10,
+              "name": "Ngumoha",
+              "prediction": 3.026542,
+              "prediction_p10": 0.398462,
+              "prediction_p90": 6.805714,
+              "confidence": "low",
+              "expected_minutes": 26.60166
+            },
+            {
+              "rank": 11,
+              "name": "Lacroix",
+              "prediction": 2.906255,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.375,
+              "confidence": "low",
+              "expected_minutes": 28.536275
+            },
+            {
+              "rank": 12,
+              "name": "Martinez",
+              "prediction": 2.892442,
+              "prediction_p10": 0.141905,
+              "prediction_p90": 6.139773,
+              "confidence": "low",
+              "expected_minutes": 75.376841
+            },
+            {
+              "rank": 13,
+              "name": "Araujo",
+              "prediction": 2.769431,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.458333,
+              "confidence": "low",
+              "expected_minutes": 24.548763
+            },
+            {
+              "rank": 14,
+              "name": "Neto",
+              "prediction": 2.660761,
+              "prediction_p10": 0.0,
+              "prediction_p90": 7.188636,
+              "confidence": "low",
+              "expected_minutes": 56.269066
+            },
+            {
+              "rank": 15,
+              "name": "A.Becker",
+              "prediction": 2.642041,
+              "prediction_p10": 0.3975,
+              "prediction_p90": 5.69,
+              "confidence": "low",
+              "expected_minutes": 47.707814
+            },
+            {
+              "rank": 16,
+              "name": "Munoz",
+              "prediction": 2.638009,
+              "prediction_p10": 0.25,
+              "prediction_p90": 6.502632,
+              "confidence": "low",
+              "expected_minutes": 39.299032
+            },
+            {
+              "rank": 17,
+              "name": "Lavia",
+              "prediction": 2.41498,
+              "prediction_p10": 0.111111,
+              "prediction_p90": 5.857143,
+              "confidence": "low",
+              "expected_minutes": 58.639604
+            },
+            {
+              "rank": 18,
+              "name": "Kerkez",
+              "prediction": 2.402772,
+              "prediction_p10": 0.141071,
+              "prediction_p90": 5.701429,
+              "confidence": "low",
+              "expected_minutes": 57.567987
+            },
+            {
+              "rank": 19,
+              "name": "Mac Allister",
+              "prediction": 2.342866,
+              "prediction_p10": 0.25,
+              "prediction_p90": 5.45,
+              "confidence": "low",
+              "expected_minutes": 67.67692
+            },
+            {
+              "rank": 20,
+              "name": "Estêvão",
+              "prediction": 2.180687,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.077564,
+              "confidence": "low",
+              "expected_minutes": 22.63905
+            },
+            {
+              "rank": 21,
+              "name": "Acheampong",
+              "prediction": 2.048062,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.17,
+              "confidence": "low",
+              "expected_minutes": 48.48364
+            },
+            {
+              "rank": 22,
+              "name": "Caicedo",
+              "prediction": 2.009317,
+              "prediction_p10": 0.069231,
+              "prediction_p90": 4.834615,
+              "confidence": "low",
+              "expected_minutes": 17.294395
+            },
+            {
+              "rank": 23,
+              "name": "Chavarria",
+              "prediction": 1.98535,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.777778,
+              "confidence": "low",
+              "expected_minutes": 37.551595
+            },
+            {
+              "rank": 24,
+              "name": "Henderson",
+              "prediction": 1.974017,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.671429,
+              "confidence": "low",
+              "expected_minutes": 51.428832
+            },
+            {
+              "rank": 25,
+              "name": "Quenda",
+              "prediction": 1.690579,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.91,
+              "confidence": "medium",
+              "expected_minutes": 19.91783
+            },
+            {
+              "rank": 26,
+              "name": "Nyoni",
+              "prediction": 1.603929,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.758333,
+              "confidence": "medium",
+              "expected_minutes": 27.759119
+            },
+            {
+              "rank": 27,
+              "name": "Colwill",
+              "prediction": 1.563945,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.454545,
+              "confidence": "low",
+              "expected_minutes": 35.27632
+            },
+            {
+              "rank": 28,
+              "name": "Palestra",
+              "prediction": 1.553112,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.168182,
+              "confidence": "medium",
+              "expected_minutes": 16.441539
+            },
+            {
+              "rank": 29,
+              "name": "Frimpong",
+              "prediction": 1.525909,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.8875,
+              "confidence": "medium",
+              "expected_minutes": 43.624542
+            },
+            {
+              "rank": 30,
+              "name": "Fofana",
+              "prediction": 1.428762,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.835714,
+              "confidence": "medium",
+              "expected_minutes": 25.914251
+            },
+            {
+              "rank": 31,
+              "name": "Koumas",
+              "prediction": 1.294665,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.3,
+              "confidence": "medium",
+              "expected_minutes": 11.191632
+            },
+            {
+              "rank": 32,
+              "name": "Gusto",
+              "prediction": 1.147682,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.617483,
+              "confidence": "medium",
+              "expected_minutes": 14.521003
+            },
+            {
+              "rank": 33,
+              "name": "João Pedro",
+              "prediction": 1.059703,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.435714,
+              "confidence": "medium",
+              "expected_minutes": 12.352208
+            },
+            {
+              "rank": 34,
+              "name": "Welbeck",
+              "prediction": 1.054946,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.557143,
+              "confidence": "medium",
+              "expected_minutes": 26.00761
+            },
+            {
+              "rank": 35,
+              "name": "Penders",
+              "prediction": 1.040896,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.739161,
+              "confidence": "medium",
+              "expected_minutes": 10.553705
+            },
+            {
+              "rank": 36,
+              "name": "C.Jones",
+              "prediction": 1.034026,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.435714,
+              "confidence": "medium",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 37,
+              "name": "Hato",
+              "prediction": 0.943844,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.8,
+              "confidence": "medium",
+              "expected_minutes": 2.721807
+            },
+            {
+              "rank": 38,
+              "name": "Barco",
+              "prediction": 0.900057,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.516667,
+              "confidence": "medium",
+              "expected_minutes": 12.648983
+            },
+            {
+              "rank": 39,
+              "name": "Gomez",
+              "prediction": 0.855764,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.233333,
+              "confidence": "medium",
+              "expected_minutes": 26.777514
+            },
+            {
+              "rank": 40,
+              "name": "Elliott",
+              "prediction": 0.592609,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.78,
+              "confidence": "high",
+              "expected_minutes": 0.389759
+            },
+            {
+              "rank": 41,
+              "name": "Ekitiké",
+              "prediction": 0.550682,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.603636,
+              "confidence": "medium",
+              "expected_minutes": 0.056889
+            },
+            {
+              "rank": 42,
+              "name": "Chalobah",
+              "prediction": 0.53902,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.445714,
+              "confidence": "high",
+              "expected_minutes": 9.696761
+            },
+            {
+              "rank": 43,
+              "name": "Sánchez",
+              "prediction": 0.526074,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.0,
+              "confidence": "high",
+              "expected_minutes": 0.176244
+            },
+            {
+              "rank": 44,
+              "name": "Gittens",
+              "prediction": 0.491036,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.5,
+              "confidence": "high",
+              "expected_minutes": 0.009917
+            },
+            {
+              "rank": 45,
+              "name": "Gakpo",
+              "prediction": 0.477085,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.310256,
+              "confidence": "high",
+              "expected_minutes": 19.597876
+            },
+            {
+              "rank": 46,
+              "name": "Tsimikas",
+              "prediction": 0.447973,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.37013,
+              "confidence": "high",
+              "expected_minutes": 3.217679
+            },
+            {
+              "rank": 47,
+              "name": "Gravenberch",
+              "prediction": 0.378187,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.202222,
+              "confidence": "high",
+              "expected_minutes": 8.468202
+            },
+            {
+              "rank": 48,
+              "name": "McConnell",
+              "prediction": 0.312806,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.66875,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 49,
+              "name": "James",
+              "prediction": 0.283903,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.89,
+              "confidence": "high",
+              "expected_minutes": 16.319563
+            },
+            {
+              "rank": 50,
+              "name": "Mamardashvili",
+              "prediction": 0.279257,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.925,
+              "confidence": "high",
+              "expected_minutes": 0.53238
+            },
+            {
+              "rank": 51,
+              "name": "Jörgensen",
+              "prediction": 0.201915,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.617483,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 52,
+              "name": "Chiesa",
+              "prediction": 0.196903,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.545455,
+              "confidence": "high",
+              "expected_minutes": 1.599418
+            },
+            {
+              "rank": 53,
+              "name": "Bradley",
+              "prediction": 0.150767,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.5,
+              "confidence": "high",
+              "expected_minutes": 0.001867
+            },
+            {
+              "rank": 54,
+              "name": "Nicoll-Jazuli",
+              "prediction": 0.149677,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.445455,
+              "confidence": "high",
+              "expected_minutes": 2.537673
+            },
+            {
+              "rank": 55,
+              "name": "D.Essugo",
+              "prediction": 0.117157,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.458654,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 56,
+              "name": "Woodman",
+              "prediction": 0.110098,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.110098,
+              "confidence": "high",
+              "expected_minutes": 0.003359
+            },
+            {
+              "rank": 57,
+              "name": "B.Badiashile",
+              "prediction": 0.106773,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.314583,
+              "confidence": "high",
+              "expected_minutes": 3.161751
+            },
+            {
+              "rank": 58,
+              "name": "Marc Guiu",
+              "prediction": 0.091622,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.333333,
+              "confidence": "high",
+              "expected_minutes": 0.019621
+            },
+            {
+              "rank": 59,
+              "name": "Bajcetic",
+              "prediction": 0.091279,
+              "prediction_p10": 0.064015,
+              "prediction_p90": 0.11947,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 60,
+              "name": "M.Sarr",
+              "prediction": 0.083731,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.25,
+              "confidence": "high",
+              "expected_minutes": 1.539453
+            },
+            {
+              "rank": 61,
+              "name": "Endo",
+              "prediction": 0.069917,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.287143,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 62,
+              "name": "Anselmino",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 63,
+              "name": "Pecsi",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "Davies",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Ramsay",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "Sharman-Lowe",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Subuloye",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 68,
+              "name": "Lucky",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 69,
+              "name": "Leoni",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 70,
+              "name": "Mheuka",
+              "prediction": 0.009635,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.009635,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 71,
+              "name": "Danns",
+              "prediction": 0.005759,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.005759,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 72,
+              "name": "Jaros",
+              "prediction": 0.000783,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.000783,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Everton",
+          "away": "Fulham",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Dewsbury-Hall",
+              "prediction": 3.89071,
+              "prediction_p10": 0.466667,
+              "prediction_p90": 8.701429,
+              "confidence": "low",
+              "expected_minutes": 70.192016
+            },
+            {
+              "rank": 2,
+              "name": "Barry",
+              "prediction": 3.622796,
+              "prediction_p10": 0.328571,
+              "prediction_p90": 7.871429,
+              "confidence": "low",
+              "expected_minutes": 50.045158
+            },
+            {
+              "rank": 3,
+              "name": "Muniz",
+              "prediction": 3.206466,
+              "prediction_p10": 0.747222,
+              "prediction_p90": 6.888889,
+              "confidence": "low",
+              "expected_minutes": 54.073498
+            },
+            {
+              "rank": 4,
+              "name": "Affengruber",
+              "prediction": 3.078864,
+              "prediction_p10": 0.070536,
+              "prediction_p90": 7.009091,
+              "confidence": "low",
+              "expected_minutes": 61.265602
+            },
+            {
+              "rank": 5,
+              "name": "Hackney",
+              "prediction": 2.844073,
+              "prediction_p10": 0.069231,
+              "prediction_p90": 6.45,
+              "confidence": "low",
+              "expected_minutes": 39.002422
+            },
+            {
+              "rank": 6,
+              "name": "Grealish",
+              "prediction": 2.810121,
+              "prediction_p10": 0.373864,
+              "prediction_p90": 6.722857,
+              "confidence": "low",
+              "expected_minutes": 62.409234
+            },
+            {
+              "rank": 7,
+              "name": "Branthwaite",
+              "prediction": 2.724608,
+              "prediction_p10": 0.069231,
+              "prediction_p90": 6.105385,
+              "confidence": "low",
+              "expected_minutes": 52.478511
+            },
+            {
+              "rank": 8,
+              "name": "King",
+              "prediction": 2.67237,
+              "prediction_p10": 0.270455,
+              "prediction_p90": 6.8875,
+              "confidence": "low",
+              "expected_minutes": 49.184169
+            },
+            {
+              "rank": 9,
+              "name": "Iwobi",
+              "prediction": 2.546868,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.258333,
+              "confidence": "low",
+              "expected_minutes": 47.168695
+            },
+            {
+              "rank": 10,
+              "name": "Charles",
+              "prediction": 2.540081,
+              "prediction_p10": 0.075,
+              "prediction_p90": 5.68,
+              "confidence": "low",
+              "expected_minutes": 60.559152
+            },
+            {
+              "rank": 11,
+              "name": "Garner",
+              "prediction": 2.482323,
+              "prediction_p10": 0.141071,
+              "prediction_p90": 5.708947,
+              "confidence": "low",
+              "expected_minutes": 52.898058
+            },
+            {
+              "rank": 12,
+              "name": "Keane",
+              "prediction": 2.482295,
+              "prediction_p10": 0.142857,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 37.331114
+            },
+            {
+              "rank": 13,
+              "name": "Johnson",
+              "prediction": 2.409455,
+              "prediction_p10": 0.110526,
+              "prediction_p90": 5.6,
+              "confidence": "low",
+              "expected_minutes": 40.387829
+            },
+            {
+              "rank": 14,
+              "name": "Tarkowski",
+              "prediction": 2.364337,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 19.747783
+            },
+            {
+              "rank": 15,
+              "name": "Mykolenko",
+              "prediction": 2.360263,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.101111,
+              "confidence": "low",
+              "expected_minutes": 47.832721
+            },
+            {
+              "rank": 16,
+              "name": "Gonzalo",
+              "prediction": 2.352221,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.572619,
+              "confidence": "low",
+              "expected_minutes": 29.389182
+            },
+            {
+              "rank": 17,
+              "name": "Pickford",
+              "prediction": 2.290553,
+              "prediction_p10": 0.076923,
+              "prediction_p90": 5.838889,
+              "confidence": "low",
+              "expected_minutes": 82.739844
+            },
+            {
+              "rank": 18,
+              "name": "Leno",
+              "prediction": 2.280854,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.875,
+              "confidence": "low",
+              "expected_minutes": 59.369825
+            },
+            {
+              "rank": 19,
+              "name": "O'Brien",
+              "prediction": 2.278927,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 43.984496
+            },
+            {
+              "rank": 20,
+              "name": "George",
+              "prediction": 2.059442,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.35,
+              "confidence": "low",
+              "expected_minutes": 15.659094
+            },
+            {
+              "rank": 21,
+              "name": "Bobb",
+              "prediction": 1.985056,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.918182,
+              "confidence": "low",
+              "expected_minutes": 32.507257
+            },
+            {
+              "rank": 22,
+              "name": "Sessegnon",
+              "prediction": 1.884069,
+              "prediction_p10": 0.075897,
+              "prediction_p90": 4.435714,
+              "confidence": "low",
+              "expected_minutes": 40.141664
+            },
+            {
+              "rank": 23,
+              "name": "Bassey",
+              "prediction": 1.864446,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.205,
+              "confidence": "low",
+              "expected_minutes": 76.219966
+            },
+            {
+              "rank": 24,
+              "name": "Larsson",
+              "prediction": 1.791497,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.6,
+              "confidence": "low",
+              "expected_minutes": 33.993465
+            },
+            {
+              "rank": 25,
+              "name": "Armstrong",
+              "prediction": 1.785101,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.717857,
+              "confidence": "low",
+              "expected_minutes": 28.831298
+            },
+            {
+              "rank": 26,
+              "name": "Palacios",
+              "prediction": 1.707224,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.231222,
+              "confidence": "medium",
+              "expected_minutes": 20.550756
+            },
+            {
+              "rank": 27,
+              "name": "Berge",
+              "prediction": 1.705586,
+              "prediction_p10": 0.124265,
+              "prediction_p90": 4.0,
+              "confidence": "medium",
+              "expected_minutes": 49.591704
+            },
+            {
+              "rank": 28,
+              "name": "Tete",
+              "prediction": 1.494442,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.694505,
+              "confidence": "medium",
+              "expected_minutes": 54.713713
+            },
+            {
+              "rank": 29,
+              "name": "Dibling",
+              "prediction": 1.171917,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.17,
+              "confidence": "medium",
+              "expected_minutes": 27.001281
+            },
+            {
+              "rank": 30,
+              "name": "Maitland-Niles",
+              "prediction": 1.14482,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.902308,
+              "confidence": "medium",
+              "expected_minutes": 4.545875
+            },
+            {
+              "rank": 31,
+              "name": "Röhl",
+              "prediction": 1.128938,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 20.367269
+            },
+            {
+              "rank": 32,
+              "name": "Castagne",
+              "prediction": 0.976717,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.364286,
+              "confidence": "medium",
+              "expected_minutes": 40.023616
+            },
+            {
+              "rank": 33,
+              "name": "Robinson",
+              "prediction": 0.97158,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.728571,
+              "confidence": "medium",
+              "expected_minutes": 39.110667
+            },
+            {
+              "rank": 34,
+              "name": "Cairney",
+              "prediction": 0.905208,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.890909,
+              "confidence": "medium",
+              "expected_minutes": 9.615843
+            },
+            {
+              "rank": 35,
+              "name": "Beto",
+              "prediction": 0.684928,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.333333,
+              "confidence": "medium",
+              "expected_minutes": 7.537193
+            },
+            {
+              "rank": 36,
+              "name": "Nørgaard",
+              "prediction": 0.684748,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.546465,
+              "confidence": "high",
+              "expected_minutes": 13.524416
+            },
+            {
+              "rank": 37,
+              "name": "Alcaraz",
+              "prediction": 0.567104,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.2,
+              "confidence": "high",
+              "expected_minutes": 10.762863
+            },
+            {
+              "rank": 38,
+              "name": "Ángel",
+              "prediction": 0.39943,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.900909,
+              "confidence": "high",
+              "expected_minutes": 0.59354
+            },
+            {
+              "rank": 39,
+              "name": "Smith Rowe",
+              "prediction": 0.336965,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.925,
+              "confidence": "high",
+              "expected_minutes": 8.605619
+            },
+            {
+              "rank": 40,
+              "name": "Reed",
+              "prediction": 0.298142,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.706723,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 41,
+              "name": "Andersen",
+              "prediction": 0.296479,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.090909,
+              "confidence": "high",
+              "expected_minutes": 10.537524
+            },
+            {
+              "rank": 42,
+              "name": "Travers",
+              "prediction": 0.263398,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.835714,
+              "confidence": "high",
+              "expected_minutes": 6.324244
+            },
+            {
+              "rank": 43,
+              "name": "Kevin",
+              "prediction": 0.254404,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.721429,
+              "confidence": "high",
+              "expected_minutes": 3.548432
+            },
+            {
+              "rank": 44,
+              "name": "J.Cuenca",
+              "prediction": 0.21185,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.808889,
+              "confidence": "high",
+              "expected_minutes": 1.38025
+            },
+            {
+              "rank": 45,
+              "name": "Kusi-Asare",
+              "prediction": 0.122461,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.384615,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 46,
+              "name": "Patterson",
+              "prediction": 0.073647,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.25,
+              "confidence": "high",
+              "expected_minutes": 0.132559
+            },
+            {
+              "rank": 47,
+              "name": "Graham",
+              "prediction": 0.062819,
+              "prediction_p10": 0.046547,
+              "prediction_p90": 0.080416,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 48,
+              "name": "Zepa",
+              "prediction": 0.04895,
+              "prediction_p10": 0.037404,
+              "prediction_p90": 0.061081,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 49,
+              "name": "Lecomte",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 50,
+              "name": "McNally",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 51,
+              "name": "De Fougerolles",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 52,
+              "name": "Kaiser",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 53,
+              "name": "Aznou",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 54,
+              "name": "King",
+              "prediction": 0.002997,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.002997,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Leeds",
+          "away": "Ipswich Town",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Muharemović",
+              "prediction": 4.22904,
+              "prediction_p10": 0.450758,
+              "prediction_p90": 8.875,
+              "confidence": "low",
+              "expected_minutes": 61.265602
+            },
+            {
+              "rank": 2,
+              "name": "Enciso",
+              "prediction": 3.716187,
+              "prediction_p10": 1.076923,
+              "prediction_p90": 7.82,
+              "confidence": "low",
+              "expected_minutes": 77.122807
+            },
+            {
+              "rank": 3,
+              "name": "Calvert-Lewin",
+              "prediction": 3.515497,
+              "prediction_p10": 0.580556,
+              "prediction_p90": 7.666667,
+              "confidence": "low",
+              "expected_minutes": 53.865547
+            },
+            {
+              "rank": 4,
+              "name": "Elvedi",
+              "prediction": 3.464689,
+              "prediction_p10": 0.1325,
+              "prediction_p90": 8.217857,
+              "confidence": "low",
+              "expected_minutes": 52.96368
+            },
+            {
+              "rank": 5,
+              "name": "Emersonn",
+              "prediction": 3.443339,
+              "prediction_p10": 0.360606,
+              "prediction_p90": 7.0,
+              "confidence": "low",
+              "expected_minutes": 51.519678
+            },
+            {
+              "rank": 6,
+              "name": "Ouattara",
+              "prediction": 3.332584,
+              "prediction_p10": 0.451948,
+              "prediction_p90": 7.642727,
+              "confidence": "low",
+              "expected_minutes": 54.084255
+            },
+            {
+              "rank": 7,
+              "name": "Bogle",
+              "prediction": 3.239668,
+              "prediction_p10": 0.3975,
+              "prediction_p90": 7.380357,
+              "confidence": "low",
+              "expected_minutes": 56.098657
+            },
+            {
+              "rank": 8,
+              "name": "Longstaff",
+              "prediction": 3.206973,
+              "prediction_p10": 0.4,
+              "prediction_p90": 7.216364,
+              "confidence": "low",
+              "expected_minutes": 36.77085
+            },
+            {
+              "rank": 9,
+              "name": "Flemming",
+              "prediction": 2.884666,
+              "prediction_p10": 0.370833,
+              "prediction_p90": 7.23,
+              "confidence": "low",
+              "expected_minutes": 43.049769
+            },
+            {
+              "rank": 10,
+              "name": "Okafor",
+              "prediction": 2.816293,
+              "prediction_p10": 0.610989,
+              "prediction_p90": 6.6025,
+              "confidence": "low",
+              "expected_minutes": 41.557247
+            },
+            {
+              "rank": 11,
+              "name": "O'Shea",
+              "prediction": 2.775366,
+              "prediction_p10": 0.265,
+              "prediction_p90": 6.236264,
+              "confidence": "low",
+              "expected_minutes": 88.704329
+            },
+            {
+              "rank": 12,
+              "name": "Davis",
+              "prediction": 2.678385,
+              "prediction_p10": 0.2,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 64.039994
+            },
+            {
+              "rank": 13,
+              "name": "Aaronson",
+              "prediction": 2.628825,
+              "prediction_p10": 0.221429,
+              "prediction_p90": 6.2,
+              "confidence": "low",
+              "expected_minutes": 22.014696
+            },
+            {
+              "rank": 14,
+              "name": "Ampadu",
+              "prediction": 2.613483,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 60.628467
+            },
+            {
+              "rank": 15,
+              "name": "Trafford",
+              "prediction": 2.545418,
+              "prediction_p10": 0.138571,
+              "prediction_p90": 5.705,
+              "confidence": "low",
+              "expected_minutes": 50.09971
+            },
+            {
+              "rank": 16,
+              "name": "Clarke",
+              "prediction": 2.537939,
+              "prediction_p10": 0.25,
+              "prediction_p90": 5.8875,
+              "confidence": "low",
+              "expected_minutes": 56.287549
+            },
+            {
+              "rank": 17,
+              "name": "Stach",
+              "prediction": 2.52598,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.736364,
+              "confidence": "low",
+              "expected_minutes": 39.006163
+            },
+            {
+              "rank": 18,
+              "name": "Gudmundsson",
+              "prediction": 2.446492,
+              "prediction_p10": 0.1,
+              "prediction_p90": 6.064052,
+              "confidence": "low",
+              "expected_minutes": 63.583388
+            },
+            {
+              "rank": 19,
+              "name": "Palacios",
+              "prediction": 2.420889,
+              "prediction_p10": 0.064286,
+              "prediction_p90": 5.505556,
+              "confidence": "low",
+              "expected_minutes": 46.18226
+            },
+            {
+              "rank": 20,
+              "name": "Diop",
+              "prediction": 2.346599,
+              "prediction_p10": 0.125,
+              "prediction_p90": 5.9,
+              "confidence": "low",
+              "expected_minutes": 65.43319
+            },
+            {
+              "rank": 21,
+              "name": "Lukić",
+              "prediction": 2.329409,
+              "prediction_p10": 0.375,
+              "prediction_p90": 4.93375,
+              "confidence": "low",
+              "expected_minutes": 75.211169
+            },
+            {
+              "rank": 22,
+              "name": "Fatawu",
+              "prediction": 2.249174,
+              "prediction_p10": 0.293077,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 58.287731
+            },
+            {
+              "rank": 23,
+              "name": "Walton",
+              "prediction": 2.235333,
+              "prediction_p10": 0.108333,
+              "prediction_p90": 5.175,
+              "confidence": "low",
+              "expected_minutes": 78.836445
+            },
+            {
+              "rank": 24,
+              "name": "Tanaka",
+              "prediction": 2.062936,
+              "prediction_p10": 0.066667,
+              "prediction_p90": 4.836667,
+              "confidence": "low",
+              "expected_minutes": 59.171948
+            },
+            {
+              "rank": 25,
+              "name": "Justin",
+              "prediction": 2.059528,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.275455,
+              "confidence": "low",
+              "expected_minutes": 64.418298
+            },
+            {
+              "rank": 26,
+              "name": "Wilson",
+              "prediction": 1.992065,
+              "prediction_p10": 0.090909,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 24.565132
+            },
+            {
+              "rank": 27,
+              "name": "Florentino",
+              "prediction": 1.542409,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.445455,
+              "confidence": "low",
+              "expected_minutes": 32.569592
+            },
+            {
+              "rank": 28,
+              "name": "Maeda",
+              "prediction": 1.534711,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.833333,
+              "confidence": "medium",
+              "expected_minutes": 15.269857
+            },
+            {
+              "rank": 29,
+              "name": "Furlong",
+              "prediction": 1.51044,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.0,
+              "confidence": "medium",
+              "expected_minutes": 29.751299
+            },
+            {
+              "rank": 30,
+              "name": "Philogene",
+              "prediction": 1.330651,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.333333,
+              "confidence": "medium",
+              "expected_minutes": 15.017692
+            },
+            {
+              "rank": 31,
+              "name": "Matusiwa",
+              "prediction": 1.325065,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.183636,
+              "confidence": "medium",
+              "expected_minutes": 11.588152
+            },
+            {
+              "rank": 32,
+              "name": "Palmer",
+              "prediction": 1.277244,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.574286,
+              "confidence": "medium",
+              "expected_minutes": 0.176244
+            },
+            {
+              "rank": 33,
+              "name": "Akpom",
+              "prediction": 1.228707,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.236264,
+              "confidence": "medium",
+              "expected_minutes": 15.824918
+            },
+            {
+              "rank": 34,
+              "name": "Bard",
+              "prediction": 1.151333,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.902857,
+              "confidence": "medium",
+              "expected_minutes": 7.818453
+            },
+            {
+              "rank": 35,
+              "name": "Nmecha",
+              "prediction": 1.150269,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.46993,
+              "confidence": "medium",
+              "expected_minutes": 9.696846
+            },
+            {
+              "rank": 36,
+              "name": "Greaves",
+              "prediction": 0.901187,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.290476,
+              "confidence": "medium",
+              "expected_minutes": 34.171586
+            },
+            {
+              "rank": 37,
+              "name": "Bahoya",
+              "prediction": 0.84325,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.459091,
+              "confidence": "medium",
+              "expected_minutes": 0.165336
+            },
+            {
+              "rank": 38,
+              "name": "Perri",
+              "prediction": 0.650925,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.0,
+              "confidence": "high",
+              "expected_minutes": 9.88149
+            },
+            {
+              "rank": 39,
+              "name": "Gruev",
+              "prediction": 0.5877,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.633929,
+              "confidence": "high",
+              "expected_minutes": 4.41065
+            },
+            {
+              "rank": 40,
+              "name": "Bijol",
+              "prediction": 0.53102,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.45,
+              "confidence": "high",
+              "expected_minutes": 4.735852
+            },
+            {
+              "rank": 41,
+              "name": "Rodon",
+              "prediction": 0.510663,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.333333,
+              "confidence": "high",
+              "expected_minutes": 13.985704
+            },
+            {
+              "rank": 42,
+              "name": "Szmodics",
+              "prediction": 0.492552,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.75,
+              "confidence": "high",
+              "expected_minutes": 6.325355
+            },
+            {
+              "rank": 43,
+              "name": "Johnson",
+              "prediction": 0.45008,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.555556,
+              "confidence": "high",
+              "expected_minutes": 2.981055
+            },
+            {
+              "rank": 44,
+              "name": "James",
+              "prediction": 0.308862,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.835714,
+              "confidence": "high",
+              "expected_minutes": 6.998037
+            },
+            {
+              "rank": 45,
+              "name": "Burns",
+              "prediction": 0.307538,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.835714,
+              "confidence": "high",
+              "expected_minutes": 10.34949
+            },
+            {
+              "rank": 46,
+              "name": "Bornauw",
+              "prediction": 0.302507,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 0.009917
+            },
+            {
+              "rank": 47,
+              "name": "Scherpen",
+              "prediction": 0.278257,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.576786,
+              "confidence": "high",
+              "expected_minutes": 6.565031
+            },
+            {
+              "rank": 48,
+              "name": "Ogbene",
+              "prediction": 0.23053,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.876389,
+              "confidence": "high",
+              "expected_minutes": 1.887875
+            },
+            {
+              "rank": 49,
+              "name": "McAteer",
+              "prediction": 0.20489,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.572619,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 50,
+              "name": "Gnonto",
+              "prediction": 0.153111,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.4,
+              "confidence": "high",
+              "expected_minutes": 1.475006
+            },
+            {
+              "rank": 51,
+              "name": "Walle Egeli",
+              "prediction": 0.113964,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.375,
+              "confidence": "high",
+              "expected_minutes": 2.286731
+            },
+            {
+              "rank": 52,
+              "name": "Al-Hamadi",
+              "prediction": 0.082224,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.145238,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 53,
+              "name": "Piroe",
+              "prediction": 0.076147,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.25,
+              "confidence": "high",
+              "expected_minutes": 0.17005
+            },
+            {
+              "rank": 54,
+              "name": "Mateo Joseph",
+              "prediction": 0.062819,
+              "prediction_p10": 0.046547,
+              "prediction_p90": 0.080416,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 55,
+              "name": "Taylor",
+              "prediction": 0.062379,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.2,
+              "confidence": "high",
+              "expected_minutes": 0.0008
+            },
+            {
+              "rank": 56,
+              "name": "Harrison",
+              "prediction": 0.061966,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.18875,
+              "confidence": "high",
+              "expected_minutes": 0.88084
+            },
+            {
+              "rank": 57,
+              "name": "Hirst",
+              "prediction": 0.048078,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.181818,
+              "confidence": "high",
+              "expected_minutes": 0.0008
+            },
+            {
+              "rank": 58,
+              "name": "Cresswell",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 59,
+              "name": "Van Oevelen",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 60,
+              "name": "Humphreys",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 61,
+              "name": "Lienou",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 62,
+              "name": "Cairns",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 63,
+              "name": "Zetterer",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "Kipré",
+              "prediction": 0.014405,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.031016,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Button",
+              "prediction": 0.01164,
+              "prediction_p10": 0.006462,
+              "prediction_p90": 0.017559,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "Núñez",
+              "prediction": 0.00586,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.012747,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Mehmeti",
+              "prediction": 0.00586,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.012747,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Man Utd",
+          "away": "Coventry City",
+          "players": [
+            {
+              "rank": 1,
+              "name": "B. Fernandes",
+              "prediction": 4.894338,
+              "prediction_p10": 0.857143,
+              "prediction_p90": 9.443609,
+              "confidence": "low",
+              "expected_minutes": 55.818828
+            },
+            {
+              "rank": 2,
+              "name": "Thomas-Asante",
+              "prediction": 4.377957,
+              "prediction_p10": 0.885714,
+              "prediction_p90": 8.51,
+              "confidence": "low",
+              "expected_minutes": 45.167789
+            },
+            {
+              "rank": 3,
+              "name": "Rudoni",
+              "prediction": 3.376082,
+              "prediction_p10": 0.421429,
+              "prediction_p90": 7.014286,
+              "confidence": "low",
+              "expected_minutes": 56.071903
+            },
+            {
+              "rank": 4,
+              "name": "Cherif",
+              "prediction": 2.841692,
+              "prediction_p10": 0.221429,
+              "prediction_p90": 6.0725,
+              "confidence": "low",
+              "expected_minutes": 30.025964
+            },
+            {
+              "rank": 5,
+              "name": "Torp",
+              "prediction": 2.811137,
+              "prediction_p10": 0.247222,
+              "prediction_p90": 6.153571,
+              "confidence": "low",
+              "expected_minutes": 34.579101
+            },
+            {
+              "rank": 6,
+              "name": "Mbeumo",
+              "prediction": 2.788065,
+              "prediction_p10": 0.0,
+              "prediction_p90": 7.096104,
+              "confidence": "low",
+              "expected_minutes": 31.711254
+            },
+            {
+              "rank": 7,
+              "name": "Grimes",
+              "prediction": 2.723729,
+              "prediction_p10": 0.181818,
+              "prediction_p90": 5.803333,
+              "confidence": "low",
+              "expected_minutes": 67.745511
+            },
+            {
+              "rank": 8,
+              "name": "Pinnock",
+              "prediction": 2.659152,
+              "prediction_p10": 0.247222,
+              "prediction_p90": 6.181046,
+              "confidence": "low",
+              "expected_minutes": 85.842611
+            },
+            {
+              "rank": 9,
+              "name": "Hamer",
+              "prediction": 2.586994,
+              "prediction_p10": 0.375,
+              "prediction_p90": 5.641958,
+              "confidence": "low",
+              "expected_minutes": 54.237919
+            },
+            {
+              "rank": 10,
+              "name": "Thomas",
+              "prediction": 2.578636,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.1025,
+              "confidence": "low",
+              "expected_minutes": 76.460769
+            },
+            {
+              "rank": 11,
+              "name": "Mfuni",
+              "prediction": 2.531811,
+              "prediction_p10": 0.123611,
+              "prediction_p90": 5.758333,
+              "confidence": "low",
+              "expected_minutes": 82.574891
+            },
+            {
+              "rank": 12,
+              "name": "Dorgu",
+              "prediction": 2.477923,
+              "prediction_p10": 0.090152,
+              "prediction_p90": 6.172222,
+              "confidence": "low",
+              "expected_minutes": 46.851833
+            },
+            {
+              "rank": 13,
+              "name": "Gboho",
+              "prediction": 2.420149,
+              "prediction_p10": 0.180303,
+              "prediction_p90": 5.702727,
+              "confidence": "low",
+              "expected_minutes": 43.063341
+            },
+            {
+              "rank": 14,
+              "name": "De Ligt",
+              "prediction": 2.4179,
+              "prediction_p10": 0.141071,
+              "prediction_p90": 5.507143,
+              "confidence": "low",
+              "expected_minutes": 47.808113
+            },
+            {
+              "rank": 15,
+              "name": "Rushworth",
+              "prediction": 2.407241,
+              "prediction_p10": 0.285714,
+              "prediction_p90": 5.303333,
+              "confidence": "low",
+              "expected_minutes": 74.602908
+            },
+            {
+              "rank": 16,
+              "name": "Tielemans",
+              "prediction": 2.384023,
+              "prediction_p10": 0.075481,
+              "prediction_p90": 5.719328,
+              "confidence": "low",
+              "expected_minutes": 48.77771
+            },
+            {
+              "rank": 17,
+              "name": "Mainoo",
+              "prediction": 2.339097,
+              "prediction_p10": 0.165385,
+              "prediction_p90": 5.265,
+              "confidence": "low",
+              "expected_minutes": 54.931102
+            },
+            {
+              "rank": 18,
+              "name": "Sakamoto",
+              "prediction": 2.335944,
+              "prediction_p10": 0.222222,
+              "prediction_p90": 5.223077,
+              "confidence": "low",
+              "expected_minutes": 59.606869
+            },
+            {
+              "rank": 19,
+              "name": "Lammens",
+              "prediction": 2.168117,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.428571,
+              "confidence": "low",
+              "expected_minutes": 48.800062
+            },
+            {
+              "rank": 20,
+              "name": "Dalot",
+              "prediction": 2.037948,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.135577,
+              "confidence": "low",
+              "expected_minutes": 52.975989
+            },
+            {
+              "rank": 21,
+              "name": "Onyeka",
+              "prediction": 2.021832,
+              "prediction_p10": 0.099091,
+              "prediction_p90": 4.78,
+              "confidence": "low",
+              "expected_minutes": 41.118077
+            },
+            {
+              "rank": 22,
+              "name": "Amad",
+              "prediction": 1.938759,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.8,
+              "confidence": "low",
+              "expected_minutes": 7.696286
+            },
+            {
+              "rank": 23,
+              "name": "Maguire",
+              "prediction": 1.881416,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.0125,
+              "confidence": "low",
+              "expected_minutes": 60.190915
+            },
+            {
+              "rank": 24,
+              "name": "Martinez",
+              "prediction": 1.770594,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.572619,
+              "confidence": "low",
+              "expected_minutes": 41.915365
+            },
+            {
+              "rank": 25,
+              "name": "Dasilva",
+              "prediction": 1.745454,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.865179,
+              "confidence": "low",
+              "expected_minutes": 12.058543
+            },
+            {
+              "rank": 26,
+              "name": "van Ewijk",
+              "prediction": 1.688451,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.17,
+              "confidence": "low",
+              "expected_minutes": 79.003358
+            },
+            {
+              "rank": 27,
+              "name": "Awoniyi",
+              "prediction": 1.596493,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.430159,
+              "confidence": "low",
+              "expected_minutes": 10.17161
+            },
+            {
+              "rank": 28,
+              "name": "Mason-Clark",
+              "prediction": 1.58597,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.777778,
+              "confidence": "medium",
+              "expected_minutes": 21.398442
+            },
+            {
+              "rank": 29,
+              "name": "Zirkzee",
+              "prediction": 1.53876,
+              "prediction_p10": 0.141071,
+              "prediction_p90": 3.51,
+              "confidence": "medium",
+              "expected_minutes": 30.471268
+            },
+            {
+              "rank": 30,
+              "name": "Cunha",
+              "prediction": 1.434545,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.0,
+              "confidence": "low",
+              "expected_minutes": 30.567928
+            },
+            {
+              "rank": 31,
+              "name": "Mount",
+              "prediction": 1.369739,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.645238,
+              "confidence": "medium",
+              "expected_minutes": 24.609224
+            },
+            {
+              "rank": 32,
+              "name": "Simms",
+              "prediction": 1.22677,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.290476,
+              "confidence": "medium",
+              "expected_minutes": 7.680242
+            },
+            {
+              "rank": 33,
+              "name": "Yoro",
+              "prediction": 1.201609,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.092929,
+              "confidence": "medium",
+              "expected_minutes": 34.321838
+            },
+            {
+              "rank": 34,
+              "name": "Mazraoui",
+              "prediction": 1.089292,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.5125,
+              "confidence": "medium",
+              "expected_minutes": 20.091801
+            },
+            {
+              "rank": 35,
+              "name": "Lacey",
+              "prediction": 1.056021,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.503846,
+              "confidence": "medium",
+              "expected_minutes": 19.126638
+            },
+            {
+              "rank": 36,
+              "name": "Yirenkyi",
+              "prediction": 0.96752,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.736923,
+              "confidence": "medium",
+              "expected_minutes": 15.430967
+            },
+            {
+              "rank": 37,
+              "name": "Shaw",
+              "prediction": 0.803879,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.111111,
+              "confidence": "high",
+              "expected_minutes": 46.965278
+            },
+            {
+              "rank": 38,
+              "name": "Andrey Santos",
+              "prediction": 0.607584,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.557143,
+              "confidence": "high",
+              "expected_minutes": 11.875377
+            },
+            {
+              "rank": 39,
+              "name": "Rashford",
+              "prediction": 0.562272,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.863095,
+              "confidence": "high",
+              "expected_minutes": 5.559359
+            },
+            {
+              "rank": 40,
+              "name": "Woolfenden",
+              "prediction": 0.505417,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.175,
+              "confidence": "medium",
+              "expected_minutes": 10.34949
+            },
+            {
+              "rank": 41,
+              "name": "Heaven",
+              "prediction": 0.484444,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.803333,
+              "confidence": "high",
+              "expected_minutes": 6.157644
+            },
+            {
+              "rank": 42,
+              "name": "Šeško",
+              "prediction": 0.483296,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.465385,
+              "confidence": "high",
+              "expected_minutes": 8.397811
+            },
+            {
+              "rank": 43,
+              "name": "Tchaouna",
+              "prediction": 0.44174,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 7.824992
+            },
+            {
+              "rank": 44,
+              "name": "Darlow",
+              "prediction": 0.331042,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.225,
+              "confidence": "high",
+              "expected_minutes": 4.330149
+            },
+            {
+              "rank": 45,
+              "name": "Baleba",
+              "prediction": 0.326546,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.911515,
+              "confidence": "high",
+              "expected_minutes": 13.995563
+            },
+            {
+              "rank": 46,
+              "name": "Fletcher",
+              "prediction": 0.187824,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.6,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 47,
+              "name": "Ugarte",
+              "prediction": 0.18628,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.666667,
+              "confidence": "high",
+              "expected_minutes": 0.655581
+            },
+            {
+              "rank": 48,
+              "name": "J.Fletcher",
+              "prediction": 0.185809,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.71619,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 49,
+              "name": "Collyer",
+              "prediction": 0.183003,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.571429,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 50,
+              "name": "Amenda",
+              "prediction": 0.159279,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.465385,
+              "confidence": "high",
+              "expected_minutes": 6.565031
+            },
+            {
+              "rank": 51,
+              "name": "Wright",
+              "prediction": 0.15841,
+              "prediction_p10": 0.046898,
+              "prediction_p90": 0.273684,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 52,
+              "name": "Bayindir",
+              "prediction": 0.132578,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.303333,
+              "confidence": "high",
+              "expected_minutes": 0.333934
+            },
+            {
+              "rank": 53,
+              "name": "Latibeaudiere",
+              "prediction": 0.118752,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.401667,
+              "confidence": "high",
+              "expected_minutes": 2.217366
+            },
+            {
+              "rank": 54,
+              "name": "Bentley",
+              "prediction": 0.100444,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.3,
+              "confidence": "high",
+              "expected_minutes": 0.111417
+            },
+            {
+              "rank": 55,
+              "name": "Markelo",
+              "prediction": 0.091279,
+              "prediction_p10": 0.064015,
+              "prediction_p90": 0.11947,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 56,
+              "name": "Kesler-Hayden",
+              "prediction": 0.056194,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.111111,
+              "confidence": "high",
+              "expected_minutes": 1.891473
+            },
+            {
+              "rank": 57,
+              "name": "Wilson",
+              "prediction": 0.04895,
+              "prediction_p10": 0.037404,
+              "prediction_p90": 0.061081,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 58,
+              "name": "Obi",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 59,
+              "name": "Borges Rodrigues",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 60,
+              "name": "Andrews",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 61,
+              "name": "Bassette",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 62,
+              "name": "Shepherd",
+              "prediction": 0.025456,
+              "prediction_p10": 0.016031,
+              "prediction_p90": 0.035829,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 63,
+              "name": "Amass",
+              "prediction": 0.024966,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.091818,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 64,
+              "name": "Eccles",
+              "prediction": 0.023432,
+              "prediction_p10": 0.012618,
+              "prediction_p90": 0.035347,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Bendito Mantato",
+              "prediction": 0.021705,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.021705,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "Dovin",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Kitching",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 68,
+              "name": "Bidwell",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 69,
+              "name": "Brau",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 70,
+              "name": "Heaton",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 71,
+              "name": "Fredricson",
+              "prediction": 0.008786,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.008786,
+              "confidence": "high",
+              "expected_minutes": 0.139444
+            }
+          ]
+        },
+        {
+          "home": "Newcastle",
+          "away": "Sunderland",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Horníček",
+              "prediction": 3.810206,
+              "prediction_p10": 0.360606,
+              "prediction_p90": 8.5,
+              "confidence": "low",
+              "expected_minutes": 61.265602
+            },
+            {
+              "rank": 2,
+              "name": "Barnes",
+              "prediction": 3.151711,
+              "prediction_p10": 0.5,
+              "prediction_p90": 7.571429,
+              "confidence": "low",
+              "expected_minutes": 49.048026
+            },
+            {
+              "rank": 3,
+              "name": "Roefs",
+              "prediction": 3.011333,
+              "prediction_p10": 0.428571,
+              "prediction_p90": 6.475556,
+              "confidence": "low",
+              "expected_minutes": 50.17176
+            },
+            {
+              "rank": 4,
+              "name": "Ahoka",
+              "prediction": 2.850439,
+              "prediction_p10": 0.180303,
+              "prediction_p90": 6.3775,
+              "confidence": "low",
+              "expected_minutes": 49.551646
+            },
+            {
+              "rank": 5,
+              "name": "Osula",
+              "prediction": 2.746963,
+              "prediction_p10": 0.195385,
+              "prediction_p90": 6.75,
+              "confidence": "low",
+              "expected_minutes": 35.891473
+            },
+            {
+              "rank": 6,
+              "name": "Thiaw",
+              "prediction": 2.627294,
+              "prediction_p10": 0.370833,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 64.097516
+            },
+            {
+              "rank": 7,
+              "name": "J.Ramsey",
+              "prediction": 2.617136,
+              "prediction_p10": 0.25,
+              "prediction_p90": 6.507895,
+              "confidence": "low",
+              "expected_minutes": 49.896066
+            },
+            {
+              "rank": 8,
+              "name": "Mukiele",
+              "prediction": 2.452598,
+              "prediction_p10": 0.139683,
+              "prediction_p90": 5.7,
+              "confidence": "low",
+              "expected_minutes": 71.910846
+            },
+            {
+              "rank": 9,
+              "name": "L.Miley",
+              "prediction": 2.422262,
+              "prediction_p10": 0.1325,
+              "prediction_p90": 5.91,
+              "confidence": "low",
+              "expected_minutes": 57.987557
+            },
+            {
+              "rank": 10,
+              "name": "E.Le Fée",
+              "prediction": 2.402695,
+              "prediction_p10": 0.082692,
+              "prediction_p90": 5.8675,
+              "confidence": "low",
+              "expected_minutes": 68.069395
+            },
+            {
+              "rank": 11,
+              "name": "Burn",
+              "prediction": 2.23854,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.918182,
+              "confidence": "low",
+              "expected_minutes": 49.774429
+            },
+            {
+              "rank": 12,
+              "name": "Meunier",
+              "prediction": 2.216769,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.5,
+              "confidence": "low",
+              "expected_minutes": 22.24764
+            },
+            {
+              "rank": 13,
+              "name": "Fernandez-Pardo",
+              "prediction": 2.215152,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.222222,
+              "confidence": "low",
+              "expected_minutes": 2.422237
+            },
+            {
+              "rank": 14,
+              "name": "Wissa",
+              "prediction": 2.191009,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.859091,
+              "confidence": "low",
+              "expected_minutes": 42.26231
+            },
+            {
+              "rank": 15,
+              "name": "Isidor",
+              "prediction": 2.167406,
+              "prediction_p10": 0.181818,
+              "prediction_p90": 5.41,
+              "confidence": "low",
+              "expected_minutes": 43.939098
+            },
+            {
+              "rank": 16,
+              "name": "Hall",
+              "prediction": 2.137582,
+              "prediction_p10": 0.090152,
+              "prediction_p90": 5.455245,
+              "confidence": "low",
+              "expected_minutes": 68.471364
+            },
+            {
+              "rank": 17,
+              "name": "Willock",
+              "prediction": 2.121776,
+              "prediction_p10": 0.180303,
+              "prediction_p90": 5.129167,
+              "confidence": "low",
+              "expected_minutes": 43.379069
+            },
+            {
+              "rank": 18,
+              "name": "Livramento",
+              "prediction": 2.019027,
+              "prediction_p10": 0.083333,
+              "prediction_p90": 4.642727,
+              "confidence": "low",
+              "expected_minutes": 52.703523
+            },
+            {
+              "rank": 19,
+              "name": "Elanga",
+              "prediction": 2.003055,
+              "prediction_p10": 0.229121,
+              "prediction_p90": 4.807143,
+              "confidence": "low",
+              "expected_minutes": 37.912393
+            },
+            {
+              "rank": 20,
+              "name": "Hume",
+              "prediction": 1.962046,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.078571,
+              "confidence": "low",
+              "expected_minutes": 66.25645
+            },
+            {
+              "rank": 21,
+              "name": "Talbi",
+              "prediction": 1.910093,
+              "prediction_p10": 0.212857,
+              "prediction_p90": 4.3375,
+              "confidence": "low",
+              "expected_minutes": 38.378068
+            },
+            {
+              "rank": 22,
+              "name": "Sadiki",
+              "prediction": 1.750111,
+              "prediction_p10": 0.083333,
+              "prediction_p90": 3.8,
+              "confidence": "medium",
+              "expected_minutes": 59.287872
+            },
+            {
+              "rank": 23,
+              "name": "O'Nien",
+              "prediction": 1.646248,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.675,
+              "confidence": "low",
+              "expected_minutes": 54.81528
+            },
+            {
+              "rank": 24,
+              "name": "Reinildo",
+              "prediction": 1.617976,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.205,
+              "confidence": "low",
+              "expected_minutes": 52.095029
+            },
+            {
+              "rank": 25,
+              "name": "Botman",
+              "prediction": 1.598326,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.274026,
+              "confidence": "low",
+              "expected_minutes": 21.184351
+            },
+            {
+              "rank": 26,
+              "name": "Alderete",
+              "prediction": 1.59057,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.021053,
+              "confidence": "low",
+              "expected_minutes": 12.518062
+            },
+            {
+              "rank": 27,
+              "name": "J.Murphy",
+              "prediction": 1.513319,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.158654,
+              "confidence": "low",
+              "expected_minutes": 32.401443
+            },
+            {
+              "rank": 28,
+              "name": "Fofana",
+              "prediction": 1.33421,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.336364,
+              "confidence": "medium",
+              "expected_minutes": 11.000113
+            },
+            {
+              "rank": 29,
+              "name": "Rigg",
+              "prediction": 1.251768,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.858095,
+              "confidence": "medium",
+              "expected_minutes": 21.392087
+            },
+            {
+              "rank": 30,
+              "name": "Steur",
+              "prediction": 1.249612,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.772308,
+              "confidence": "medium",
+              "expected_minutes": 25.480295
+            },
+            {
+              "rank": 31,
+              "name": "Dedić",
+              "prediction": 1.183416,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.755,
+              "confidence": "medium",
+              "expected_minutes": 7.602707
+            },
+            {
+              "rank": 32,
+              "name": "Bamba",
+              "prediction": 1.136018,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.186713,
+              "confidence": "medium",
+              "expected_minutes": 5.600755
+            },
+            {
+              "rank": 33,
+              "name": "N.Angulo",
+              "prediction": 1.116982,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.91,
+              "confidence": "medium",
+              "expected_minutes": 31.966541
+            },
+            {
+              "rank": 34,
+              "name": "Touré",
+              "prediction": 0.929805,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.111111,
+              "confidence": "medium",
+              "expected_minutes": 7.979135
+            },
+            {
+              "rank": 35,
+              "name": "Tutierov",
+              "prediction": 0.860205,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.835714,
+              "confidence": "medium",
+              "expected_minutes": 3.451224
+            },
+            {
+              "rank": 36,
+              "name": "Brobbey",
+              "prediction": 0.774164,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.145238,
+              "confidence": "medium",
+              "expected_minutes": 14.595533
+            },
+            {
+              "rank": 37,
+              "name": "Xhaka",
+              "prediction": 0.745487,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.0,
+              "confidence": "medium",
+              "expected_minutes": 7.132147
+            },
+            {
+              "rank": 38,
+              "name": "Danso",
+              "prediction": 0.667048,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.814583,
+              "confidence": "high",
+              "expected_minutes": 6.117176
+            },
+            {
+              "rank": 39,
+              "name": "Jocelin.T",
+              "prediction": 0.652192,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.379167,
+              "confidence": "high",
+              "expected_minutes": 17.618396
+            },
+            {
+              "rank": 40,
+              "name": "Ballard",
+              "prediction": 0.557645,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.714286,
+              "confidence": "high",
+              "expected_minutes": 11.471132
+            },
+            {
+              "rank": 41,
+              "name": "N.Gonzalez",
+              "prediction": 0.514321,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.67,
+              "confidence": "high",
+              "expected_minutes": 6.09897
+            },
+            {
+              "rank": 42,
+              "name": "Schär",
+              "prediction": 0.453759,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.693077,
+              "confidence": "high",
+              "expected_minutes": 12.689718
+            },
+            {
+              "rank": 43,
+              "name": "Methalie",
+              "prediction": 0.408287,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.8875,
+              "confidence": "high",
+              "expected_minutes": 3.192481
+            },
+            {
+              "rank": 44,
+              "name": "Joelinton",
+              "prediction": 0.379329,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.161905,
+              "confidence": "high",
+              "expected_minutes": 6.00674
+            },
+            {
+              "rank": 45,
+              "name": "Ellborg",
+              "prediction": 0.356883,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.092929,
+              "confidence": "high",
+              "expected_minutes": 0.082688
+            },
+            {
+              "rank": 46,
+              "name": "Pope",
+              "prediction": 0.356622,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.335714,
+              "confidence": "high",
+              "expected_minutes": 0.986225
+            },
+            {
+              "rank": 47,
+              "name": "Woltemade",
+              "prediction": 0.335172,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.8,
+              "confidence": "high",
+              "expected_minutes": 1.294154
+            },
+            {
+              "rank": 48,
+              "name": "Diarra",
+              "prediction": 0.328917,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.875,
+              "confidence": "high",
+              "expected_minutes": 8.325026
+            },
+            {
+              "rank": 49,
+              "name": "Adingra",
+              "prediction": 0.296837,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 3.108739
+            },
+            {
+              "rank": 50,
+              "name": "Miley",
+              "prediction": 0.193088,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.555556,
+              "confidence": "high",
+              "expected_minutes": 0.022321
+            },
+            {
+              "rank": 51,
+              "name": "J.Angulo",
+              "prediction": 0.182849,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.503846,
+              "confidence": "high",
+              "expected_minutes": 2.286731
+            },
+            {
+              "rank": 52,
+              "name": "Masuaku",
+              "prediction": 0.167441,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.431169,
+              "confidence": "high",
+              "expected_minutes": 7.434514
+            },
+            {
+              "rank": 53,
+              "name": "Seelt",
+              "prediction": 0.125834,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.428571,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 54,
+              "name": "Mundle",
+              "prediction": 0.073525,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.285714,
+              "confidence": "high",
+              "expected_minutes": 3.602858
+            },
+            {
+              "rank": 55,
+              "name": "Gillespie",
+              "prediction": 0.062819,
+              "prediction_p10": 0.046547,
+              "prediction_p90": 0.080416,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 56,
+              "name": "Jaouen",
+              "prediction": 0.062819,
+              "prediction_p10": 0.046547,
+              "prediction_p90": 0.080416,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 57,
+              "name": "Neave",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 58,
+              "name": "Salia",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 59,
+              "name": "Mills",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 60,
+              "name": "Thompson",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 61,
+              "name": "Browne",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 62,
+              "name": "Proctor",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 63,
+              "name": "Patterson",
+              "prediction": 0.017423,
+              "prediction_p10": 0.012016,
+              "prediction_p90": 0.023776,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "Shahar",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Pivas",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "A.Murphy",
+              "prediction": 0.003565,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.003565,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Hjelde",
+              "prediction": 0.002272,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.012937,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            }
+          ]
+        },
+        {
+          "home": "Nott'm Forest",
+          "away": "Brighton",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Gibbs-White",
+              "prediction": 3.47967,
+              "prediction_p10": 0.587307,
+              "prediction_p90": 8.125,
+              "confidence": "low",
+              "expected_minutes": 43.127374
+            },
+            {
+              "rank": 2,
+              "name": "Delap",
+              "prediction": 3.13306,
+              "prediction_p10": 0.534615,
+              "prediction_p90": 7.172222,
+              "confidence": "low",
+              "expected_minutes": 66.360458
+            },
+            {
+              "rank": 3,
+              "name": "Igor Jesus",
+              "prediction": 3.110176,
+              "prediction_p10": 0.540909,
+              "prediction_p90": 7.227273,
+              "confidence": "low",
+              "expected_minutes": 56.003476
+            },
+            {
+              "rank": 4,
+              "name": "McAtee",
+              "prediction": 3.090933,
+              "prediction_p10": 0.423214,
+              "prediction_p90": 7.539161,
+              "confidence": "low",
+              "expected_minutes": 51.067736
+            },
+            {
+              "rank": 5,
+              "name": "Groß",
+              "prediction": 3.055681,
+              "prediction_p10": 0.185417,
+              "prediction_p90": 7.404444,
+              "confidence": "low",
+              "expected_minutes": 42.645103
+            },
+            {
+              "rank": 6,
+              "name": "De Cuyper",
+              "prediction": 3.02758,
+              "prediction_p10": 0.284416,
+              "prediction_p90": 6.925,
+              "confidence": "low",
+              "expected_minutes": 61.521513
+            },
+            {
+              "rank": 7,
+              "name": "Schlager",
+              "prediction": 2.969382,
+              "prediction_p10": 0.358042,
+              "prediction_p90": 6.940385,
+              "confidence": "low",
+              "expected_minutes": 36.613147
+            },
+            {
+              "rank": 8,
+              "name": "N.Williams",
+              "prediction": 2.755602,
+              "prediction_p10": 0.088068,
+              "prediction_p90": 6.738571,
+              "confidence": "low",
+              "expected_minutes": 47.040925
+            },
+            {
+              "rank": 9,
+              "name": "Milenković",
+              "prediction": 2.668859,
+              "prediction_p10": 0.1,
+              "prediction_p90": 5.925,
+              "confidence": "low",
+              "expected_minutes": 55.112311
+            },
+            {
+              "rank": 10,
+              "name": "Vuskovic",
+              "prediction": 2.620106,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.007143,
+              "confidence": "low",
+              "expected_minutes": 22.167877
+            },
+            {
+              "rank": 11,
+              "name": "Ayari",
+              "prediction": 2.607333,
+              "prediction_p10": 0.284416,
+              "prediction_p90": 6.564583,
+              "confidence": "low",
+              "expected_minutes": 47.344456
+            },
+            {
+              "rank": 12,
+              "name": "Verbruggen",
+              "prediction": 2.605895,
+              "prediction_p10": 0.275,
+              "prediction_p90": 6.290476,
+              "confidence": "low",
+              "expected_minutes": 57.408306
+            },
+            {
+              "rank": 13,
+              "name": "Muñoz",
+              "prediction": 2.596408,
+              "prediction_p10": 0.284416,
+              "prediction_p90": 5.891667,
+              "confidence": "low",
+              "expected_minutes": 64.153336
+            },
+            {
+              "rank": 14,
+              "name": "Gomez",
+              "prediction": 2.554399,
+              "prediction_p10": 0.165385,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 46.808924
+            },
+            {
+              "rank": 15,
+              "name": "Sels",
+              "prediction": 2.385966,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.8875,
+              "confidence": "low",
+              "expected_minutes": 48.77058
+            },
+            {
+              "rank": 16,
+              "name": "F.Kadıoğlu",
+              "prediction": 2.340084,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.918182,
+              "confidence": "low",
+              "expected_minutes": 49.672245
+            },
+            {
+              "rank": 17,
+              "name": "Georginio",
+              "prediction": 2.235245,
+              "prediction_p10": 0.141071,
+              "prediction_p90": 5.49,
+              "confidence": "low",
+              "expected_minutes": 50.063398
+            },
+            {
+              "rank": 18,
+              "name": "Murillo",
+              "prediction": 2.231411,
+              "prediction_p10": 0.153846,
+              "prediction_p90": 5.717857,
+              "confidence": "low",
+              "expected_minutes": 47.707814
+            },
+            {
+              "rank": 19,
+              "name": "Andrés",
+              "prediction": 2.126929,
+              "prediction_p10": 0.285714,
+              "prediction_p90": 5.1375,
+              "confidence": "low",
+              "expected_minutes": 43.239057
+            },
+            {
+              "rank": 20,
+              "name": "Minteh",
+              "prediction": 2.024698,
+              "prediction_p10": 0.142857,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 30.683496
+            },
+            {
+              "rank": 21,
+              "name": "Svoboda",
+              "prediction": 1.963759,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.147321,
+              "confidence": "low",
+              "expected_minutes": 36.492974
+            },
+            {
+              "rank": 22,
+              "name": "Diomande",
+              "prediction": 1.765228,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.675,
+              "confidence": "low",
+              "expected_minutes": 6.442379
+            },
+            {
+              "rank": 23,
+              "name": "Jair Cunha",
+              "prediction": 1.616,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.430159,
+              "confidence": "low",
+              "expected_minutes": 52.59501
+            },
+            {
+              "rank": 24,
+              "name": "Ndoye",
+              "prediction": 1.587989,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.118571,
+              "confidence": "low",
+              "expected_minutes": 29.053365
+            },
+            {
+              "rank": 25,
+              "name": "Kostoulas",
+              "prediction": 1.572255,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.303333,
+              "confidence": "low",
+              "expected_minutes": 42.234243
+            },
+            {
+              "rank": 26,
+              "name": "Hinshelwood",
+              "prediction": 1.50225,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.278788,
+              "confidence": "low",
+              "expected_minutes": 13.889338
+            },
+            {
+              "rank": 27,
+              "name": "Wood",
+              "prediction": 1.496603,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.0,
+              "confidence": "medium",
+              "expected_minutes": 31.36568
+            },
+            {
+              "rank": 28,
+              "name": "Boscagli",
+              "prediction": 1.372146,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.402857,
+              "confidence": "medium",
+              "expected_minutes": 28.868283
+            },
+            {
+              "rank": 29,
+              "name": "Yalcouyé",
+              "prediction": 1.336205,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.290476,
+              "confidence": "medium",
+              "expected_minutes": 3.388743
+            },
+            {
+              "rank": 30,
+              "name": "Costinha",
+              "prediction": 1.247195,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.727273,
+              "confidence": "medium",
+              "expected_minutes": 22.256295
+            },
+            {
+              "rank": 31,
+              "name": "Wieffer",
+              "prediction": 1.23168,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 36.220237
+            },
+            {
+              "rank": 32,
+              "name": "Yates",
+              "prediction": 1.207388,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.871429,
+              "confidence": "medium",
+              "expected_minutes": 15.674954
+            },
+            {
+              "rank": 33,
+              "name": "Hadjam",
+              "prediction": 1.11936,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.801818,
+              "confidence": "medium",
+              "expected_minutes": 7.850401
+            },
+            {
+              "rank": 34,
+              "name": "Osman",
+              "prediction": 1.048756,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.876389,
+              "confidence": "medium",
+              "expected_minutes": 5.501538
+            },
+            {
+              "rank": 35,
+              "name": "Struijk",
+              "prediction": 1.035754,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.0,
+              "confidence": "medium",
+              "expected_minutes": 42.599463
+            },
+            {
+              "rank": 36,
+              "name": "Aina",
+              "prediction": 1.03119,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.705,
+              "confidence": "medium",
+              "expected_minutes": 27.049244
+            },
+            {
+              "rank": 37,
+              "name": "Hutchinson",
+              "prediction": 0.867436,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.41,
+              "confidence": "medium",
+              "expected_minutes": 5.495916
+            },
+            {
+              "rank": 38,
+              "name": "Dunk",
+              "prediction": 0.728865,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.168182,
+              "confidence": "medium",
+              "expected_minutes": 16.800237
+            },
+            {
+              "rank": 39,
+              "name": "I.Sangaré",
+              "prediction": 0.689668,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.71619,
+              "confidence": "high",
+              "expected_minutes": 21.685266
+            },
+            {
+              "rank": 40,
+              "name": "Bakwa",
+              "prediction": 0.609816,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.85,
+              "confidence": "medium",
+              "expected_minutes": 7.794459
+            },
+            {
+              "rank": 41,
+              "name": "Netz",
+              "prediction": 0.504069,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.459091,
+              "confidence": "high",
+              "expected_minutes": 13.940494
+            },
+            {
+              "rank": 42,
+              "name": "Howell",
+              "prediction": 0.370849,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 0.134731
+            },
+            {
+              "rank": 43,
+              "name": "Oriola",
+              "prediction": 0.312806,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.66875,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 44,
+              "name": "Dominguez",
+              "prediction": 0.282355,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 3.921386
+            },
+            {
+              "rank": 45,
+              "name": "Kalimuendo",
+              "prediction": 0.278555,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.769231,
+              "confidence": "high",
+              "expected_minutes": 4.878198
+            },
+            {
+              "rank": 46,
+              "name": "David",
+              "prediction": 0.274252,
+              "prediction_p10": 0.070529,
+              "prediction_p90": 0.51073,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 47,
+              "name": "Mitoma",
+              "prediction": 0.270539,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.611538,
+              "confidence": "high",
+              "expected_minutes": 4.992841
+            },
+            {
+              "rank": 48,
+              "name": "O'Riley",
+              "prediction": 0.267757,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.693077,
+              "confidence": "high",
+              "expected_minutes": 11.653299
+            },
+            {
+              "rank": 49,
+              "name": "Morato",
+              "prediction": 0.266364,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.785714,
+              "confidence": "high",
+              "expected_minutes": 0.807318
+            },
+            {
+              "rank": 50,
+              "name": "John",
+              "prediction": 0.265383,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.91,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 51,
+              "name": "Azeez",
+              "prediction": 0.24348,
+              "prediction_p10": 0.154516,
+              "prediction_p90": 0.358986,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 52,
+              "name": "Tzimas",
+              "prediction": 0.232633,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.777778,
+              "confidence": "high",
+              "expected_minutes": 1.539453
+            },
+            {
+              "rank": 53,
+              "name": "Buonanotte",
+              "prediction": 0.229819,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.714286,
+              "confidence": "high",
+              "expected_minutes": 14.576354
+            },
+            {
+              "rank": 54,
+              "name": "Hudson-Odoi",
+              "prediction": 0.220906,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.813603,
+              "confidence": "high",
+              "expected_minutes": 4.121197
+            },
+            {
+              "rank": 55,
+              "name": "Savona",
+              "prediction": 0.180191,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.5,
+              "confidence": "high",
+              "expected_minutes": 5.824469
+            },
+            {
+              "rank": 56,
+              "name": "Coppola",
+              "prediction": 0.148513,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.428571,
+              "confidence": "high",
+              "expected_minutes": 0.17005
+            },
+            {
+              "rank": 57,
+              "name": "Ferguson",
+              "prediction": 0.124687,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.364773,
+              "confidence": "high",
+              "expected_minutes": 2.458106
+            },
+            {
+              "rank": 58,
+              "name": "Cozier-Duberry",
+              "prediction": 0.091279,
+              "prediction_p10": 0.064015,
+              "prediction_p90": 0.11947,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 59,
+              "name": "Steele",
+              "prediction": 0.08172,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.217857,
+              "confidence": "high",
+              "expected_minutes": 0.394231
+            },
+            {
+              "rank": 60,
+              "name": "Igor",
+              "prediction": 0.041349,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.111765,
+              "confidence": "high",
+              "expected_minutes": 0.75881
+            },
+            {
+              "rank": 61,
+              "name": "Benda",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 62,
+              "name": "Ibrahim",
+              "prediction": 0.03893,
+              "prediction_p10": 0.033073,
+              "prediction_p90": 0.045046,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 63,
+              "name": "Watson",
+              "prediction": 0.024641,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.024641,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "O.Richards",
+              "prediction": 0.020516,
+              "prediction_p10": 0.010862,
+              "prediction_p90": 0.032293,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 65,
+              "name": "Bindon",
+              "prediction": 0.015248,
+              "prediction_p10": 0.010723,
+              "prediction_p90": 0.020294,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 66,
+              "name": "Yohanna",
+              "prediction": 0.00586,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.012747,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 67,
+              "name": "Abbott",
+              "prediction": 0.003203,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.003203,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            }
+          ]
+        },
+        {
+          "home": "Spurs",
+          "away": "Arsenal",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Maddison",
+              "prediction": 3.649814,
+              "prediction_p10": 0.992308,
+              "prediction_p90": 7.272727,
+              "confidence": "low",
+              "expected_minutes": 44.30296
+            },
+            {
+              "rank": 2,
+              "name": "Ødegaard",
+              "prediction": 3.561768,
+              "prediction_p10": 0.3975,
+              "prediction_p90": 8.0,
+              "confidence": "low",
+              "expected_minutes": 28.968778
+            },
+            {
+              "rank": 3,
+              "name": "Havertz",
+              "prediction": 3.522109,
+              "prediction_p10": 0.571429,
+              "prediction_p90": 7.73,
+              "confidence": "low",
+              "expected_minutes": 49.818318
+            },
+            {
+              "rank": 4,
+              "name": "Gabriel",
+              "prediction": 3.407719,
+              "prediction_p10": 0.209474,
+              "prediction_p90": 7.675,
+              "confidence": "low",
+              "expected_minutes": 66.844305
+            },
+            {
+              "rank": 5,
+              "name": "Bruno G.",
+              "prediction": 3.381122,
+              "prediction_p10": 0.415,
+              "prediction_p90": 7.225,
+              "confidence": "low",
+              "expected_minutes": 47.083755
+            },
+            {
+              "rank": 6,
+              "name": "Kudus",
+              "prediction": 3.24685,
+              "prediction_p10": 0.540909,
+              "prediction_p90": 7.0,
+              "confidence": "low",
+              "expected_minutes": 54.515729
+            },
+            {
+              "rank": 7,
+              "name": "Raya",
+              "prediction": 3.153969,
+              "prediction_p10": 0.06,
+              "prediction_p90": 7.205,
+              "confidence": "low",
+              "expected_minutes": 74.580167
+            },
+            {
+              "rank": 8,
+              "name": "Fernandes",
+              "prediction": 3.134049,
+              "prediction_p10": 0.156391,
+              "prediction_p90": 6.935,
+              "confidence": "low",
+              "expected_minutes": 24.711414
+            },
+            {
+              "rank": 9,
+              "name": "Solanke",
+              "prediction": 3.070074,
+              "prediction_p10": 0.5,
+              "prediction_p90": 7.258333,
+              "confidence": "low",
+              "expected_minutes": 45.139018
+            },
+            {
+              "rank": 10,
+              "name": "Marmoush",
+              "prediction": 3.006978,
+              "prediction_p10": 0.333333,
+              "prediction_p90": 6.944805,
+              "confidence": "low",
+              "expected_minutes": 33.204752
+            },
+            {
+              "rank": 11,
+              "name": "Konsa",
+              "prediction": 2.999245,
+              "prediction_p10": 0.306335,
+              "prediction_p90": 6.222222,
+              "confidence": "low",
+              "expected_minutes": 79.046097
+            },
+            {
+              "rank": 12,
+              "name": "Madueke",
+              "prediction": 2.914316,
+              "prediction_p10": 0.373214,
+              "prediction_p90": 6.875,
+              "confidence": "low",
+              "expected_minutes": 44.808532
+            },
+            {
+              "rank": 13,
+              "name": "Gyökeres",
+              "prediction": 2.833098,
+              "prediction_p10": 0.2,
+              "prediction_p90": 6.114286,
+              "confidence": "low",
+              "expected_minutes": 29.262427
+            },
+            {
+              "rank": 14,
+              "name": "Rice",
+              "prediction": 2.831517,
+              "prediction_p10": 0.0,
+              "prediction_p90": 7.260294,
+              "confidence": "low",
+              "expected_minutes": 31.675638
+            },
+            {
+              "rank": 15,
+              "name": "Van Hecke",
+              "prediction": 2.425162,
+              "prediction_p10": 0.282143,
+              "prediction_p90": 5.294643,
+              "confidence": "low",
+              "expected_minutes": 46.166163
+            },
+            {
+              "rank": 16,
+              "name": "Eze",
+              "prediction": 2.413081,
+              "prediction_p10": 0.166667,
+              "prediction_p90": 5.844697,
+              "confidence": "low",
+              "expected_minutes": 49.150209
+            },
+            {
+              "rank": 17,
+              "name": "Senesi",
+              "prediction": 2.408968,
+              "prediction_p10": 0.166667,
+              "prediction_p90": 6.0,
+              "confidence": "low",
+              "expected_minutes": 49.335795
+            },
+            {
+              "rank": 18,
+              "name": "J.Timber",
+              "prediction": 2.369867,
+              "prediction_p10": 0.152747,
+              "prediction_p90": 5.507143,
+              "confidence": "low",
+              "expected_minutes": 53.219217
+            },
+            {
+              "rank": 19,
+              "name": "Williams-Barnett",
+              "prediction": 2.322155,
+              "prediction_p10": 0.0,
+              "prediction_p90": 6.007692,
+              "confidence": "low",
+              "expected_minutes": 24.799358
+            },
+            {
+              "rank": 20,
+              "name": "Gallagher",
+              "prediction": 2.193006,
+              "prediction_p10": 0.164286,
+              "prediction_p90": 5.44026,
+              "confidence": "low",
+              "expected_minutes": 53.730272
+            },
+            {
+              "rank": 21,
+              "name": "Gray",
+              "prediction": 2.176954,
+              "prediction_p10": 0.165385,
+              "prediction_p90": 5.065441,
+              "confidence": "low",
+              "expected_minutes": 41.632224
+            },
+            {
+              "rank": 22,
+              "name": "Tonali",
+              "prediction": 2.11012,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.48,
+              "confidence": "low",
+              "expected_minutes": 43.973951
+            },
+            {
+              "rank": 23,
+              "name": "Calafiori",
+              "prediction": 2.105875,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.157143,
+              "confidence": "low",
+              "expected_minutes": 36.398553
+            },
+            {
+              "rank": 24,
+              "name": "Udogie",
+              "prediction": 2.097885,
+              "prediction_p10": 0.127143,
+              "prediction_p90": 5.096104,
+              "confidence": "low",
+              "expected_minutes": 48.575431
+            },
+            {
+              "rank": 25,
+              "name": "Pedro Porro",
+              "prediction": 2.062352,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.616346,
+              "confidence": "low",
+              "expected_minutes": 41.017028
+            },
+            {
+              "rank": 26,
+              "name": "Robertson",
+              "prediction": 2.03512,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.0,
+              "confidence": "low",
+              "expected_minutes": 35.171801
+            },
+            {
+              "rank": 27,
+              "name": "Saka",
+              "prediction": 1.988768,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.5,
+              "confidence": "low",
+              "expected_minutes": 6.393038
+            },
+            {
+              "rank": 28,
+              "name": "Bentancur",
+              "prediction": 1.914621,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.310256,
+              "confidence": "low",
+              "expected_minutes": 27.325244
+            },
+            {
+              "rank": 29,
+              "name": "Kinsky",
+              "prediction": 1.767312,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.647727,
+              "confidence": "low",
+              "expected_minutes": 47.053062
+            },
+            {
+              "rank": 30,
+              "name": "Tzolis",
+              "prediction": 1.713892,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.6025,
+              "confidence": "low",
+              "expected_minutes": 22.324548
+            },
+            {
+              "rank": 31,
+              "name": "Sávio",
+              "prediction": 1.663437,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.342857,
+              "confidence": "low",
+              "expected_minutes": 44.459796
+            },
+            {
+              "rank": 32,
+              "name": "Zubimendi",
+              "prediction": 1.642229,
+              "prediction_p10": 0.0,
+              "prediction_p90": 5.163462,
+              "confidence": "low",
+              "expected_minutes": 9.154018
+            },
+            {
+              "rank": 33,
+              "name": "Van de Ven",
+              "prediction": 1.615042,
+              "prediction_p10": 0.0,
+              "prediction_p90": 4.557143,
+              "confidence": "low",
+              "expected_minutes": 38.897804
+            },
+            {
+              "rank": 34,
+              "name": "Dowman",
+              "prediction": 1.443024,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.625,
+              "confidence": "medium",
+              "expected_minutes": 7.661636
+            },
+            {
+              "rank": 35,
+              "name": "Arrizabalaga",
+              "prediction": 1.386702,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.225,
+              "confidence": "medium",
+              "expected_minutes": 11.687541
+            },
+            {
+              "rank": 36,
+              "name": "Hincapie",
+              "prediction": 1.350594,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.3375,
+              "confidence": "medium",
+              "expected_minutes": 38.016849
+            },
+            {
+              "rank": 37,
+              "name": "Merino",
+              "prediction": 1.234604,
+              "prediction_p10": 0.0,
+              "prediction_p90": 3.142222,
+              "confidence": "medium",
+              "expected_minutes": 13.059747
+            },
+            {
+              "rank": 38,
+              "name": "Vicario",
+              "prediction": 1.185293,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.91,
+              "confidence": "medium",
+              "expected_minutes": 4.748043
+            },
+            {
+              "rank": 39,
+              "name": "Bergvall",
+              "prediction": 1.180852,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.91,
+              "confidence": "medium",
+              "expected_minutes": 16.299719
+            },
+            {
+              "rank": 40,
+              "name": "Kulusevski",
+              "prediction": 1.058978,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.6,
+              "confidence": "medium",
+              "expected_minutes": 14.54721
+            },
+            {
+              "rank": 41,
+              "name": "Lewis-Skelly",
+              "prediction": 0.988027,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.5,
+              "confidence": "medium",
+              "expected_minutes": 26.606874
+            },
+            {
+              "rank": 42,
+              "name": "Xavi",
+              "prediction": 0.821493,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.803333,
+              "confidence": "medium",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 43,
+              "name": "Odobert",
+              "prediction": 0.779362,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.44026,
+              "confidence": "medium",
+              "expected_minutes": 2.773764
+            },
+            {
+              "rank": 44,
+              "name": "Saliba",
+              "prediction": 0.712647,
+              "prediction_p10": 0.0,
+              "prediction_p90": 2.34,
+              "confidence": "medium",
+              "expected_minutes": 0.056504
+            },
+            {
+              "rank": 45,
+              "name": "Dubravka",
+              "prediction": 0.476588,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.801818,
+              "confidence": "high",
+              "expected_minutes": 3.389056
+            },
+            {
+              "rank": 46,
+              "name": "White",
+              "prediction": 0.459369,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.287143,
+              "confidence": "high",
+              "expected_minutes": 3.336446
+            },
+            {
+              "rank": 47,
+              "name": "Nwaneri",
+              "prediction": 0.366596,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 48,
+              "name": "Tel",
+              "prediction": 0.357224,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.063942,
+              "confidence": "high",
+              "expected_minutes": 10.621128
+            },
+            {
+              "rank": 49,
+              "name": "Tosin",
+              "prediction": 0.320071,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.891667,
+              "confidence": "high",
+              "expected_minutes": 6.284936
+            },
+            {
+              "rank": 50,
+              "name": "Mudryk",
+              "prediction": 0.29478,
+              "prediction_p10": 0.0,
+              "prediction_p90": 1.0,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 51,
+              "name": "Richarlison",
+              "prediction": 0.252224,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.669231,
+              "confidence": "high",
+              "expected_minutes": 1.8133
+            },
+            {
+              "rank": 52,
+              "name": "Davies",
+              "prediction": 0.248394,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.787143,
+              "confidence": "high",
+              "expected_minutes": 1.787265
+            },
+            {
+              "rank": 53,
+              "name": "Nelson",
+              "prediction": 0.239686,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.752778,
+              "confidence": "high",
+              "expected_minutes": 12.724749
+            },
+            {
+              "rank": 54,
+              "name": "Romero",
+              "prediction": 0.196969,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.700588,
+              "confidence": "high",
+              "expected_minutes": 2.933834
+            },
+            {
+              "rank": 55,
+              "name": "Fábio Vieira",
+              "prediction": 0.172538,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.380357,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 56,
+              "name": "G.Jesus",
+              "prediction": 0.172482,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.5,
+              "confidence": "high",
+              "expected_minutes": 4.588688
+            },
+            {
+              "rank": 57,
+              "name": "Spence",
+              "prediction": 0.144717,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.5,
+              "confidence": "high",
+              "expected_minutes": 0.018571
+            },
+            {
+              "rank": 58,
+              "name": "Mosquera",
+              "prediction": 0.133788,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.444444,
+              "confidence": "high",
+              "expected_minutes": 9.865534
+            },
+            {
+              "rank": 59,
+              "name": "P.M.Sarr",
+              "prediction": 0.088565,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.417857,
+              "confidence": "high",
+              "expected_minutes": 3.489537
+            },
+            {
+              "rank": 60,
+              "name": "Martinelli",
+              "prediction": 0.08274,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.08274,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 61,
+              "name": "Meslier",
+              "prediction": 0.070694,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.168182,
+              "confidence": "high",
+              "expected_minutes": 1.590023
+            },
+            {
+              "rank": 62,
+              "name": "Austin",
+              "prediction": 0.064845,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.334375,
+              "confidence": "high",
+              "expected_minutes": 0.0
+            },
+            {
+              "rank": 63,
+              "name": "Scarlett",
+              "prediction": 0.059026,
+              "prediction_p10": 0.0,
+              "prediction_p90": 0.253571,
+              "confidence": "high",
+              "expected_minutes": 1.022375
+            },
+            {
+              "rank": 64,
+              "name": "Phillips",
+              "prediction": 0.04016,
+              "prediction_p10": 0.031808,
+              "prediction_p90": 0.049336,
               "confidence": "high",
               "expected_minutes": 1.022375
             },
