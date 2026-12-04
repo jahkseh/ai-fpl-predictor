@@ -1,5 +1,225 @@
 {
-  "available": false,
+  "available": true,
+  "source": "official_fpl_api",
   "gameweek": 13,
-  "reason": "gameweek not marked finished by the official FPL API"
+  "prediction_scope": "full_player_pool",
+  "players_expected": 675,
+  "players_evaluated": 652,
+  "players_unmatched": 23,
+  "player_match_rate": 0.966,
+  "mae": 1.191,
+  "rmse": 1.959,
+  "mean_error": 0.206,
+  "p10_p90_coverage": 0.748,
+  "diagnostics": {
+    "by_position": [
+      {
+        "position": "Defender",
+        "players": 219,
+        "mae": 1.302,
+        "rmse": 2.091,
+        "mean_error": 0.008
+      },
+      {
+        "position": "Forward",
+        "players": 77,
+        "mae": 1.404,
+        "rmse": 2.233,
+        "mean_error": 0.345
+      },
+      {
+        "position": "Goalkeeper",
+        "players": 70,
+        "mae": 0.641,
+        "rmse": 1.286,
+        "mean_error": 0.176
+      },
+      {
+        "position": "Midfielder",
+        "players": 286,
+        "mae": 1.184,
+        "rmse": 1.912,
+        "mean_error": 0.328
+      }
+    ],
+    "by_confidence": [
+      {
+        "confidence": "high",
+        "players": 265,
+        "mae": 0.207,
+        "rmse": 0.559,
+        "mean_error": 0.097
+      },
+      {
+        "confidence": "low",
+        "players": 283,
+        "mae": 2.117,
+        "rmse": 2.738,
+        "mean_error": 0.366
+      },
+      {
+        "confidence": "medium",
+        "players": 104,
+        "mae": 1.18,
+        "rmse": 1.694,
+        "mean_error": 0.049
+      }
+    ],
+    "by_expected_minutes": [
+      {
+        "expected_minutes_band": "0-29",
+        "players": 363,
+        "mae": 0.481,
+        "rmse": 0.967,
+        "mean_error": 0.212
+      },
+      {
+        "expected_minutes_band": "30-59",
+        "players": 148,
+        "mae": 2.078,
+        "rmse": 2.819,
+        "mean_error": -0.023
+      },
+      {
+        "expected_minutes_band": "60-89",
+        "players": 141,
+        "mae": 2.09,
+        "rmse": 2.646,
+        "mean_error": 0.431
+      }
+    ],
+    "largest_absolute_errors": [
+      {
+        "name": "Barnes",
+        "team": "Newcastle",
+        "position": "Midfielder",
+        "prediction": 3.353971,
+        "actual": 15.0,
+        "error": -11.646,
+        "absolute_error": 11.646,
+        "expected_minutes": 84.954831,
+        "confidence": "low",
+        "p10": 0.888889,
+        "p90": 7.311667
+      },
+      {
+        "name": "Thomas-Asante",
+        "team": "Coventry City",
+        "position": "Forward",
+        "prediction": 2.727499,
+        "actual": 13.0,
+        "error": -10.273,
+        "absolute_error": 10.273,
+        "expected_minutes": 39.127876,
+        "confidence": "low",
+        "p10": 0.0,
+        "p90": 6.503846
+      },
+      {
+        "name": "F.Kad\u0131o\u011flu",
+        "team": "Brighton",
+        "position": "Defender",
+        "prediction": 1.75942,
+        "actual": 10.0,
+        "error": -8.241,
+        "absolute_error": 8.241,
+        "expected_minutes": 48.549352,
+        "confidence": "low",
+        "p10": 0.0,
+        "p90": 4.8
+      },
+      {
+        "name": "Yates",
+        "team": "Nott'm Forest",
+        "position": "Midfielder",
+        "prediction": 1.784368,
+        "actual": 10.0,
+        "error": -8.216,
+        "absolute_error": 8.216,
+        "expected_minutes": 37.514295,
+        "confidence": "low",
+        "p10": 0.0,
+        "p90": 4.428571
+      },
+      {
+        "name": "O'Brien",
+        "team": "Everton",
+        "position": "Defender",
+        "prediction": 2.01365,
+        "actual": 10.0,
+        "error": -7.986,
+        "absolute_error": 7.986,
+        "expected_minutes": 62.210893,
+        "confidence": "low",
+        "p10": 0.0,
+        "p90": 5.145238
+      },
+      {
+        "name": "White",
+        "team": "Arsenal",
+        "position": "Defender",
+        "prediction": 0.40768,
+        "actual": 8.0,
+        "error": -7.592,
+        "absolute_error": 7.592,
+        "expected_minutes": 10.601155,
+        "confidence": "high",
+        "p10": 0.0,
+        "p90": 1.255
+      },
+      {
+        "name": "Enzo",
+        "team": "Man City",
+        "position": "Midfielder",
+        "prediction": 3.474652,
+        "actual": 11.0,
+        "error": -7.525,
+        "absolute_error": 7.525,
+        "expected_minutes": 38.609734,
+        "confidence": "low",
+        "p10": 0.4,
+        "p90": 8.145238
+      },
+      {
+        "name": "Est\u00eav\u00e3o",
+        "team": "Chelsea",
+        "position": "Midfielder",
+        "prediction": 2.072513,
+        "actual": 9.0,
+        "error": -6.927,
+        "absolute_error": 6.927,
+        "expected_minutes": 37.577829,
+        "confidence": "low",
+        "p10": 0.1225,
+        "p90": 5.322672
+      },
+      {
+        "name": "O.Dango",
+        "team": "Brentford",
+        "position": "Midfielder",
+        "prediction": 3.329319,
+        "actual": 10.0,
+        "error": -6.671,
+        "absolute_error": 6.671,
+        "expected_minutes": 45.583114,
+        "confidence": "low",
+        "p10": 0.775,
+        "p90": 7.091818
+      },
+      {
+        "name": "Verbruggen",
+        "team": "Brighton",
+        "position": "Goalkeeper",
+        "prediction": 3.352705,
+        "actual": 10.0,
+        "error": -6.647,
+        "absolute_error": 6.647,
+        "expected_minutes": 83.014583,
+        "confidence": "low",
+        "p10": 0.816364,
+        "p90": 6.819697
+      }
+    ]
+  },
+  "note": "Measured against frozen full eligible-player predictions matched to official FPL points. Player match rate reflects unmatched player-name records. Segment metrics are descriptive and should not drive model changes until several gameweeks provide adequate samples."
 }

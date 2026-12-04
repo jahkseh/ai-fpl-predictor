@@ -55,7 +55,18 @@
       "p10_p90_coverage": 0.733,
       "source": "official_fpl_api",
       "note": "Measured against frozen full eligible-player predictions matched to official FPL points. Player match rate reflects unmatched player-name records. Segment metrics are descriptive and should not drive model changes until several gameweeks provide adequate samples."
+    },
+    {
+      "gameweek": 13,
+      "players_evaluated": 652,
+      "players_unmatched": 23,
+      "mae": 1.191,
+      "rmse": 1.959,
+      "mean_error": 0.206,
+      "p10_p90_coverage": 0.748,
+      "source": "official_fpl_api",
+      "note": "Measured against frozen full eligible-player predictions matched to official FPL points. Player match rate reflects unmatched player-name records. Segment metrics are descriptive and should not drive model changes until several gameweeks provide adequate samples."
     }
   ],
-  "gameweek_count": 5
+  "gameweek_count": 6
 }
