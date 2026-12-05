@@ -1,24 +1,24 @@
 {
   "season": "2026/27",
   "data_gameweek": 13,
-  "next_gameweek": 14,
-  "generated_at_utc": "2026-12-05T03:08:05.742688+00:00",
+  "next_gameweek": 15,
+  "generated_at_utc": "2026-12-05T12:07:19.398639+00:00",
   "picks": [
     {
       "name": "Barcola",
       "team": "Liverpool",
       "position": "Midfielder",
       "ownership": 4.2,
-      "prediction": 6.068369,
-      "differential_score": 5.813,
+      "prediction": 6.104295,
+      "differential_score": 5.848,
       "price": 8.1,
       "form": 4.8,
       "fixture": {
-        "home": "Chelsea",
-        "away": "Liverpool",
-        "is_home": false,
-        "kickoff": "2026-12-05T12:30:00",
-        "match_id": "26-27-prem-chelsea-vs-liverpool"
+        "home": "Liverpool",
+        "away": "Leeds",
+        "is_home": true,
+        "kickoff": "2026-12-12T15:00:00",
+        "match_id": "26-27-prem-liverpool-vs-leeds-united"
       }
     },
     {
@@ -26,16 +26,16 @@
       "team": "Fulham",
       "position": "Forward",
       "ownership": 0.6,
-      "prediction": 5.3748,
-      "differential_score": 5.343,
+      "prediction": 5.351377,
+      "differential_score": 5.319,
       "price": 5.3,
       "form": 7.5,
       "fixture": {
-        "home": "Everton",
-        "away": "Fulham",
-        "is_home": false,
-        "kickoff": "2026-12-06T14:00:00",
-        "match_id": "26-27-prem-everton-vs-fulham"
+        "home": "Fulham",
+        "away": "Brentford",
+        "is_home": true,
+        "kickoff": "2026-12-12T15:00:00",
+        "match_id": "26-27-prem-fulham-vs-brentford"
       }
     },
     {
@@ -43,50 +43,50 @@
       "team": "Aston Villa",
       "position": "Midfielder",
       "ownership": 0.1,
-      "prediction": 4.772837,
-      "differential_score": 4.768,
+      "prediction": 4.505041,
+      "differential_score": 4.501,
       "price": 5.5,
       "form": 5.2,
       "fixture": {
-        "home": "Aston Villa",
-        "away": "Crystal Palace",
-        "is_home": true,
-        "kickoff": "2026-12-05T15:00:00",
-        "match_id": "26-27-prem-aston-villa-vs-crystal-palace"
+        "home": "Coventry City",
+        "away": "Aston Villa",
+        "is_home": false,
+        "kickoff": "2026-12-13T16:30:00",
+        "match_id": "26-27-prem-coventry-city-vs-aston-villa"
       }
     },
     {
       "name": "Thomas-Asante",
       "team": "Coventry City",
       "position": "Forward",
-      "ownership": 0.9,
-      "prediction": 4.377957,
-      "differential_score": 4.339,
+      "ownership": 1.0,
+      "prediction": 4.545078,
+      "differential_score": 4.5,
       "price": 5.0,
       "form": 4.8,
       "fixture": {
-        "home": "Man Utd",
-        "away": "Coventry City",
-        "is_home": false,
-        "kickoff": "2026-12-05T15:00:00",
-        "match_id": "26-27-prem-manchester-united-vs-coventry-city"
+        "home": "Coventry City",
+        "away": "Aston Villa",
+        "is_home": true,
+        "kickoff": "2026-12-13T16:30:00",
+        "match_id": "26-27-prem-coventry-city-vs-aston-villa"
       }
     },
     {
-      "name": "Murillo",
-      "team": "Nott'm Forest",
-      "position": "Defender",
-      "ownership": 2.0,
-      "prediction": 4.263371,
-      "differential_score": 4.178,
-      "price": 5.5,
-      "form": 2.8,
+      "name": "Enzo",
+      "team": "Man City",
+      "position": "Midfielder",
+      "ownership": 3.7,
+      "prediction": 4.509444,
+      "differential_score": 4.343,
+      "price": 6.8,
+      "form": 5.0,
       "fixture": {
-        "home": "Nott'm Forest",
-        "away": "Brighton",
+        "home": "Man City",
+        "away": "Chelsea",
         "is_home": true,
-        "kickoff": "2026-12-05T17:30:00",
-        "match_id": "26-27-prem-nottingham-forest-vs-brighton-hove-albion"
+        "kickoff": "2026-12-12T17:30:00",
+        "match_id": "26-27-prem-manchester-city-vs-chelsea"
       }
     }
   ]
