@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-07T02:42:15.882345+00:00",
+  "updated_at": "2026-12-07T13:34:51.093744+00:00",
   "source": "official_fpl_api",
   "gameweeks": [
     {
@@ -13026,6 +13026,2540 @@
               "actual": 1.0,
               "difference": 0.1,
               "minutes": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameweek": 14,
+      "available": true,
+      "players_compared": 308,
+      "mae": 2.11,
+      "within_two": 198,
+      "average_bias": 0.28,
+      "fixtures": [
+        {
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "players": [
+            {
+              "name": "Gomes",
+              "rank": 1,
+              "prediction": 4.77,
+              "actual": 1.0,
+              "difference": -3.77,
+              "minutes": 59
+            },
+            {
+              "name": "Manzambi",
+              "rank": 2,
+              "prediction": 4.54,
+              "actual": 1.0,
+              "difference": -3.54,
+              "minutes": 45
+            },
+            {
+              "name": "Richards",
+              "rank": 3,
+              "prediction": 4.03,
+              "actual": 1.0,
+              "difference": -3.03,
+              "minutes": 90
+            },
+            {
+              "name": "N.Jackson",
+              "rank": 4,
+              "prediction": 4.03,
+              "actual": 1.0,
+              "difference": -3.03,
+              "minutes": 59
+            },
+            {
+              "name": "Maatsen",
+              "rank": 5,
+              "prediction": 3.63,
+              "actual": 0.0,
+              "difference": -3.63,
+              "minutes": 90
+            },
+            {
+              "name": "Henderson",
+              "rank": 6,
+              "prediction": 3.54,
+              "actual": 2.0,
+              "difference": -1.54,
+              "minutes": 90
+            },
+            {
+              "name": "McGinn",
+              "rank": 7,
+              "prediction": 3.53,
+              "actual": 2.0,
+              "difference": -1.53,
+              "minutes": 77
+            },
+            {
+              "name": "McNeil",
+              "rank": 8,
+              "prediction": 3.33,
+              "actual": 1.0,
+              "difference": -2.33,
+              "minutes": 21
+            },
+            {
+              "name": "Strand Larsen",
+              "rank": 9,
+              "prediction": 3.18,
+              "actual": 1.0,
+              "difference": -2.18,
+              "minutes": 12
+            },
+            {
+              "name": "Alysson",
+              "rank": 10,
+              "prediction": 3.15,
+              "actual": 6.0,
+              "difference": 2.85,
+              "minutes": 45
+            },
+            {
+              "name": "Suzuki",
+              "rank": 11,
+              "prediction": 2.97,
+              "actual": 1.0,
+              "difference": -1.97,
+              "minutes": 90
+            },
+            {
+              "name": "Mbaye",
+              "rank": 12,
+              "prediction": 2.97,
+              "actual": 10.0,
+              "difference": 7.03,
+              "minutes": 45
+            },
+            {
+              "name": "Buend\u00eda",
+              "rank": 13,
+              "prediction": 2.94,
+              "actual": 5.0,
+              "difference": 2.06,
+              "minutes": 90
+            },
+            {
+              "name": "Yeremy",
+              "rank": 14,
+              "prediction": 2.93,
+              "actual": 12.0,
+              "difference": 9.07,
+              "minutes": 76
+            },
+            {
+              "name": "Wharton",
+              "rank": 15,
+              "prediction": 2.87,
+              "actual": 2.0,
+              "difference": -0.87,
+              "minutes": 87
+            },
+            {
+              "name": "Kamada",
+              "rank": 16,
+              "prediction": 2.85,
+              "actual": 2.0,
+              "difference": -0.85,
+              "minutes": 90
+            },
+            {
+              "name": "Mateta",
+              "rank": 17,
+              "prediction": 2.84,
+              "actual": 13.0,
+              "difference": 10.16,
+              "minutes": 77
+            },
+            {
+              "name": "Madjo",
+              "rank": 18,
+              "prediction": 2.81,
+              "actual": 5.0,
+              "difference": 2.19,
+              "minutes": 30
+            },
+            {
+              "name": "Khalaili",
+              "rank": 19,
+              "prediction": 2.66,
+              "actual": -1.0,
+              "difference": -3.66,
+              "minutes": 13
+            },
+            {
+              "name": "Pau",
+              "rank": 20,
+              "prediction": 2.66,
+              "actual": 1.0,
+              "difference": -1.66,
+              "minutes": 90
+            },
+            {
+              "name": "Goretzka",
+              "rank": 23,
+              "prediction": 2.36,
+              "actual": 1.0,
+              "difference": -1.36,
+              "minutes": 30
+            },
+            {
+              "name": "Osorio",
+              "rank": 24,
+              "prediction": 2.33,
+              "actual": 5.0,
+              "difference": 2.67,
+              "minutes": 68
+            },
+            {
+              "name": "Timber",
+              "rank": 25,
+              "prediction": 2.13,
+              "actual": 1.0,
+              "difference": -1.13,
+              "minutes": 13
+            },
+            {
+              "name": "Harwood-Bellis",
+              "rank": 26,
+              "prediction": 2.06,
+              "actual": 1.0,
+              "difference": -1.06,
+              "minutes": 90
+            },
+            {
+              "name": "Lindel\u00f6f",
+              "rank": 28,
+              "prediction": 2.01,
+              "actual": 1.0,
+              "difference": -1.01,
+              "minutes": 90
+            },
+            {
+              "name": "Canvot",
+              "rank": 29,
+              "prediction": 2.0,
+              "actual": 2.0,
+              "difference": 0.0,
+              "minutes": 90
+            },
+            {
+              "name": "Disasi",
+              "rank": 30,
+              "prediction": 1.88,
+              "actual": 6.0,
+              "difference": 4.12,
+              "minutes": 90
+            },
+            {
+              "name": "Lerma",
+              "rank": 31,
+              "prediction": 1.86,
+              "actual": 1.0,
+              "difference": -0.86,
+              "minutes": 2
+            },
+            {
+              "name": "Cash",
+              "rank": 32,
+              "prediction": 1.72,
+              "actual": 0.0,
+              "difference": -1.72,
+              "minutes": 45
+            },
+            {
+              "name": "Chilwell",
+              "rank": 34,
+              "prediction": 1.36,
+              "actual": 5.0,
+              "difference": 3.64,
+              "minutes": 76
+            },
+            {
+              "name": "Mingueza",
+              "rank": 36,
+              "prediction": 1.19,
+              "actual": 1.0,
+              "difference": -0.19,
+              "minutes": 90
+            },
+            {
+              "name": "Barkley",
+              "rank": 38,
+              "prediction": 0.97,
+              "actual": 1.0,
+              "difference": 0.03,
+              "minutes": 12
+            }
+          ]
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Hull City",
+          "players": [
+            {
+              "name": "Evanilson",
+              "rank": 1,
+              "prediction": 4.91,
+              "actual": 2.0,
+              "difference": -2.91,
+              "minutes": 90
+            },
+            {
+              "name": "Tavernier",
+              "rank": 2,
+              "prediction": 4.56,
+              "actual": 2.0,
+              "difference": -2.56,
+              "minutes": 75
+            },
+            {
+              "name": "Rayan",
+              "rank": 3,
+              "prediction": 4.19,
+              "actual": 2.0,
+              "difference": -2.19,
+              "minutes": 62
+            },
+            {
+              "name": "Silva",
+              "rank": 5,
+              "prediction": 4.0,
+              "actual": 1.0,
+              "difference": -3.0,
+              "minutes": 90
+            },
+            {
+              "name": "Gourna-Douath",
+              "rank": 6,
+              "prediction": 3.82,
+              "actual": 9.0,
+              "difference": 5.18,
+              "minutes": 63
+            },
+            {
+              "name": "Truffert",
+              "rank": 7,
+              "prediction": 3.7,
+              "actual": 1.0,
+              "difference": -2.7,
+              "minutes": 90
+            },
+            {
+              "name": "Belloumi",
+              "rank": 8,
+              "prediction": 3.51,
+              "actual": 7.0,
+              "difference": 3.49,
+              "minutes": 26
+            },
+            {
+              "name": "Hill",
+              "rank": 9,
+              "prediction": 3.46,
+              "actual": 1.0,
+              "difference": -2.46,
+              "minutes": 90
+            },
+            {
+              "name": "Petrovi\u0107",
+              "rank": 10,
+              "prediction": 3.46,
+              "actual": 1.0,
+              "difference": -2.46,
+              "minutes": 90
+            },
+            {
+              "name": "Tzolakis",
+              "rank": 11,
+              "prediction": 3.26,
+              "actual": 11.0,
+              "difference": 7.74,
+              "minutes": 90
+            },
+            {
+              "name": "Smith",
+              "rank": 12,
+              "prediction": 3.01,
+              "actual": 1.0,
+              "difference": -2.01,
+              "minutes": 70
+            },
+            {
+              "name": "Kluivert",
+              "rank": 13,
+              "prediction": 2.9,
+              "actual": 2.0,
+              "difference": -0.9,
+              "minutes": 90
+            },
+            {
+              "name": "Crooks",
+              "rank": 14,
+              "prediction": 2.9,
+              "actual": 4.0,
+              "difference": 1.1,
+              "minutes": 90
+            },
+            {
+              "name": "Kroupi.Jr",
+              "rank": 15,
+              "prediction": 2.82,
+              "actual": 1.0,
+              "difference": -1.82,
+              "minutes": 27
+            },
+            {
+              "name": "Adams",
+              "rank": 16,
+              "prediction": 2.74,
+              "actual": 2.0,
+              "difference": -0.74,
+              "minutes": 62
+            },
+            {
+              "name": "Slater",
+              "rank": 17,
+              "prediction": 2.68,
+              "actual": 3.0,
+              "difference": 0.32,
+              "minutes": 90
+            },
+            {
+              "name": "Coyle",
+              "rank": 18,
+              "prediction": 2.63,
+              "actual": 1.0,
+              "difference": -1.63,
+              "minutes": 19
+            },
+            {
+              "name": "Thomas",
+              "rank": 19,
+              "prediction": 2.62,
+              "actual": 3.0,
+              "difference": 0.38,
+              "minutes": 70
+            },
+            {
+              "name": "Scott",
+              "rank": 20,
+              "prediction": 2.57,
+              "actual": 1.0,
+              "difference": -1.57,
+              "minutes": 62
+            },
+            {
+              "name": "Cho",
+              "rank": 21,
+              "prediction": 2.56,
+              "actual": 3.0,
+              "difference": 0.44,
+              "minutes": 63
+            },
+            {
+              "name": "Christie",
+              "rank": 23,
+              "prediction": 2.14,
+              "actual": 1.0,
+              "difference": -1.14,
+              "minutes": 27
+            },
+            {
+              "name": "Norton-Cuffy",
+              "rank": 25,
+              "prediction": 1.9,
+              "actual": 6.0,
+              "difference": 4.1,
+              "minutes": 70
+            },
+            {
+              "name": "Ajayi",
+              "rank": 26,
+              "prediction": 1.87,
+              "actual": 8.0,
+              "difference": 6.13,
+              "minutes": 90
+            },
+            {
+              "name": "Adli",
+              "rank": 27,
+              "prediction": 1.86,
+              "actual": 1.0,
+              "difference": -0.86,
+              "minutes": 14
+            },
+            {
+              "name": "Mendy",
+              "rank": 29,
+              "prediction": 1.58,
+              "actual": 8.0,
+              "difference": 6.42,
+              "minutes": 90
+            },
+            {
+              "name": "Cook",
+              "rank": 30,
+              "prediction": 1.2,
+              "actual": 1.0,
+              "difference": -0.2,
+              "minutes": 27
+            },
+            {
+              "name": "Brooks",
+              "rank": 31,
+              "prediction": 1.17,
+              "actual": 1.0,
+              "difference": -0.17,
+              "minutes": 19
+            },
+            {
+              "name": "Ansah",
+              "rank": 32,
+              "prediction": 1.11,
+              "actual": 1.0,
+              "difference": -0.11,
+              "minutes": 19
+            },
+            {
+              "name": "Egan",
+              "rank": 34,
+              "prediction": 1.03,
+              "actual": 8.0,
+              "difference": 6.97,
+              "minutes": 90
+            },
+            {
+              "name": "Hjert\u00f8-Dahl",
+              "rank": 39,
+              "prediction": 0.89,
+              "actual": 1.0,
+              "difference": 0.11,
+              "minutes": 26
+            },
+            {
+              "name": "Giles",
+              "rank": 40,
+              "prediction": 0.84,
+              "actual": 6.0,
+              "difference": 5.16,
+              "minutes": 88
+            },
+            {
+              "name": "McNair",
+              "rank": 70,
+              "prediction": 0.01,
+              "actual": 1.0,
+              "difference": 0.99,
+              "minutes": 1
+            }
+          ]
+        },
+        {
+          "home": "Brentford",
+          "away": "Man City",
+          "players": [
+            {
+              "name": "Haaland",
+              "rank": 1,
+              "prediction": 5.74,
+              "actual": 6.0,
+              "difference": 0.26,
+              "minutes": 90
+            },
+            {
+              "name": "Enzo",
+              "rank": 2,
+              "prediction": 4.3,
+              "actual": 3.0,
+              "difference": -1.3,
+              "minutes": 65
+            },
+            {
+              "name": "Doku",
+              "rank": 3,
+              "prediction": 4.04,
+              "actual": 1.0,
+              "difference": -3.04,
+              "minutes": 24
+            },
+            {
+              "name": "Anthony",
+              "rank": 4,
+              "prediction": 3.87,
+              "actual": 2.0,
+              "difference": -1.87,
+              "minutes": 66
+            },
+            {
+              "name": "Semenyo",
+              "rank": 5,
+              "prediction": 3.79,
+              "actual": 3.0,
+              "difference": -0.79,
+              "minutes": 65
+            },
+            {
+              "name": "Gu\u00e9hi",
+              "rank": 6,
+              "prediction": 3.64,
+              "actual": 2.0,
+              "difference": -1.64,
+              "minutes": 90
+            },
+            {
+              "name": "Damsgaard",
+              "rank": 7,
+              "prediction": 3.6,
+              "actual": 2.0,
+              "difference": -1.6,
+              "minutes": 84
+            },
+            {
+              "name": "Kayode",
+              "rank": 8,
+              "prediction": 3.57,
+              "actual": 2.0,
+              "difference": -1.57,
+              "minutes": 90
+            },
+            {
+              "name": "Donnarumma",
+              "rank": 9,
+              "prediction": 3.52,
+              "actual": 3.0,
+              "difference": -0.52,
+              "minutes": 90
+            },
+            {
+              "name": "Ndiaye",
+              "rank": 10,
+              "prediction": 3.44,
+              "actual": 1.0,
+              "difference": -2.44,
+              "minutes": 54
+            },
+            {
+              "name": "Anderson",
+              "rank": 11,
+              "prediction": 3.43,
+              "actual": 1.0,
+              "difference": -2.43,
+              "minutes": 90
+            },
+            {
+              "name": "Van den Berg",
+              "rank": 13,
+              "prediction": 3.34,
+              "actual": 2.0,
+              "difference": -1.34,
+              "minutes": 90
+            },
+            {
+              "name": "Ajer",
+              "rank": 14,
+              "prediction": 3.31,
+              "actual": 2.0,
+              "difference": -1.31,
+              "minutes": 90
+            },
+            {
+              "name": "O.Dango",
+              "rank": 15,
+              "prediction": 3.21,
+              "actual": 2.0,
+              "difference": -1.21,
+              "minutes": 90
+            },
+            {
+              "name": "Janelt",
+              "rank": 16,
+              "prediction": 3.21,
+              "actual": 2.0,
+              "difference": -1.21,
+              "minutes": 79
+            },
+            {
+              "name": "Lewis-Potter",
+              "rank": 17,
+              "prediction": 3.19,
+              "actual": 2.0,
+              "difference": -1.19,
+              "minutes": 66
+            },
+            {
+              "name": "Kelleher",
+              "rank": 18,
+              "prediction": 3.01,
+              "actual": 5.0,
+              "difference": 1.99,
+              "minutes": 90
+            },
+            {
+              "name": "Schade",
+              "rank": 19,
+              "prediction": 2.8,
+              "actual": 1.0,
+              "difference": -1.8,
+              "minutes": 23
+            },
+            {
+              "name": "Cherki",
+              "rank": 20,
+              "prediction": 2.73,
+              "actual": 1.0,
+              "difference": -1.73,
+              "minutes": 13
+            },
+            {
+              "name": "Gvardiol",
+              "rank": 21,
+              "prediction": 2.61,
+              "actual": 1.0,
+              "difference": -1.61,
+              "minutes": 24
+            },
+            {
+              "name": "M.Sangar\u00e9",
+              "rank": 22,
+              "prediction": 2.6,
+              "actual": 2.0,
+              "difference": -0.6,
+              "minutes": 66
+            },
+            {
+              "name": "Yarmoliuk",
+              "rank": 23,
+              "prediction": 2.45,
+              "actual": 0.0,
+              "difference": -2.45,
+              "minutes": 23
+            },
+            {
+              "name": "Bouaddi",
+              "rank": 25,
+              "prediction": 2.42,
+              "actual": 1.0,
+              "difference": -1.42,
+              "minutes": 35
+            },
+            {
+              "name": "O'Reilly",
+              "rank": 26,
+              "prediction": 2.39,
+              "actual": 11.0,
+              "difference": 8.61,
+              "minutes": 76
+            },
+            {
+              "name": "Matheus N.",
+              "rank": 27,
+              "prediction": 2.28,
+              "actual": 2.0,
+              "difference": -0.28,
+              "minutes": 90
+            },
+            {
+              "name": "Foden",
+              "rank": 28,
+              "prediction": 2.13,
+              "actual": 1.0,
+              "difference": -1.13,
+              "minutes": 35
+            },
+            {
+              "name": "R\u00faben",
+              "rank": 29,
+              "prediction": 1.82,
+              "actual": 4.0,
+              "difference": 2.18,
+              "minutes": 90
+            },
+            {
+              "name": "Diouf",
+              "rank": 31,
+              "prediction": 1.62,
+              "actual": 1.0,
+              "difference": -0.62,
+              "minutes": 23
+            },
+            {
+              "name": "Jensen",
+              "rank": 32,
+              "prediction": 1.55,
+              "actual": 1.0,
+              "difference": -0.55,
+              "minutes": 10
+            },
+            {
+              "name": "Kova\u010di\u0107",
+              "rank": 33,
+              "prediction": 1.25,
+              "actual": 1.0,
+              "difference": -0.25,
+              "minutes": 54
+            },
+            {
+              "name": "Carvalho",
+              "rank": 34,
+              "prediction": 1.19,
+              "actual": 1.0,
+              "difference": -0.19,
+              "minutes": 5
+            },
+            {
+              "name": "Thiago",
+              "rank": 37,
+              "prediction": 0.76,
+              "actual": 9.0,
+              "difference": 8.24,
+              "minutes": 90
+            }
+          ]
+        },
+        {
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "players": [
+            {
+              "name": "Barcola",
+              "rank": 1,
+              "prediction": 6.07,
+              "actual": -2.0,
+              "difference": -8.07,
+              "minutes": 59
+            },
+            {
+              "name": "Palmer",
+              "rank": 2,
+              "prediction": 5.27,
+              "actual": 5.0,
+              "difference": -0.27,
+              "minutes": 82
+            },
+            {
+              "name": "Isak",
+              "rank": 3,
+              "prediction": 5.24,
+              "actual": 2.0,
+              "difference": -3.24,
+              "minutes": 63
+            },
+            {
+              "name": "Wirtz",
+              "rank": 4,
+              "prediction": 5.0,
+              "actual": 2.0,
+              "difference": -3.0,
+              "minutes": 82
+            },
+            {
+              "name": "Rogers",
+              "rank": 5,
+              "prediction": 4.77,
+              "actual": 3.0,
+              "difference": -1.77,
+              "minutes": 90
+            },
+            {
+              "name": "Szoboszlai",
+              "rank": 6,
+              "prediction": 4.75,
+              "actual": 2.0,
+              "difference": -2.75,
+              "minutes": 90
+            },
+            {
+              "name": "Virgil",
+              "rank": 7,
+              "prediction": 4.26,
+              "actual": 1.0,
+              "difference": -3.26,
+              "minutes": 90
+            },
+            {
+              "name": "Martinez",
+              "rank": 8,
+              "prediction": 3.93,
+              "actual": 5.0,
+              "difference": 1.07,
+              "minutes": 90
+            },
+            {
+              "name": "Araujo",
+              "rank": 9,
+              "prediction": 3.89,
+              "actual": 2.0,
+              "difference": -1.89,
+              "minutes": 82
+            },
+            {
+              "name": "Ngumoha",
+              "rank": 10,
+              "prediction": 3.74,
+              "actual": 1.0,
+              "difference": -2.74,
+              "minutes": 7
+            },
+            {
+              "name": "Emegha",
+              "rank": 11,
+              "prediction": 3.73,
+              "actual": 4.0,
+              "difference": 0.27,
+              "minutes": 29
+            },
+            {
+              "name": "Jacquet",
+              "rank": 12,
+              "prediction": 3.44,
+              "actual": 1.0,
+              "difference": -2.44,
+              "minutes": 90
+            },
+            {
+              "name": "Neto",
+              "rank": 13,
+              "prediction": 3.34,
+              "actual": 7.0,
+              "difference": 3.66,
+              "minutes": 82
+            },
+            {
+              "name": "A.Becker",
+              "rank": 14,
+              "prediction": 2.95,
+              "actual": 3.0,
+              "difference": 0.05,
+              "minutes": 90
+            },
+            {
+              "name": "Munoz",
+              "rank": 15,
+              "prediction": 2.95,
+              "actual": 1.0,
+              "difference": -1.95,
+              "minutes": 90
+            },
+            {
+              "name": "Mac Allister",
+              "rank": 16,
+              "prediction": 2.91,
+              "actual": 1.0,
+              "difference": -1.91,
+              "minutes": 63
+            },
+            {
+              "name": "Caicedo",
+              "rank": 18,
+              "prediction": 2.75,
+              "actual": 16.0,
+              "difference": 13.25,
+              "minutes": 90
+            },
+            {
+              "name": "Chavarria",
+              "rank": 19,
+              "prediction": 2.63,
+              "actual": 6.0,
+              "difference": 3.37,
+              "minutes": 90
+            },
+            {
+              "name": "Colwill",
+              "rank": 20,
+              "prediction": 2.55,
+              "actual": 5.0,
+              "difference": 2.45,
+              "minutes": 90
+            },
+            {
+              "name": "Est\u00eav\u00e3o",
+              "rank": 21,
+              "prediction": 2.39,
+              "actual": 8.0,
+              "difference": 5.61,
+              "minutes": 7
+            },
+            {
+              "name": "Kerkez",
+              "rank": 22,
+              "prediction": 2.36,
+              "actual": 1.0,
+              "difference": -1.36,
+              "minutes": 90
+            },
+            {
+              "name": "Acheampong",
+              "rank": 23,
+              "prediction": 2.22,
+              "actual": 6.0,
+              "difference": 3.78,
+              "minutes": 90
+            },
+            {
+              "name": "Lavia",
+              "rank": 24,
+              "prediction": 2.2,
+              "actual": 3.0,
+              "difference": 0.8,
+              "minutes": 90
+            },
+            {
+              "name": "Koumas",
+              "rank": 25,
+              "prediction": 2.17,
+              "actual": 1.0,
+              "difference": -1.17,
+              "minutes": 26
+            },
+            {
+              "name": "Nyoni",
+              "rank": 27,
+              "prediction": 2.14,
+              "actual": 1.0,
+              "difference": -1.14,
+              "minutes": 26
+            },
+            {
+              "name": "Gusto",
+              "rank": 28,
+              "prediction": 1.99,
+              "actual": 1.0,
+              "difference": -0.99,
+              "minutes": 17
+            },
+            {
+              "name": "Palestra",
+              "rank": 31,
+              "prediction": 1.55,
+              "actual": 6.0,
+              "difference": 4.45,
+              "minutes": 72
+            },
+            {
+              "name": "Welbeck",
+              "rank": 33,
+              "prediction": 1.4,
+              "actual": 2.0,
+              "difference": 0.6,
+              "minutes": 60
+            },
+            {
+              "name": "Barco",
+              "rank": 35,
+              "prediction": 1.29,
+              "actual": 1.0,
+              "difference": -0.29,
+              "minutes": 7
+            },
+            {
+              "name": "Gomez",
+              "rank": 40,
+              "prediction": 0.86,
+              "actual": 1.0,
+              "difference": 0.14,
+              "minutes": 7
+            },
+            {
+              "name": "McConnell",
+              "rank": 48,
+              "prediction": 0.31,
+              "actual": 1.0,
+              "difference": 0.69,
+              "minutes": 1
+            }
+          ]
+        },
+        {
+          "home": "Everton",
+          "away": "Fulham",
+          "players": [
+            {
+              "name": "Muniz",
+              "rank": 1,
+              "prediction": 5.37,
+              "actual": 4.0,
+              "difference": -1.37,
+              "minutes": 90
+            },
+            {
+              "name": "Pickford",
+              "rank": 2,
+              "prediction": 4.39,
+              "actual": 2.0,
+              "difference": -2.39,
+              "minutes": 90
+            },
+            {
+              "name": "Dewsbury-Hall",
+              "rank": 3,
+              "prediction": 4.21,
+              "actual": 10.0,
+              "difference": 5.79,
+              "minutes": 90
+            },
+            {
+              "name": "Garner",
+              "rank": 4,
+              "prediction": 4.09,
+              "actual": 4.0,
+              "difference": -0.09,
+              "minutes": 90
+            },
+            {
+              "name": "Mykolenko",
+              "rank": 5,
+              "prediction": 3.65,
+              "actual": 1.0,
+              "difference": -2.65,
+              "minutes": 90
+            },
+            {
+              "name": "Barry",
+              "rank": 6,
+              "prediction": 3.61,
+              "actual": 8.0,
+              "difference": 4.39,
+              "minutes": 90
+            },
+            {
+              "name": "Charles",
+              "rank": 7,
+              "prediction": 3.5,
+              "actual": 7.0,
+              "difference": 3.5,
+              "minutes": 90
+            },
+            {
+              "name": "Grealish",
+              "rank": 10,
+              "prediction": 3.33,
+              "actual": 2.0,
+              "difference": -1.33,
+              "minutes": 90
+            },
+            {
+              "name": "Branthwaite",
+              "rank": 12,
+              "prediction": 3.06,
+              "actual": 6.0,
+              "difference": 2.94,
+              "minutes": 90
+            },
+            {
+              "name": "Leno",
+              "rank": 13,
+              "prediction": 3.05,
+              "actual": 2.0,
+              "difference": -1.05,
+              "minutes": 90
+            },
+            {
+              "name": "Bassey",
+              "rank": 14,
+              "prediction": 2.89,
+              "actual": 0.0,
+              "difference": -2.89,
+              "minutes": 90
+            },
+            {
+              "name": "Iwobi",
+              "rank": 15,
+              "prediction": 2.88,
+              "actual": 1.0,
+              "difference": -1.88,
+              "minutes": 31
+            },
+            {
+              "name": "Berge",
+              "rank": 16,
+              "prediction": 2.86,
+              "actual": 2.0,
+              "difference": -0.86,
+              "minutes": 90
+            },
+            {
+              "name": "Hackney",
+              "rank": 17,
+              "prediction": 2.8,
+              "actual": 2.0,
+              "difference": -0.8,
+              "minutes": 85
+            },
+            {
+              "name": "Affengruber",
+              "rank": 18,
+              "prediction": 2.64,
+              "actual": 1.0,
+              "difference": -1.64,
+              "minutes": 90
+            },
+            {
+              "name": "Keane",
+              "rank": 19,
+              "prediction": 2.57,
+              "actual": 1.0,
+              "difference": -1.57,
+              "minutes": 90
+            },
+            {
+              "name": "Sessegnon",
+              "rank": 20,
+              "prediction": 2.54,
+              "actual": 1.0,
+              "difference": -1.54,
+              "minutes": 13
+            },
+            {
+              "name": "Larsson",
+              "rank": 21,
+              "prediction": 2.5,
+              "actual": 6.0,
+              "difference": 3.5,
+              "minutes": 29
+            },
+            {
+              "name": "Palacios",
+              "rank": 22,
+              "prediction": 2.39,
+              "actual": 1.0,
+              "difference": -1.39,
+              "minutes": 58
+            },
+            {
+              "name": "Armstrong",
+              "rank": 25,
+              "prediction": 2.11,
+              "actual": 1.0,
+              "difference": -1.11,
+              "minutes": 4
+            },
+            {
+              "name": "Tete",
+              "rank": 26,
+              "prediction": 2.06,
+              "actual": 7.0,
+              "difference": 4.94,
+              "minutes": 31
+            },
+            {
+              "name": "Robinson",
+              "rank": 28,
+              "prediction": 1.93,
+              "actual": 1.0,
+              "difference": -0.93,
+              "minutes": 90
+            },
+            {
+              "name": "George",
+              "rank": 29,
+              "prediction": 1.84,
+              "actual": 1.0,
+              "difference": -0.84,
+              "minutes": 4
+            },
+            {
+              "name": "R\u00f6hl",
+              "rank": 30,
+              "prediction": 1.7,
+              "actual": 2.0,
+              "difference": 0.3,
+              "minutes": 90
+            },
+            {
+              "name": "Dibling",
+              "rank": 32,
+              "prediction": 1.17,
+              "actual": 4.0,
+              "difference": 2.83,
+              "minutes": 85
+            },
+            {
+              "name": "Cairney",
+              "rank": 33,
+              "prediction": 1.12,
+              "actual": 1.0,
+              "difference": -0.12,
+              "minutes": 31
+            },
+            {
+              "name": "Castagne",
+              "rank": 34,
+              "prediction": 0.98,
+              "actual": 1.0,
+              "difference": 0.02,
+              "minutes": 58
+            },
+            {
+              "name": "Kevin",
+              "rank": 43,
+              "prediction": 0.25,
+              "actual": 2.0,
+              "difference": 1.75,
+              "minutes": 76
+            }
+          ]
+        },
+        {
+          "home": "Leeds",
+          "away": "Ipswich Town",
+          "players": [
+            {
+              "name": "Muharemovi\u0107",
+              "rank": 1,
+              "prediction": 3.81,
+              "actual": 4.0,
+              "difference": 0.19,
+              "minutes": 90
+            },
+            {
+              "name": "Calvert-Lewin",
+              "rank": 2,
+              "prediction": 3.74,
+              "actual": 13.0,
+              "difference": 9.26,
+              "minutes": 90
+            },
+            {
+              "name": "Enciso",
+              "rank": 3,
+              "prediction": 3.72,
+              "actual": 1.0,
+              "difference": -2.72,
+              "minutes": 63
+            },
+            {
+              "name": "Ampadu",
+              "rank": 4,
+              "prediction": 3.61,
+              "actual": 2.0,
+              "difference": -1.61,
+              "minutes": 90
+            },
+            {
+              "name": "Emersonn",
+              "rank": 5,
+              "prediction": 3.44,
+              "actual": 2.0,
+              "difference": -1.44,
+              "minutes": 74
+            },
+            {
+              "name": "Trafford",
+              "rank": 6,
+              "prediction": 3.38,
+              "actual": 2.0,
+              "difference": -1.38,
+              "minutes": 90
+            },
+            {
+              "name": "Ouattara",
+              "rank": 7,
+              "prediction": 3.33,
+              "actual": 1.0,
+              "difference": -2.33,
+              "minutes": 87
+            },
+            {
+              "name": "Bogle",
+              "rank": 8,
+              "prediction": 3.24,
+              "actual": 2.0,
+              "difference": -1.24,
+              "minutes": 90
+            },
+            {
+              "name": "Okafor",
+              "rank": 9,
+              "prediction": 3.2,
+              "actual": 1.0,
+              "difference": -2.2,
+              "minutes": 45
+            },
+            {
+              "name": "Longstaff",
+              "rank": 10,
+              "prediction": 3.15,
+              "actual": 3.0,
+              "difference": -0.15,
+              "minutes": 63
+            },
+            {
+              "name": "Flemming",
+              "rank": 11,
+              "prediction": 2.88,
+              "actual": 1.0,
+              "difference": -1.88,
+              "minutes": 15
+            },
+            {
+              "name": "O'Shea",
+              "rank": 12,
+              "prediction": 2.78,
+              "actual": 3.0,
+              "difference": 0.22,
+              "minutes": 90
+            },
+            {
+              "name": "Davis",
+              "rank": 14,
+              "prediction": 2.68,
+              "actual": 1.0,
+              "difference": -1.68,
+              "minutes": 90
+            },
+            {
+              "name": "Stach",
+              "rank": 15,
+              "prediction": 2.56,
+              "actual": 1.0,
+              "difference": -1.56,
+              "minutes": 26
+            },
+            {
+              "name": "Clarke",
+              "rank": 16,
+              "prediction": 2.54,
+              "actual": 4.0,
+              "difference": 1.46,
+              "minutes": 26
+            },
+            {
+              "name": "Gudmundsson",
+              "rank": 17,
+              "prediction": 2.45,
+              "actual": 2.0,
+              "difference": -0.45,
+              "minutes": 90
+            },
+            {
+              "name": "Aaronson",
+              "rank": 19,
+              "prediction": 2.37,
+              "actual": 1.0,
+              "difference": -1.37,
+              "minutes": 47
+            },
+            {
+              "name": "Diop",
+              "rank": 20,
+              "prediction": 2.35,
+              "actual": 1.0,
+              "difference": -1.35,
+              "minutes": 90
+            },
+            {
+              "name": "Luki\u0107",
+              "rank": 21,
+              "prediction": 2.33,
+              "actual": 1.0,
+              "difference": -1.33,
+              "minutes": 74
+            },
+            {
+              "name": "Fatawu",
+              "rank": 23,
+              "prediction": 2.25,
+              "actual": 2.0,
+              "difference": -0.25,
+              "minutes": 63
+            },
+            {
+              "name": "Walton",
+              "rank": 24,
+              "prediction": 2.24,
+              "actual": 1.0,
+              "difference": -1.24,
+              "minutes": 90
+            },
+            {
+              "name": "Tanaka",
+              "rank": 25,
+              "prediction": 2.21,
+              "actual": 2.0,
+              "difference": -0.21,
+              "minutes": 75
+            },
+            {
+              "name": "Elvedi",
+              "rank": 26,
+              "prediction": 2.14,
+              "actual": 8.0,
+              "difference": 5.86,
+              "minutes": 90
+            },
+            {
+              "name": "Justin",
+              "rank": 27,
+              "prediction": 2.05,
+              "actual": 1.0,
+              "difference": -1.05,
+              "minutes": 75
+            },
+            {
+              "name": "Wilson",
+              "rank": 28,
+              "prediction": 1.9,
+              "actual": 0.0,
+              "difference": -1.9,
+              "minutes": 14
+            },
+            {
+              "name": "Florentino",
+              "rank": 29,
+              "prediction": 1.54,
+              "actual": 9.0,
+              "difference": 7.46,
+              "minutes": 90
+            },
+            {
+              "name": "Maeda",
+              "rank": 30,
+              "prediction": 1.53,
+              "actual": 1.0,
+              "difference": -0.53,
+              "minutes": 26
+            },
+            {
+              "name": "Nmecha",
+              "rank": 32,
+              "prediction": 1.36,
+              "actual": 4.0,
+              "difference": 2.64,
+              "minutes": 14
+            },
+            {
+              "name": "Matusiwa",
+              "rank": 34,
+              "prediction": 1.33,
+              "actual": 1.0,
+              "difference": -0.33,
+              "minutes": 15
+            },
+            {
+              "name": "Greaves",
+              "rank": 37,
+              "prediction": 0.9,
+              "actual": 1.0,
+              "difference": 0.1,
+              "minutes": 90
+            },
+            {
+              "name": "Bijol",
+              "rank": 42,
+              "prediction": 0.53,
+              "actual": 1.0,
+              "difference": 0.47,
+              "minutes": 1
+            },
+            {
+              "name": "Kipr\u00e9",
+              "rank": 64,
+              "prediction": 0.01,
+              "actual": 1.0,
+              "difference": 0.99,
+              "minutes": 2
+            }
+          ]
+        },
+        {
+          "home": "Man Utd",
+          "away": "Coventry City",
+          "players": [
+            {
+              "name": "B. Fernandes",
+              "rank": 1,
+              "prediction": 6.94,
+              "actual": 16.0,
+              "difference": 9.06,
+              "minutes": 90
+            },
+            {
+              "name": "Thomas-Asante",
+              "rank": 2,
+              "prediction": 4.38,
+              "actual": 2.0,
+              "difference": -2.38,
+              "minutes": 78
+            },
+            {
+              "name": "Mbeumo",
+              "rank": 4,
+              "prediction": 3.38,
+              "actual": 2.0,
+              "difference": -1.38,
+              "minutes": 75
+            },
+            {
+              "name": "Rudoni",
+              "rank": 5,
+              "prediction": 3.38,
+              "actual": 8.0,
+              "difference": 4.62,
+              "minutes": 90
+            },
+            {
+              "name": "Lammens",
+              "rank": 6,
+              "prediction": 3.33,
+              "actual": 4.0,
+              "difference": 0.67,
+              "minutes": 90
+            },
+            {
+              "name": "Tielemans",
+              "rank": 7,
+              "prediction": 3.03,
+              "actual": 4.0,
+              "difference": 0.97,
+              "minutes": 90
+            },
+            {
+              "name": "Cherif",
+              "rank": 8,
+              "prediction": 2.84,
+              "actual": 1.0,
+              "difference": -1.84,
+              "minutes": 11
+            },
+            {
+              "name": "Torp",
+              "rank": 9,
+              "prediction": 2.81,
+              "actual": 4.0,
+              "difference": 1.19,
+              "minutes": 90
+            },
+            {
+              "name": "Grimes",
+              "rank": 10,
+              "prediction": 2.72,
+              "actual": 2.0,
+              "difference": -0.72,
+              "minutes": 61
+            },
+            {
+              "name": "Shaw",
+              "rank": 11,
+              "prediction": 2.71,
+              "actual": 1.0,
+              "difference": -1.71,
+              "minutes": 45
+            },
+            {
+              "name": "Dorgu",
+              "rank": 12,
+              "prediction": 2.68,
+              "actual": 0.0,
+              "difference": -2.68,
+              "minutes": 21
+            },
+            {
+              "name": "Pinnock",
+              "rank": 13,
+              "prediction": 2.66,
+              "actual": 2.0,
+              "difference": -0.66,
+              "minutes": 90
+            },
+            {
+              "name": "Cunha",
+              "rank": 14,
+              "prediction": 2.6,
+              "actual": 14.0,
+              "difference": 11.4,
+              "minutes": 68
+            },
+            {
+              "name": "Hamer",
+              "rank": 15,
+              "prediction": 2.59,
+              "actual": 0.0,
+              "difference": -2.59,
+              "minutes": 28
+            },
+            {
+              "name": "Thomas",
+              "rank": 16,
+              "prediction": 2.58,
+              "actual": 1.0,
+              "difference": -1.58,
+              "minutes": 90
+            },
+            {
+              "name": "Mfuni",
+              "rank": 17,
+              "prediction": 2.53,
+              "actual": 1.0,
+              "difference": -1.53,
+              "minutes": 90
+            },
+            {
+              "name": "Zirkzee",
+              "rank": 18,
+              "prediction": 2.51,
+              "actual": 1.0,
+              "difference": -1.51,
+              "minutes": 14
+            },
+            {
+              "name": "De Ligt",
+              "rank": 19,
+              "prediction": 2.44,
+              "actual": 2.0,
+              "difference": -0.44,
+              "minutes": 86
+            },
+            {
+              "name": "Gboho",
+              "rank": 20,
+              "prediction": 2.42,
+              "actual": 1.0,
+              "difference": -1.42,
+              "minutes": 45
+            },
+            {
+              "name": "Rushworth",
+              "rank": 21,
+              "prediction": 2.41,
+              "actual": 3.0,
+              "difference": 0.59,
+              "minutes": 90
+            },
+            {
+              "name": "Sakamoto",
+              "rank": 22,
+              "prediction": 2.34,
+              "actual": 2.0,
+              "difference": -0.34,
+              "minutes": 90
+            },
+            {
+              "name": "Dalot",
+              "rank": 24,
+              "prediction": 1.99,
+              "actual": 5.0,
+              "difference": 3.01,
+              "minutes": 90
+            },
+            {
+              "name": "Maguire",
+              "rank": 26,
+              "prediction": 1.88,
+              "actual": 2.0,
+              "difference": 0.12,
+              "minutes": 76
+            },
+            {
+              "name": "Dasilva",
+              "rank": 27,
+              "prediction": 1.75,
+              "actual": 1.0,
+              "difference": -0.75,
+              "minutes": 45
+            },
+            {
+              "name": "van Ewijk",
+              "rank": 29,
+              "prediction": 1.69,
+              "actual": 1.0,
+              "difference": -0.69,
+              "minutes": 62
+            },
+            {
+              "name": "Mason-Clark",
+              "rank": 31,
+              "prediction": 1.59,
+              "actual": 1.0,
+              "difference": -0.59,
+              "minutes": 28
+            },
+            {
+              "name": "Mount",
+              "rank": 32,
+              "prediction": 1.37,
+              "actual": 4.0,
+              "difference": 2.63,
+              "minutes": 90
+            },
+            {
+              "name": "Yoro",
+              "rank": 33,
+              "prediction": 1.34,
+              "actual": 1.0,
+              "difference": -0.34,
+              "minutes": 3
+            },
+            {
+              "name": "Mazraoui",
+              "rank": 35,
+              "prediction": 1.09,
+              "actual": 1.0,
+              "difference": -0.09,
+              "minutes": 14
+            },
+            {
+              "name": "Heaven",
+              "rank": 38,
+              "prediction": 0.82,
+              "actual": 1.0,
+              "difference": 0.18,
+              "minutes": 45
+            },
+            {
+              "name": "Andrey Santos",
+              "rank": 39,
+              "prediction": 0.79,
+              "actual": 4.0,
+              "difference": 3.21,
+              "minutes": 90
+            }
+          ]
+        },
+        {
+          "home": "Newcastle",
+          "away": "Sunderland",
+          "players": [
+            {
+              "name": "Mukiele",
+              "rank": 1,
+              "prediction": 3.96,
+              "actual": 8.0,
+              "difference": 4.04,
+              "minutes": 90
+            },
+            {
+              "name": "Thiaw",
+              "rank": 2,
+              "prediction": 3.94,
+              "actual": 2.0,
+              "difference": -1.94,
+              "minutes": 90
+            },
+            {
+              "name": "Barnes",
+              "rank": 3,
+              "prediction": 3.87,
+              "actual": 2.0,
+              "difference": -1.87,
+              "minutes": 90
+            },
+            {
+              "name": "L.Miley",
+              "rank": 4,
+              "prediction": 3.67,
+              "actual": 2.0,
+              "difference": -1.67,
+              "minutes": 90
+            },
+            {
+              "name": "O'Nien",
+              "rank": 5,
+              "prediction": 3.37,
+              "actual": 8.0,
+              "difference": 4.63,
+              "minutes": 90
+            },
+            {
+              "name": "Isidor",
+              "rank": 6,
+              "prediction": 3.32,
+              "actual": 5.0,
+              "difference": 1.68,
+              "minutes": 80
+            },
+            {
+              "name": "Horn\u00ed\u010dek",
+              "rank": 7,
+              "prediction": 3.29,
+              "actual": 2.0,
+              "difference": -1.29,
+              "minutes": 90
+            },
+            {
+              "name": "Osula",
+              "rank": 8,
+              "prediction": 3.28,
+              "actual": 2.0,
+              "difference": -1.28,
+              "minutes": 79
+            },
+            {
+              "name": "Roefs",
+              "rank": 9,
+              "prediction": 3.18,
+              "actual": 9.0,
+              "difference": 5.82,
+              "minutes": 90
+            },
+            {
+              "name": "J.Ramsey",
+              "rank": 10,
+              "prediction": 3.09,
+              "actual": 2.0,
+              "difference": -1.09,
+              "minutes": 79
+            },
+            {
+              "name": "Hume",
+              "rank": 11,
+              "prediction": 3.06,
+              "actual": 14.0,
+              "difference": 10.94,
+              "minutes": 90
+            },
+            {
+              "name": "Hall",
+              "rank": 12,
+              "prediction": 3.03,
+              "actual": 2.0,
+              "difference": -1.03,
+              "minutes": 90
+            },
+            {
+              "name": "Burn",
+              "rank": 13,
+              "prediction": 2.83,
+              "actual": 1.0,
+              "difference": -1.83,
+              "minutes": 90
+            },
+            {
+              "name": "Willock",
+              "rank": 14,
+              "prediction": 2.73,
+              "actual": 2.0,
+              "difference": -0.73,
+              "minutes": 62
+            },
+            {
+              "name": "Talbi",
+              "rank": 15,
+              "prediction": 2.6,
+              "actual": 3.0,
+              "difference": 0.4,
+              "minutes": 62
+            },
+            {
+              "name": "Sadiki",
+              "rank": 16,
+              "prediction": 2.54,
+              "actual": 5.0,
+              "difference": 2.46,
+              "minutes": 90
+            },
+            {
+              "name": "Ahoka",
+              "rank": 18,
+              "prediction": 2.37,
+              "actual": 5.0,
+              "difference": 2.63,
+              "minutes": 90
+            },
+            {
+              "name": "Reinildo",
+              "rank": 19,
+              "prediction": 2.33,
+              "actual": 8.0,
+              "difference": 5.67,
+              "minutes": 90
+            },
+            {
+              "name": "Elanga",
+              "rank": 20,
+              "prediction": 2.3,
+              "actual": 2.0,
+              "difference": -0.3,
+              "minutes": 79
+            },
+            {
+              "name": "Dedi\u0107",
+              "rank": 21,
+              "prediction": 2.23,
+              "actual": -2.0,
+              "difference": -4.23,
+              "minutes": 29
+            },
+            {
+              "name": "Fernandez-Pardo",
+              "rank": 23,
+              "prediction": 2.22,
+              "actual": 1.0,
+              "difference": -1.22,
+              "minutes": 10
+            },
+            {
+              "name": "Livramento",
+              "rank": 25,
+              "prediction": 1.87,
+              "actual": 1.0,
+              "difference": -0.87,
+              "minutes": 21
+            },
+            {
+              "name": "Rigg",
+              "rank": 26,
+              "prediction": 1.82,
+              "actual": 3.0,
+              "difference": 1.18,
+              "minutes": 90
+            },
+            {
+              "name": "Danso",
+              "rank": 27,
+              "prediction": 1.64,
+              "actual": 7.0,
+              "difference": 5.36,
+              "minutes": 90
+            },
+            {
+              "name": "J.Murphy",
+              "rank": 28,
+              "prediction": 1.6,
+              "actual": 1.0,
+              "difference": -0.6,
+              "minutes": 10
+            },
+            {
+              "name": "N.Gonzalez",
+              "rank": 32,
+              "prediction": 1.27,
+              "actual": 1.0,
+              "difference": -0.27,
+              "minutes": 10
+            },
+            {
+              "name": "N.Angulo",
+              "rank": 35,
+              "prediction": 1.04,
+              "actual": 1.0,
+              "difference": -0.04,
+              "minutes": 27
+            },
+            {
+              "name": "Tutierov",
+              "rank": 37,
+              "prediction": 0.86,
+              "actual": 1.0,
+              "difference": 0.14,
+              "minutes": 9
+            },
+            {
+              "name": "Joelinton",
+              "rank": 44,
+              "prediction": 0.38,
+              "actual": 1.0,
+              "difference": 0.62,
+              "minutes": 27
+            }
+          ]
+        },
+        {
+          "home": "Nott'm Forest",
+          "away": "Brighton",
+          "players": [
+            {
+              "name": "Gibbs-White",
+              "rank": 1,
+              "prediction": 4.72,
+              "actual": 3.0,
+              "difference": -1.72,
+              "minutes": 90
+            },
+            {
+              "name": "Gro\u00df",
+              "rank": 2,
+              "prediction": 4.57,
+              "actual": 3.0,
+              "difference": -1.57,
+              "minutes": 90
+            },
+            {
+              "name": "Murillo",
+              "rank": 3,
+              "prediction": 4.26,
+              "actual": 11.0,
+              "difference": 6.74,
+              "minutes": 90
+            },
+            {
+              "name": "Mu\u00f1oz",
+              "rank": 4,
+              "prediction": 3.91,
+              "actual": 6.0,
+              "difference": 2.09,
+              "minutes": 90
+            },
+            {
+              "name": "Vuskovic",
+              "rank": 5,
+              "prediction": 3.73,
+              "actual": 9.0,
+              "difference": 5.27,
+              "minutes": 90
+            },
+            {
+              "name": "De Cuyper",
+              "rank": 6,
+              "prediction": 3.69,
+              "actual": 6.0,
+              "difference": 2.31,
+              "minutes": 67
+            },
+            {
+              "name": "Schlager",
+              "rank": 7,
+              "prediction": 3.56,
+              "actual": 5.0,
+              "difference": 1.44,
+              "minutes": 90
+            },
+            {
+              "name": "N.Williams",
+              "rank": 9,
+              "prediction": 3.36,
+              "actual": 6.0,
+              "difference": 2.64,
+              "minutes": 68
+            },
+            {
+              "name": "Verbruggen",
+              "rank": 10,
+              "prediction": 3.36,
+              "actual": 9.0,
+              "difference": 5.64,
+              "minutes": 90
+            },
+            {
+              "name": "Gomez",
+              "rank": 11,
+              "prediction": 3.17,
+              "actual": 3.0,
+              "difference": -0.17,
+              "minutes": 78
+            },
+            {
+              "name": "Sels",
+              "rank": 12,
+              "prediction": 3.11,
+              "actual": 6.0,
+              "difference": 2.89,
+              "minutes": 90
+            },
+            {
+              "name": "Andr\u00e9s",
+              "rank": 14,
+              "prediction": 3.01,
+              "actual": 2.0,
+              "difference": -1.01,
+              "minutes": 90
+            },
+            {
+              "name": "Igor Jesus",
+              "rank": 15,
+              "prediction": 2.91,
+              "actual": 2.0,
+              "difference": -0.91,
+              "minutes": 78
+            },
+            {
+              "name": "Kostoulas",
+              "rank": 16,
+              "prediction": 2.71,
+              "actual": 1.0,
+              "difference": -1.71,
+              "minutes": 11
+            },
+            {
+              "name": "F.Kad\u0131o\u011flu",
+              "rank": 18,
+              "prediction": 2.49,
+              "actual": 6.0,
+              "difference": 3.51,
+              "minutes": 67
+            },
+            {
+              "name": "Yates",
+              "rank": 19,
+              "prediction": 2.47,
+              "actual": 1.0,
+              "difference": -1.47,
+              "minutes": 56
+            },
+            {
+              "name": "Georginio",
+              "rank": 20,
+              "prediction": 2.4,
+              "actual": 2.0,
+              "difference": -0.4,
+              "minutes": 78
+            },
+            {
+              "name": "Diomande",
+              "rank": 21,
+              "prediction": 2.34,
+              "actual": 7.0,
+              "difference": 4.66,
+              "minutes": 90
+            },
+            {
+              "name": "Ayari",
+              "rank": 22,
+              "prediction": 2.29,
+              "actual": 3.0,
+              "difference": 0.71,
+              "minutes": 90
+            },
+            {
+              "name": "Costinha",
+              "rank": 23,
+              "prediction": 2.24,
+              "actual": 6.0,
+              "difference": 3.76,
+              "minutes": 90
+            },
+            {
+              "name": "Wood",
+              "rank": 24,
+              "prediction": 2.17,
+              "actual": 1.0,
+              "difference": -1.17,
+              "minutes": 33
+            },
+            {
+              "name": "Hinshelwood",
+              "rank": 25,
+              "prediction": 2.15,
+              "actual": 1.0,
+              "difference": -1.15,
+              "minutes": 11
+            },
+            {
+              "name": "Minteh",
+              "rank": 26,
+              "prediction": 2.02,
+              "actual": 1.0,
+              "difference": -1.02,
+              "minutes": 22
+            },
+            {
+              "name": "Jair Cunha",
+              "rank": 27,
+              "prediction": 2.01,
+              "actual": 6.0,
+              "difference": 3.99,
+              "minutes": 90
+            },
+            {
+              "name": "Struijk",
+              "rank": 29,
+              "prediction": 1.59,
+              "actual": 6.0,
+              "difference": 4.41,
+              "minutes": 90
+            },
+            {
+              "name": "Ndoye",
+              "rank": 31,
+              "prediction": 1.5,
+              "actual": 1.0,
+              "difference": -0.5,
+              "minutes": 56
+            },
+            {
+              "name": "Hadjam",
+              "rank": 32,
+              "prediction": 1.41,
+              "actual": 0.0,
+              "difference": -1.41,
+              "minutes": 22
+            },
+            {
+              "name": "I.Sangar\u00e9",
+              "rank": 39,
+              "prediction": 0.75,
+              "actual": 1.0,
+              "difference": 0.25,
+              "minutes": 33
+            },
+            {
+              "name": "Netz",
+              "rank": 43,
+              "prediction": 0.5,
+              "actual": 1.0,
+              "difference": 0.5,
+              "minutes": 21
+            },
+            {
+              "name": "Hudson-Odoi",
+              "rank": 54,
+              "prediction": 0.22,
+              "actual": 1.0,
+              "difference": 0.78,
+              "minutes": 11
+            }
+          ]
+        },
+        {
+          "home": "Spurs",
+          "away": "Arsenal",
+          "players": [
+            {
+              "name": "Gabriel",
+              "rank": 1,
+              "prediction": 4.82,
+              "actual": 10.0,
+              "difference": 5.18,
+              "minutes": 90
+            },
+            {
+              "name": "\u00d8degaard",
+              "rank": 2,
+              "prediction": 4.19,
+              "actual": 2.0,
+              "difference": -2.19,
+              "minutes": 61
+            },
+            {
+              "name": "Madueke",
+              "rank": 3,
+              "prediction": 3.77,
+              "actual": 2.0,
+              "difference": -1.77,
+              "minutes": 69
+            },
+            {
+              "name": "Eze",
+              "rank": 4,
+              "prediction": 3.77,
+              "actual": 2.0,
+              "difference": -1.77,
+              "minutes": 90
+            },
+            {
+              "name": "Maddison",
+              "rank": 5,
+              "prediction": 3.65,
+              "actual": 2.0,
+              "difference": -1.65,
+              "minutes": 70
+            },
+            {
+              "name": "Gy\u00f6keres",
+              "rank": 7,
+              "prediction": 3.56,
+              "actual": 1.0,
+              "difference": -2.56,
+              "minutes": 29
+            },
+            {
+              "name": "Havertz",
+              "rank": 8,
+              "prediction": 3.52,
+              "actual": 2.0,
+              "difference": -1.52,
+              "minutes": 60
+            },
+            {
+              "name": "Williams-Barnett",
+              "rank": 9,
+              "prediction": 3.47,
+              "actual": 2.0,
+              "difference": -1.47,
+              "minutes": 88
+            },
+            {
+              "name": "Raya",
+              "rank": 10,
+              "prediction": 3.46,
+              "actual": 3.0,
+              "difference": -0.46,
+              "minutes": 90
+            },
+            {
+              "name": "Marmoush",
+              "rank": 11,
+              "prediction": 3.26,
+              "actual": 1.0,
+              "difference": -2.26,
+              "minutes": 1
+            },
+            {
+              "name": "Rice",
+              "rank": 12,
+              "prediction": 3.21,
+              "actual": 7.0,
+              "difference": 3.79,
+              "minutes": 90
+            },
+            {
+              "name": "Tonali",
+              "rank": 13,
+              "prediction": 3.19,
+              "actual": 1.0,
+              "difference": -2.19,
+              "minutes": 90
+            },
+            {
+              "name": "Kudus",
+              "rank": 14,
+              "prediction": 3.1,
+              "actual": 10.0,
+              "difference": 6.9,
+              "minutes": 88
+            },
+            {
+              "name": "Solanke",
+              "rank": 15,
+              "prediction": 3.07,
+              "actual": 2.0,
+              "difference": -1.07,
+              "minutes": 90
+            },
+            {
+              "name": "Konsa",
+              "rank": 17,
+              "prediction": 3.04,
+              "actual": 3.0,
+              "difference": -0.04,
+              "minutes": 90
+            },
+            {
+              "name": "Bruno G.",
+              "rank": 18,
+              "prediction": 3.03,
+              "actual": 2.0,
+              "difference": -1.03,
+              "minutes": 80
+            },
+            {
+              "name": "Gray",
+              "rank": 19,
+              "prediction": 2.72,
+              "actual": 1.0,
+              "difference": -1.72,
+              "minutes": 1
+            },
+            {
+              "name": "J.Timber",
+              "rank": 20,
+              "prediction": 2.72,
+              "actual": 2.0,
+              "difference": -0.72,
+              "minutes": 90
+            },
+            {
+              "name": "Van Hecke",
+              "rank": 21,
+              "prediction": 2.7,
+              "actual": 2.0,
+              "difference": -0.7,
+              "minutes": 90
+            },
+            {
+              "name": "Pedro Porro",
+              "rank": 22,
+              "prediction": 2.5,
+              "actual": 2.0,
+              "difference": -0.5,
+              "minutes": 90
+            },
+            {
+              "name": "Merino",
+              "rank": 24,
+              "prediction": 2.33,
+              "actual": 1.0,
+              "difference": -1.33,
+              "minutes": 28
+            },
+            {
+              "name": "Kinsky",
+              "rank": 25,
+              "prediction": 2.32,
+              "actual": 3.0,
+              "difference": 0.68,
+              "minutes": 90
+            },
+            {
+              "name": "Robertson",
+              "rank": 27,
+              "prediction": 2.24,
+              "actual": 5.0,
+              "difference": 2.76,
+              "minutes": 90
+            },
+            {
+              "name": "Calafiori",
+              "rank": 30,
+              "prediction": 2.1,
+              "actual": 2.0,
+              "difference": -0.1,
+              "minutes": 60
+            },
+            {
+              "name": "Van de Ven",
+              "rank": 31,
+              "prediction": 2.04,
+              "actual": 2.0,
+              "difference": -0.04,
+              "minutes": 90
+            },
+            {
+              "name": "Hincapie",
+              "rank": 33,
+              "prediction": 1.94,
+              "actual": 1.0,
+              "difference": -0.94,
+              "minutes": 29
+            },
+            {
+              "name": "Bentancur",
+              "rank": 34,
+              "prediction": 1.91,
+              "actual": 4.0,
+              "difference": 2.09,
+              "minutes": 90
+            },
+            {
+              "name": "Bergvall",
+              "rank": 38,
+              "prediction": 1.51,
+              "actual": 1.0,
+              "difference": -0.51,
+              "minutes": 19
+            },
+            {
+              "name": "Dowman",
+              "rank": 39,
+              "prediction": 1.44,
+              "actual": 1.0,
+              "difference": -0.44,
+              "minutes": 20
+            },
+            {
+              "name": "Lewis-Skelly",
+              "rank": 41,
+              "prediction": 1.28,
+              "actual": 1.0,
+              "difference": -0.28,
+              "minutes": 9
+            },
+            {
+              "name": "Kulusevski",
+              "rank": 43,
+              "prediction": 1.02,
+              "actual": 1.0,
+              "difference": -0.02,
+              "minutes": 1
             }
           ]
         }

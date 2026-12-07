@@ -1,5 +1,225 @@
 {
-  "available": false,
+  "available": true,
+  "source": "official_fpl_api",
   "gameweek": 14,
-  "reason": "gameweek not marked finished by the official FPL API"
+  "prediction_scope": "full_player_pool",
+  "players_expected": 677,
+  "players_evaluated": 659,
+  "players_unmatched": 18,
+  "player_match_rate": 0.973,
+  "mae": 1.272,
+  "rmse": 2.156,
+  "mean_error": 0.165,
+  "p10_p90_coverage": 0.748,
+  "diagnostics": {
+    "by_position": [
+      {
+        "position": "Defender",
+        "players": 218,
+        "mae": 1.447,
+        "rmse": 2.299,
+        "mean_error": -0.0
+      },
+      {
+        "position": "Forward",
+        "players": 77,
+        "mae": 1.359,
+        "rmse": 2.348,
+        "mean_error": 0.328
+      },
+      {
+        "position": "Goalkeeper",
+        "players": 71,
+        "mae": 0.683,
+        "rmse": 1.538,
+        "mean_error": -0.051
+      },
+      {
+        "position": "Midfielder",
+        "players": 293,
+        "mae": 1.262,
+        "rmse": 2.122,
+        "mean_error": 0.297
+      }
+    ],
+    "by_confidence": [
+      {
+        "confidence": "high",
+        "players": 274,
+        "mae": 0.186,
+        "rmse": 0.338,
+        "mean_error": 0.112
+      },
+      {
+        "confidence": "low",
+        "players": 287,
+        "mae": 2.332,
+        "rmse": 3.066,
+        "mean_error": 0.202
+      },
+      {
+        "confidence": "medium",
+        "players": 98,
+        "mae": 1.206,
+        "rmse": 1.849,
+        "mean_error": 0.203
+      }
+    ],
+    "by_expected_minutes": [
+      {
+        "expected_minutes_band": "0-29",
+        "players": 380,
+        "mae": 0.512,
+        "rmse": 1.098,
+        "mean_error": 0.18
+      },
+      {
+        "expected_minutes_band": "30-59",
+        "players": 145,
+        "mae": 2.225,
+        "rmse": 2.999,
+        "mean_error": 0.227
+      },
+      {
+        "expected_minutes_band": "60-89",
+        "players": 134,
+        "mae": 2.397,
+        "rmse": 3.117,
+        "mean_error": 0.055
+      }
+    ],
+    "largest_absolute_errors": [
+      {
+        "name": "Caicedo",
+        "team": "Chelsea",
+        "position": "Midfielder",
+        "prediction": 2.745371,
+        "actual": 16.0,
+        "error": -13.255,
+        "absolute_error": 13.255,
+        "expected_minutes": 55.461538,
+        "confidence": "low",
+        "p10": 0.567619,
+        "p90": 5.803333
+      },
+      {
+        "name": "Cunha",
+        "team": "Man Utd",
+        "position": "Midfielder",
+        "prediction": 2.596997,
+        "actual": 14.0,
+        "error": -11.403,
+        "absolute_error": 11.403,
+        "expected_minutes": 46.654274,
+        "confidence": "low",
+        "p10": 0.0,
+        "p90": 6.37013
+      },
+      {
+        "name": "Hume",
+        "team": "Sunderland",
+        "position": "Defender",
+        "prediction": 3.057204,
+        "actual": 14.0,
+        "error": -10.943,
+        "absolute_error": 10.943,
+        "expected_minutes": 77.67362,
+        "confidence": "low",
+        "p10": 0.373214,
+        "p90": 6.504545
+      },
+      {
+        "name": "Mateta",
+        "team": "Crystal Palace",
+        "position": "Forward",
+        "prediction": 2.837512,
+        "actual": 13.0,
+        "error": -10.162,
+        "absolute_error": 10.162,
+        "expected_minutes": 23.906424,
+        "confidence": "low",
+        "p10": 0.141071,
+        "p90": 6.751923
+      },
+      {
+        "name": "Calvert-Lewin",
+        "team": "Leeds",
+        "position": "Forward",
+        "prediction": 3.739981,
+        "actual": 13.0,
+        "error": -9.26,
+        "absolute_error": 9.26,
+        "expected_minutes": 77.069419,
+        "confidence": "low",
+        "p10": 0.879832,
+        "p90": 7.729545
+      },
+      {
+        "name": "Yeremy",
+        "team": "Crystal Palace",
+        "position": "Midfielder",
+        "prediction": 2.930612,
+        "actual": 12.0,
+        "error": -9.069,
+        "absolute_error": 9.069,
+        "expected_minutes": 46.716915,
+        "confidence": "low",
+        "p10": 0.496667,
+        "p90": 6.629167
+      },
+      {
+        "name": "B. Fernandes",
+        "team": "Man Utd",
+        "position": "Midfielder",
+        "prediction": 6.93766,
+        "actual": 16.0,
+        "error": -9.062,
+        "absolute_error": 9.062,
+        "expected_minutes": 83.899202,
+        "confidence": "low",
+        "p10": 1.851429,
+        "p90": 12.858929
+      },
+      {
+        "name": "O'Reilly",
+        "team": "Man City",
+        "position": "Defender",
+        "prediction": 2.385053,
+        "actual": 11.0,
+        "error": -8.615,
+        "absolute_error": 8.615,
+        "expected_minutes": 46.845506,
+        "confidence": "low",
+        "p10": 0.248077,
+        "p90": 5.71978
+      },
+      {
+        "name": "Thiago",
+        "team": "Brentford",
+        "position": "Forward",
+        "prediction": 0.762402,
+        "actual": 9.0,
+        "error": -8.238,
+        "absolute_error": 8.238,
+        "expected_minutes": 6.494542,
+        "confidence": "medium",
+        "p10": 0.0,
+        "p90": 2.287143
+      },
+      {
+        "name": "Barcola",
+        "team": "Liverpool",
+        "position": "Midfielder",
+        "prediction": 6.068369,
+        "actual": -2.0,
+        "error": 8.068,
+        "absolute_error": 8.068,
+        "expected_minutes": 67.694778,
+        "confidence": "low",
+        "p10": 1.4,
+        "p90": 10.431868
+      }
+    ]
+  },
+  "note": "Measured against frozen full eligible-player predictions matched to official FPL points. Player match rate reflects unmatched player-name records. Segment metrics are descriptive and should not drive model changes until several gameweeks provide adequate samples."
 }
