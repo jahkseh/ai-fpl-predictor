@@ -5,6 +5,26 @@
   "players_compared": 659,
   "largest_changes": [
     {
+      "name": "Gusto",
+      "old_prediction": 1.883,
+      "new_prediction": 1.931,
+      "change": 0.048,
+      "old_confidence": "low",
+      "new_confidence": "low",
+      "expected_minutes": 46.653286,
+      "fixture_difficulty": 4
+    },
+    {
+      "name": "Richards",
+      "old_prediction": 4.245,
+      "new_prediction": 4.25,
+      "change": 0.004,
+      "old_confidence": "low",
+      "new_confidence": "low",
+      "expected_minutes": 89.94,
+      "fixture_difficulty": 3
+    },
+    {
       "name": "Gabriel",
       "old_prediction": 5.212,
       "new_prediction": 5.212,
@@ -232,26 +252,6 @@
       "old_confidence": "low",
       "new_confidence": "low",
       "expected_minutes": 50.936795,
-      "fixture_difficulty": 4
-    },
-    {
-      "name": "Scott",
-      "old_prediction": 2.463,
-      "new_prediction": 2.463,
-      "change": 0.0,
-      "old_confidence": "low",
-      "new_confidence": "low",
-      "expected_minutes": 47.986297,
-      "fixture_difficulty": 4
-    },
-    {
-      "name": "White",
-      "old_prediction": 2.27,
-      "new_prediction": 2.27,
-      "change": 0.0,
-      "old_confidence": "low",
-      "new_confidence": "low",
-      "expected_minutes": 32.921529,
       "fixture_difficulty": 4
     }
   ]
