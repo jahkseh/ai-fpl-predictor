@@ -1,8 +1,8 @@
 {
   "season": "2026/27",
   "data_gameweek": 14,
-  "next_gameweek": 15,
-  "generated_at_utc": "2026-12-11T23:39:55.674067+00:00",
+  "next_gameweek": 16,
+  "generated_at_utc": "2026-12-12T14:58:01.969639+00:00",
   "difficulty_scale": {
     "min": 1,
     "max": 5,
@@ -14,14 +14,6 @@
       "team": "Arsenal",
       "fixtures": [
         {
-          "gw": 15,
-          "opponent": "Bournemouth",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T14:00:00"
-        },
-        {
           "gw": 16,
           "opponent": "Man Utd",
           "is_home": true,
@@ -52,6 +44,14 @@
           "difficulty": 2,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Brentford",
+          "is_home": true,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
@@ -59,14 +59,6 @@
       "team": "Aston Villa",
       "fixtures": [
         {
-          "gw": 15,
-          "opponent": "Coventry City",
-          "is_home": false,
-          "difficulty": 2,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T16:30:00"
-        },
-        {
           "gw": 16,
           "opponent": "Chelsea",
           "is_home": false,
@@ -97,20 +89,20 @@
           "difficulty": 4,
           "source": "official_fpl",
           "kickoff": "2027-01-02T17:30:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Everton",
+          "is_home": false,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Bournemouth",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Arsenal",
-          "is_home": false,
-          "difficulty": 5,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T14:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Coventry City",
@@ -142,20 +134,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-02T17:30:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Brighton",
+          "is_home": false,
+          "difficulty": 4,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Brentford",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Fulham",
-          "is_home": false,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T15:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Newcastle",
@@ -187,20 +179,20 @@
           "difficulty": 2,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Arsenal",
+          "is_home": false,
+          "difficulty": 5,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Brighton",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Everton",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T14:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Ipswich Town",
@@ -232,20 +224,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-02T12:30:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Bournemouth",
+          "is_home": true,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Chelsea",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Man City",
-          "is_home": false,
-          "difficulty": 5,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T17:30:00"
-        },
         {
           "gw": 16,
           "opponent": "Aston Villa",
@@ -277,20 +269,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-03T14:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Crystal Palace",
+          "is_home": false,
+          "difficulty": 2,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T19:30:00"
         }
       ]
     },
     {
       "team": "Coventry City",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Aston Villa",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T16:30:00"
-        },
         {
           "gw": 16,
           "opponent": "Bournemouth",
@@ -322,20 +314,20 @@
           "difficulty": 4,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Ipswich Town",
+          "is_home": false,
+          "difficulty": 2,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T19:30:00"
         }
       ]
     },
     {
       "team": "Crystal Palace",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Man Utd",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T19:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Sunderland",
@@ -367,20 +359,20 @@
           "difficulty": 4,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Chelsea",
+          "is_home": true,
+          "difficulty": 4,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T19:30:00"
         }
       ]
     },
     {
       "team": "Everton",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Brighton",
-          "is_home": false,
-          "difficulty": 4,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T14:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Nott'm Forest",
@@ -412,20 +404,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-01T20:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Aston Villa",
+          "is_home": true,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Fulham",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Brentford",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T15:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Leeds",
@@ -457,20 +449,20 @@
           "difficulty": 2,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Spurs",
+          "is_home": true,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T19:30:00"
         }
       ]
     },
     {
       "team": "Hull City",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Spurs",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-14T20:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Man City",
@@ -502,20 +494,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Nott'm Forest",
+          "is_home": false,
+          "difficulty": 2,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Ipswich Town",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Newcastle",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T15:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Brighton",
@@ -547,20 +539,20 @@
           "difficulty": 5,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Coventry City",
+          "is_home": true,
+          "difficulty": 2,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T19:30:00"
         }
       ]
     },
     {
       "team": "Leeds",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Liverpool",
-          "is_home": false,
-          "difficulty": 4,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T15:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Fulham",
@@ -592,20 +584,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-01T20:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Man City",
+          "is_home": true,
+          "difficulty": 4,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T20:15:00"
         }
       ]
     },
     {
       "team": "Liverpool",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Leeds",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T15:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Spurs",
@@ -637,20 +629,20 @@
           "difficulty": 2,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Sunderland",
+          "is_home": false,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T20:15:00"
         }
       ]
     },
     {
       "team": "Man City",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Chelsea",
-          "is_home": true,
-          "difficulty": 4,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T17:30:00"
-        },
         {
           "gw": 16,
           "opponent": "Hull City",
@@ -682,20 +674,20 @@
           "difficulty": 3,
           "source": "official_fpl",
           "kickoff": "2027-01-03T16:30:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Leeds",
+          "is_home": false,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T20:15:00"
         }
       ]
     },
     {
       "team": "Man Utd",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Crystal Palace",
-          "is_home": false,
-          "difficulty": 2,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T19:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Arsenal",
@@ -727,20 +719,20 @@
           "difficulty": 4,
           "source": "official_fpl",
           "kickoff": "2027-01-02T12:30:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Newcastle",
+          "is_home": true,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-07T20:00:00"
         }
       ]
     },
     {
       "team": "Newcastle",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Ipswich Town",
-          "is_home": false,
-          "difficulty": 2,
-          "source": "official_fpl",
-          "kickoff": "2026-12-12T15:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Brentford",
@@ -772,20 +764,20 @@
           "difficulty": 4,
           "source": "official_fpl",
           "kickoff": "2027-01-03T14:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Man Utd",
+          "is_home": false,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-07T20:00:00"
         }
       ]
     },
     {
       "team": "Nott'm Forest",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Sunderland",
-          "is_home": false,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T14:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Everton",
@@ -817,20 +809,20 @@
           "difficulty": 2,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Hull City",
+          "is_home": true,
+          "difficulty": 2,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T19:30:00"
         }
       ]
     },
     {
       "team": "Spurs",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Hull City",
-          "is_home": false,
-          "difficulty": 2,
-          "source": "official_fpl",
-          "kickoff": "2026-12-14T20:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Liverpool",
@@ -862,20 +854,20 @@
           "difficulty": 5,
           "source": "official_fpl",
           "kickoff": "2027-01-03T16:30:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Fulham",
+          "is_home": false,
+          "difficulty": 3,
+          "source": "official_fpl",
+          "kickoff": "2027-01-06T19:30:00"
         }
       ]
     },
     {
       "team": "Sunderland",
       "fixtures": [
-        {
-          "gw": 15,
-          "opponent": "Nott'm Forest",
-          "is_home": true,
-          "difficulty": 3,
-          "source": "official_fpl",
-          "kickoff": "2026-12-13T14:00:00"
-        },
         {
           "gw": 16,
           "opponent": "Crystal Palace",
@@ -907,6 +899,14 @@
           "difficulty": 2,
           "source": "official_fpl",
           "kickoff": "2027-01-02T15:00:00"
+        },
+        {
+          "gw": 20,
+          "opponent": "Liverpool",
+          "is_home": true,
+          "difficulty": 4,
+          "source": "official_fpl",
+          "kickoff": "2027-01-05T20:15:00"
         }
       ]
     }
