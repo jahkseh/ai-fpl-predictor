@@ -1,69 +1,35 @@
 {
   "season": "2026/27",
-  "data_gameweek": 14,
+  "data_gameweek": 15,
   "next_gameweek": 16,
-  "generated_at_utc": "2026-12-12T14:57:52.364509+00:00",
+  "generated_at_utc": "2026-12-13T06:11:52.706106+00:00",
   "picks": [
     {
-      "name": "Barcola",
-      "team": "Liverpool",
+      "name": "Enzo",
+      "team": "Man City",
       "position": "Midfielder",
-      "ownership": 2.7,
-      "prediction": 5.649722,
-      "differential_score": 5.497,
-      "price": 8.0,
-      "form": 3.0,
-      "fixture": {
-        "home": "Liverpool",
-        "away": "Spurs",
-        "is_home": true,
-        "kickoff": "2026-12-19T17:30:00",
-        "match_id": "26-27-prem-liverpool-vs-tottenham-hotspur"
-      }
-    },
-    {
-      "name": "Gomes",
-      "team": "Aston Villa",
-      "position": "Midfielder",
-      "ownership": 0.2,
-      "prediction": 4.820594,
-      "differential_score": 4.811,
-      "price": 5.5,
-      "form": 5.2,
-      "fixture": {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "is_home": false,
-        "kickoff": "2026-12-21T20:00:00",
-        "match_id": "26-27-prem-chelsea-vs-aston-villa"
-      }
-    },
-    {
-      "name": "Muniz",
-      "team": "Fulham",
-      "position": "Forward",
-      "ownership": 1.2,
-      "prediction": 4.822415,
-      "differential_score": 4.765,
-      "price": 5.3,
-      "form": 6.8,
-      "fixture": {
-        "home": "Leeds",
-        "away": "Fulham",
-        "is_home": false,
-        "kickoff": "2026-12-19T15:00:00",
-        "match_id": "26-27-prem-leeds-united-vs-fulham"
-      }
-    },
-    {
-      "name": "Thomas-Asante",
-      "team": "Coventry City",
-      "position": "Forward",
-      "ownership": 1.0,
-      "prediction": 4.807842,
-      "differential_score": 4.76,
-      "price": 5.0,
+      "ownership": 4.0,
+      "prediction": 5.014673,
+      "differential_score": 4.814,
+      "price": 6.8,
       "form": 5.0,
+      "fixture": {
+        "home": "Man City",
+        "away": "Hull City",
+        "is_home": true,
+        "kickoff": "2026-12-19T15:00:00",
+        "match_id": "26-27-prem-manchester-city-vs-hull-city"
+      }
+    },
+    {
+      "name": "Rudoni",
+      "team": "Coventry City",
+      "position": "Midfielder",
+      "ownership": 4.7,
+      "prediction": 4.914346,
+      "differential_score": 4.683,
+      "price": 5.1,
+      "form": 6.0,
       "fixture": {
         "home": "Bournemouth",
         "away": "Coventry City",
@@ -73,20 +39,54 @@
       }
     },
     {
-      "name": "Enzo",
-      "team": "Man City",
-      "position": "Midfielder",
-      "ownership": 4.0,
-      "prediction": 4.879083,
-      "differential_score": 4.684,
-      "price": 6.8,
-      "form": 5.2,
+      "name": "Thomas-Asante",
+      "team": "Coventry City",
+      "position": "Forward",
+      "ownership": 1.0,
+      "prediction": 4.570788,
+      "differential_score": 4.525,
+      "price": 5.0,
+      "form": 4.0,
       "fixture": {
-        "home": "Man City",
-        "away": "Hull City",
-        "is_home": true,
+        "home": "Bournemouth",
+        "away": "Coventry City",
+        "is_home": false,
         "kickoff": "2026-12-19T15:00:00",
-        "match_id": "26-27-prem-manchester-city-vs-hull-city"
+        "match_id": "26-27-prem-afc-bournemouth-vs-coventry-city"
+      }
+    },
+    {
+      "name": "Ouattara",
+      "team": "Ipswich Town",
+      "position": "Defender",
+      "ownership": 1.0,
+      "prediction": 4.409937,
+      "differential_score": 4.366,
+      "price": 4.0,
+      "form": 1.2,
+      "fixture": {
+        "home": "Brighton",
+        "away": "Ipswich Town",
+        "is_home": false,
+        "kickoff": "2026-12-20T14:00:00",
+        "match_id": "26-27-prem-brighton-hove-albion-vs-ipswich-town"
+      }
+    },
+    {
+      "name": "Muniz",
+      "team": "Fulham",
+      "position": "Forward",
+      "ownership": 1.1,
+      "prediction": 4.41184,
+      "differential_score": 4.363,
+      "price": 5.3,
+      "form": 5.8,
+      "fixture": {
+        "home": "Leeds",
+        "away": "Fulham",
+        "is_home": false,
+        "kickoff": "2026-12-19T15:00:00",
+        "match_id": "26-27-prem-leeds-united-vs-fulham"
       }
     }
   ]
