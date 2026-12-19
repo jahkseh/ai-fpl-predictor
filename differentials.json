@@ -2,15 +2,15 @@
   "season": "2026/27",
   "data_gameweek": 15,
   "next_gameweek": 16,
-  "generated_at_utc": "2026-12-18T22:06:22.874385+00:00",
+  "generated_at_utc": "2026-12-19T05:23:53.595505+00:00",
   "picks": [
     {
       "name": "Mateta",
       "team": "Crystal Palace",
       "position": "Forward",
-      "ownership": 3.5,
+      "ownership": 3.6,
       "prediction": 5.353444,
-      "differential_score": 5.166,
+      "differential_score": 5.161,
       "price": 6.4,
       "form": 6.6,
       "fixture": {
@@ -56,23 +56,6 @@
       }
     },
     {
-      "name": "Manzambi",
-      "team": "Aston Villa",
-      "position": "Midfielder",
-      "ownership": 8.4,
-      "prediction": 4.908647,
-      "differential_score": 4.496,
-      "price": 6.3,
-      "form": 4.8,
-      "fixture": {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "is_home": false,
-        "kickoff": "2026-12-21T20:00:00",
-        "match_id": "26-27-prem-chelsea-vs-aston-villa"
-      }
-    },
-    {
       "name": "Muniz",
       "team": "Fulham",
       "position": "Forward",
@@ -87,6 +70,23 @@
         "is_home": false,
         "kickoff": "2026-12-19T15:00:00",
         "match_id": "26-27-prem-leeds-united-vs-fulham"
+      }
+    },
+    {
+      "name": "Ouattara",
+      "team": "Ipswich Town",
+      "position": "Defender",
+      "ownership": 1.0,
+      "prediction": 4.409937,
+      "differential_score": 4.366,
+      "price": 4.0,
+      "form": 1.2,
+      "fixture": {
+        "home": "Brighton",
+        "away": "Ipswich Town",
+        "is_home": false,
+        "kickoff": "2026-12-20T14:00:00",
+        "match_id": "26-27-prem-brighton-hove-albion-vs-ipswich-town"
       }
     }
   ]
