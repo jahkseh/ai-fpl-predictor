@@ -2,8 +2,42 @@
   "season": "2026/27",
   "data_gameweek": 16,
   "next_gameweek": 17,
-  "generated_at_utc": "2026-12-20T17:32:40.799785+00:00",
+  "generated_at_utc": "2026-12-20T21:46:52.851753+00:00",
   "picks": [
+    {
+      "name": "Mateta",
+      "team": "Crystal Palace",
+      "position": "Forward",
+      "ownership": 3.7,
+      "prediction": 5.289799,
+      "differential_score": 5.094,
+      "price": 6.4,
+      "form": 5.8,
+      "fixture": {
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "is_home": true,
+        "kickoff": "2026-12-27T19:00:00",
+        "match_id": "26-27-prem-crystal-palace-vs-arsenal"
+      }
+    },
+    {
+      "name": "Osorio",
+      "team": "Crystal Palace",
+      "position": "Midfielder",
+      "ownership": 0.0,
+      "prediction": 5.086343,
+      "differential_score": 5.086,
+      "price": 5.4,
+      "form": 5.7,
+      "fixture": {
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "is_home": true,
+        "kickoff": "2026-12-27T19:00:00",
+        "match_id": "26-27-prem-crystal-palace-vs-arsenal"
+      }
+    },
     {
       "name": "Kluivert",
       "team": "Bournemouth",
@@ -22,6 +56,23 @@
       }
     },
     {
+      "name": "Pickford",
+      "team": "Everton",
+      "position": "Goalkeeper",
+      "ownership": 7.7,
+      "prediction": 5.224777,
+      "differential_score": 4.822,
+      "price": 5.5,
+      "form": 1.5,
+      "fixture": {
+        "home": "Everton",
+        "away": "Sunderland",
+        "is_home": true,
+        "kickoff": "2026-12-26T15:00:00",
+        "match_id": "26-27-prem-everton-vs-sunderland"
+      }
+    },
+    {
       "name": "Barcola",
       "team": "Liverpool",
       "position": "Midfielder",
@@ -36,57 +87,6 @@
         "is_home": false,
         "kickoff": "2026-12-26T17:30:00",
         "match_id": "26-27-prem-hull-city-vs-liverpool"
-      }
-    },
-    {
-      "name": "Mateta",
-      "team": "Crystal Palace",
-      "position": "Forward",
-      "ownership": 3.7,
-      "prediction": 4.738632,
-      "differential_score": 4.563,
-      "price": 6.4,
-      "form": 5.5,
-      "fixture": {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "is_home": true,
-        "kickoff": "2026-12-27T19:00:00",
-        "match_id": "26-27-prem-crystal-palace-vs-arsenal"
-      }
-    },
-    {
-      "name": "Sakamoto",
-      "team": "Coventry City",
-      "position": "Midfielder",
-      "ownership": 0.1,
-      "prediction": 4.546117,
-      "differential_score": 4.542,
-      "price": 4.8,
-      "form": 4.0,
-      "fixture": {
-        "home": "Coventry City",
-        "away": "Chelsea",
-        "is_home": true,
-        "kickoff": "2026-12-27T14:00:00",
-        "match_id": "26-27-prem-coventry-city-vs-chelsea"
-      }
-    },
-    {
-      "name": "Enzo",
-      "team": "Man City",
-      "position": "Midfielder",
-      "ownership": 4.1,
-      "prediction": 4.72552,
-      "differential_score": 4.532,
-      "price": 6.8,
-      "form": 5.2,
-      "fixture": {
-        "home": "Newcastle",
-        "away": "Man City",
-        "is_home": false,
-        "kickoff": "2026-12-26T20:00:00",
-        "match_id": "26-27-prem-newcastle-united-vs-manchester-city"
       }
     }
   ]
