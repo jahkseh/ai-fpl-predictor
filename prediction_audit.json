@@ -5,6 +5,36 @@
   "players_compared": 665,
   "largest_changes": [
     {
+      "name": "Konsa",
+      "old_prediction": 2.765,
+      "new_prediction": 2.65,
+      "change": -0.115,
+      "old_confidence": "low",
+      "new_confidence": "low",
+      "expected_minutes": 76.256268,
+      "fixture_difficulty": 2
+    },
+    {
+      "name": "Dowell",
+      "old_prediction": 0.296,
+      "new_prediction": 0.277,
+      "change": -0.019,
+      "old_confidence": "high",
+      "new_confidence": "high",
+      "expected_minutes": 1.022375,
+      "fixture_difficulty": 4
+    },
+    {
+      "name": "Tonali",
+      "old_prediction": 2.515,
+      "new_prediction": 2.517,
+      "change": 0.003,
+      "old_confidence": "low",
+      "new_confidence": "low",
+      "expected_minutes": 50.801244,
+      "fixture_difficulty": 3
+    },
+    {
       "name": "Manzambi",
       "old_prediction": 4.961,
       "new_prediction": 4.961,
@@ -223,36 +253,6 @@
       "new_confidence": "low",
       "expected_minutes": 83.552696,
       "fixture_difficulty": 4
-    },
-    {
-      "name": "Tanaka",
-      "old_prediction": 2.223,
-      "new_prediction": 2.223,
-      "change": 0.0,
-      "old_confidence": "low",
-      "new_confidence": "low",
-      "expected_minutes": 58.944863,
-      "fixture_difficulty": 3
-    },
-    {
-      "name": "Justin",
-      "old_prediction": 2.114,
-      "new_prediction": 2.114,
-      "change": 0.0,
-      "old_confidence": "low",
-      "new_confidence": "low",
-      "expected_minutes": 58.384229,
-      "fixture_difficulty": 3
-    },
-    {
-      "name": "James",
-      "old_prediction": 0.236,
-      "new_prediction": 0.236,
-      "change": 0.0,
-      "old_confidence": "high",
-      "new_confidence": "high",
-      "expected_minutes": 1.740268,
-      "fixture_difficulty": 2
     }
   ]
 }
