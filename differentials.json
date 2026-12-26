@@ -1,92 +1,92 @@
 {
   "season": "2026/27",
-  "data_gameweek": 16,
-  "next_gameweek": 17,
-  "generated_at_utc": "2026-12-26T10:10:15.147926+00:00",
+  "data_gameweek": 17,
+  "next_gameweek": 18,
+  "generated_at_utc": "2026-12-26T17:49:20.706325+00:00",
   "picks": [
-    {
-      "name": "Mateta",
-      "team": "Crystal Palace",
-      "position": "Forward",
-      "ownership": 2.6,
-      "prediction": 5.289799,
-      "differential_score": 5.152,
-      "price": 6.4,
-      "form": 7.0,
-      "fixture": {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "is_home": true,
-        "kickoff": "2026-12-27T19:00:00",
-        "match_id": "26-27-prem-crystal-palace-vs-arsenal"
-      }
-    },
     {
       "name": "Osorio",
       "team": "Crystal Palace",
       "position": "Midfielder",
       "ownership": 0.1,
-      "prediction": 5.118838,
-      "differential_score": 5.114,
+      "prediction": 4.276712,
+      "differential_score": 4.272,
       "price": 5.4,
-      "form": 6.6,
+      "form": 5.5,
       "fixture": {
         "home": "Crystal Palace",
-        "away": "Arsenal",
-        "is_home": true,
-        "kickoff": "2026-12-27T19:00:00",
-        "match_id": "26-27-prem-crystal-palace-vs-arsenal"
-      }
-    },
-    {
-      "name": "Kluivert",
-      "team": "Bournemouth",
-      "position": "Midfielder",
-      "ownership": 1.3,
-      "prediction": 5.058924,
-      "differential_score": 4.993,
-      "price": 5.9,
-      "form": 2.4,
-      "fixture": {
-        "home": "Spurs",
         "away": "Bournemouth",
-        "is_home": false,
-        "kickoff": "2026-12-26T15:00:00",
-        "match_id": "26-27-prem-tottenham-hotspur-vs-afc-bournemouth"
+        "is_home": true,
+        "kickoff": "2026-12-30T19:30:00",
+        "match_id": "26-27-prem-crystal-palace-vs-afc-bournemouth"
       }
     },
     {
-      "name": "Pickford",
-      "team": "Everton",
-      "position": "Goalkeeper",
-      "ownership": 7.7,
-      "prediction": 5.224777,
-      "differential_score": 4.822,
-      "price": 5.5,
-      "form": 1.6,
+      "name": "Enzo",
+      "team": "Man City",
+      "position": "Midfielder",
+      "ownership": 4.0,
+      "prediction": 4.422202,
+      "differential_score": 4.245,
+      "price": 6.8,
+      "form": 5.0,
       "fixture": {
         "home": "Everton",
-        "away": "Sunderland",
-        "is_home": true,
-        "kickoff": "2026-12-26T15:00:00",
-        "match_id": "26-27-prem-everton-vs-sunderland"
+        "away": "Man City",
+        "is_home": false,
+        "kickoff": "2026-12-29T20:15:00",
+        "match_id": "26-27-prem-everton-vs-manchester-city"
       }
     },
     {
-      "name": "Barcola",
-      "team": "Liverpool",
+      "name": "Maddison",
+      "team": "Spurs",
       "position": "Midfielder",
-      "ownership": 2.4,
-      "prediction": 4.742169,
-      "differential_score": 4.628,
-      "price": 8.0,
-      "form": 2.4,
+      "ownership": 1.4,
+      "prediction": 4.277671,
+      "differential_score": 4.218,
+      "price": 6.2,
+      "form": 4.8,
       "fixture": {
-        "home": "Hull City",
-        "away": "Liverpool",
-        "is_home": false,
-        "kickoff": "2026-12-26T17:30:00",
-        "match_id": "26-27-prem-hull-city-vs-liverpool"
+        "home": "Spurs",
+        "away": "Brighton",
+        "is_home": true,
+        "kickoff": "2026-12-29T19:30:00",
+        "match_id": "26-27-prem-tottenham-hotspur-vs-brighton-hove-albion"
+      }
+    },
+    {
+      "name": "Mateta",
+      "team": "Crystal Palace",
+      "position": "Forward",
+      "ownership": 2.4,
+      "prediction": 4.202374,
+      "differential_score": 4.102,
+      "price": 6.4,
+      "form": 5.8,
+      "fixture": {
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "is_home": true,
+        "kickoff": "2026-12-30T19:30:00",
+        "match_id": "26-27-prem-crystal-palace-vs-afc-bournemouth"
+      }
+    },
+    {
+      "name": "Rudoni",
+      "team": "Coventry City",
+      "position": "Midfielder",
+      "ownership": 3.5,
+      "prediction": 4.217711,
+      "differential_score": 4.07,
+      "price": 5.1,
+      "form": 4.0,
+      "fixture": {
+        "home": "Coventry City",
+        "away": "Brentford",
+        "is_home": true,
+        "kickoff": "2026-12-30T19:30:00",
+        "match_id": "26-27-prem-coventry-city-vs-brentford"
       }
     }
   ]
