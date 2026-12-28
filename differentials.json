@@ -2,8 +2,25 @@
   "season": "2026/27",
   "data_gameweek": 17,
   "next_gameweek": 18,
-  "generated_at_utc": "2026-12-28T01:15:49.037984+00:00",
+  "generated_at_utc": "2026-12-28T11:38:18.434302+00:00",
   "picks": [
+    {
+      "name": "Osorio",
+      "team": "Crystal Palace",
+      "position": "Midfielder",
+      "ownership": 0.1,
+      "prediction": 5.091632,
+      "differential_score": 5.087,
+      "price": 5.4,
+      "form": 5.7,
+      "fixture": {
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "is_home": true,
+        "kickoff": "2026-12-30T19:30:00",
+        "match_id": "26-27-prem-crystal-palace-vs-afc-bournemouth"
+      }
+    },
     {
       "name": "Doku",
       "team": "Man City",
@@ -25,9 +42,9 @@
       "name": "Pickford",
       "team": "Everton",
       "position": "Goalkeeper",
-      "ownership": 7.6,
+      "ownership": 7.5,
       "prediction": 5.251309,
-      "differential_score": 4.852,
+      "differential_score": 4.857,
       "price": 5.5,
       "form": 1.7,
       "fixture": {
@@ -36,6 +53,23 @@
         "is_home": true,
         "kickoff": "2026-12-29T20:15:00",
         "match_id": "26-27-prem-everton-vs-manchester-city"
+      }
+    },
+    {
+      "name": "Havertz",
+      "team": "Arsenal",
+      "position": "Forward",
+      "ownership": 7.7,
+      "prediction": 5.075737,
+      "differential_score": 4.685,
+      "price": 7.5,
+      "form": 5.7,
+      "fixture": {
+        "home": "Fulham",
+        "away": "Arsenal",
+        "is_home": false,
+        "kickoff": "2026-12-30T19:30:00",
+        "match_id": "26-27-prem-fulham-vs-arsenal"
       }
     },
     {
@@ -53,40 +87,6 @@
         "is_home": true,
         "kickoff": "2026-12-30T19:30:00",
         "match_id": "26-27-prem-coventry-city-vs-brentford"
-      }
-    },
-    {
-      "name": "Ouattara",
-      "team": "Ipswich Town",
-      "position": "Defender",
-      "ownership": 0.9,
-      "prediction": 4.557873,
-      "differential_score": 4.517,
-      "price": 4.0,
-      "form": 2.8,
-      "fixture": {
-        "home": "Ipswich Town",
-        "away": "Chelsea",
-        "is_home": true,
-        "kickoff": "2026-12-30T20:15:00",
-        "match_id": "26-27-prem-ipswich-town-vs-chelsea"
-      }
-    },
-    {
-      "name": "Enzo",
-      "team": "Man City",
-      "position": "Midfielder",
-      "ownership": 4.0,
-      "prediction": 4.686554,
-      "differential_score": 4.499,
-      "price": 6.8,
-      "form": 5.3,
-      "fixture": {
-        "home": "Everton",
-        "away": "Man City",
-        "is_home": false,
-        "kickoff": "2026-12-29T20:15:00",
-        "match_id": "26-27-prem-everton-vs-manchester-city"
       }
     }
   ]
