@@ -3,7 +3,7 @@
   "gameweek": 17,
   "event_name": "Gameweek 17",
   "deadline": "2026-12-26T11:00:00Z",
-  "generated_at_utc": "2026-12-27T19:57:44.095262+00:00",
+  "generated_at_utc": "2026-12-28T01:16:04.978758+00:00",
   "fixtures": [
     {
       "id": 161,
@@ -170,10 +170,10 @@
       "kickoff": "2026-12-27T19:00:00Z",
       "started": true,
       "finished": false,
-      "finished_provisional": false,
-      "minutes": 45,
-      "home_score": 0,
-      "away_score": 0
+      "finished_provisional": true,
+      "minutes": 90,
+      "home_score": 1,
+      "away_score": 1
     }
   ]
 }

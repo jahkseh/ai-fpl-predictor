@@ -2,7 +2,7 @@
   "season": "2026/27",
   "data_gameweek": 17,
   "next_gameweek": 18,
-  "generated_at_utc": "2026-12-27T19:57:41.279207+00:00",
+  "generated_at_utc": "2026-12-28T01:16:01.548203+00:00",
   "players": [
     {
       "id": 1,
@@ -9780,14 +9780,14 @@
       "price": 0.49000000000000005,
       "ownership": 3.3,
       "form": 2.5,
-      "prediction": 2.363087,
-      "prediction_p10": 0.0,
-      "prediction_p90": 5.883007,
-      "prediction_range": 5.883007,
+      "prediction": 3.581434,
+      "prediction_p10": 0.874167,
+      "prediction_p90": 7.228571,
+      "prediction_range": 6.354405,
       "confidence": "low",
-      "expected_minutes": 61.516619,
-      "start_probability": 0.678245,
-      "sixty_probability": 0.694393,
+      "expected_minutes": 83.129809,
+      "start_probability": 0.915828,
+      "sixty_probability": 0.899096,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -9810,18 +9810,18 @@
           "start_rate": 0.824324
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 2.0,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 1.625,
-          "influence_per_90": 16.4,
+          "ict_index_per_90": 1.3,
+          "influence_per_90": 13.12,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 11.25,
+          "bps_per_90": 12.4,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.0025
+          "xgi_per_90": 0.002
         },
         "current_club": {
           "points_per_90": 3.512674,
@@ -9837,7 +9837,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 61.516619,
+        "expected_minutes": 83.129809,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -9864,7 +9864,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "2.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -9884,7 +9884,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "61.52 min",
+          "value": "83.13 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -9973,13 +9973,13 @@
         "minutes": 1154,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 1.625,
-        "bps_per_90": 11.25,
+        "ict_index_per_90": 1.3,
+        "bps_per_90": 12.4,
         "bonus_per_90": 0.0,
-        "influence_per_90": 16.4,
+        "influence_per_90": 13.12,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
-        "xgi_per_90": 0.0025
+        "xgi_per_90": 0.002
       },
       "historical_record": {
         "career": {
@@ -14128,14 +14128,14 @@
       "price": 0.8099999999999999,
       "ownership": 42.9,
       "form": 4.0,
-      "prediction": 3.497109,
-      "prediction_p10": 0.410588,
-      "prediction_p90": 8.153846,
-      "prediction_range": 7.743258,
+      "prediction": 4.684209,
+      "prediction_p10": 1.328571,
+      "prediction_p90": 9.210769,
+      "prediction_range": 7.882198,
       "confidence": "low",
-      "expected_minutes": 35.49039,
-      "start_probability": 0.482025,
-      "sixty_probability": 0.3759,
+      "expected_minutes": 80.830375,
+      "start_probability": 0.927953,
+      "sixty_probability": 0.891433,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -14158,18 +14158,18 @@
           "start_rate": 0.898876
         },
         "current_form": {
-          "points_per_90": 6.0,
-          "recent_3_points": 4.0,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.076667,
-          "recent_3_xa": 0.026667,
-          "ict_index_per_90": 11.15,
-          "influence_per_90": 27.45,
-          "creativity_per_90": 37.875,
-          "threat_per_90": 46.25,
-          "bps_per_90": 22.75,
-          "bonus_per_90": 0.75,
-          "xgi_per_90": 0.3
+          "points_per_90": 5.666667,
+          "recent_3_points": 5.666667,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.093333,
+          "recent_3_xa": 0.103333,
+          "ict_index_per_90": 8.92,
+          "influence_per_90": 21.96,
+          "creativity_per_90": 30.3,
+          "threat_per_90": 37.0,
+          "bps_per_90": 23.4,
+          "bonus_per_90": 0.6,
+          "xgi_per_90": 0.296
         },
         "current_club": {
           "points_per_90": 4.683673,
@@ -14185,7 +14185,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 35.49039,
+        "expected_minutes": 80.830375,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -14212,7 +14212,7 @@
         },
         {
           "label": "Current form",
-          "value": "4.00 pts/GW",
+          "value": "5.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -14232,7 +14232,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "35.49 min",
+          "value": "80.83 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -14321,13 +14321,13 @@
         "minutes": 1510,
         "goals": 6,
         "assists": 3,
-        "ict_index_per_90": 11.15,
-        "bps_per_90": 22.75,
-        "bonus_per_90": 0.75,
-        "influence_per_90": 27.45,
-        "creativity_per_90": 37.875,
-        "threat_per_90": 46.25,
-        "xgi_per_90": 0.3
+        "ict_index_per_90": 8.92,
+        "bps_per_90": 23.4,
+        "bonus_per_90": 0.6,
+        "influence_per_90": 21.96,
+        "creativity_per_90": 30.3,
+        "threat_per_90": 37.0,
+        "xgi_per_90": 0.296
       },
       "historical_record": {
         "career": {
@@ -15180,14 +15180,14 @@
       "price": 0.55,
       "ownership": 1.0,
       "form": 3.5,
-      "prediction": 1.491513,
-      "prediction_p10": 0.0,
-      "prediction_p90": 3.912299,
-      "prediction_range": 3.912299,
+      "prediction": 2.250331,
+      "prediction_p10": 0.216667,
+      "prediction_p90": 4.8375,
+      "prediction_range": 4.620833,
       "confidence": "low",
-      "expected_minutes": 28.8213,
-      "start_probability": 0.369569,
-      "sixty_probability": 0.313513,
+      "expected_minutes": 46.909701,
+      "start_probability": 0.649871,
+      "sixty_probability": 0.464983,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -15210,18 +15210,18 @@
           "start_rate": 0.389908
         },
         "current_form": {
-          "points_per_90": 3.139535,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 28.666667,
-          "recent_3_xg": 0.033333,
-          "recent_3_xa": 0.02,
-          "ict_index_per_90": 6.392442,
-          "influence_per_90": 22.661672,
-          "creativity_per_90": 27.317606,
-          "threat_per_90": 14.066151,
-          "bps_per_90": 23.677855,
-          "bonus_per_90": 0.304054,
-          "xgi_per_90": 0.0864
+          "points_per_90": 6.242775,
+          "recent_3_points": 4.0,
+          "recent_3_minutes": 57.666667,
+          "recent_3_xg": 0.053333,
+          "recent_3_xa": 0.03,
+          "ict_index_per_90": 5.113954,
+          "influence_per_90": 18.129337,
+          "creativity_per_90": 21.854085,
+          "threat_per_90": 11.252921,
+          "bps_per_90": 25.356077,
+          "bonus_per_90": 0.45014,
+          "xgi_per_90": 0.088131
         },
         "current_club": {
           "points_per_90": 3.658304,
@@ -15237,7 +15237,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 28.8213,
+        "expected_minutes": 46.909701,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -15264,7 +15264,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "4.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -15284,7 +15284,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "28.82 min",
+          "value": "46.91 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -15373,13 +15373,13 @@
         "minutes": 1136,
         "goals": 2,
         "assists": 1,
-        "ict_index_per_90": 6.392442,
-        "bps_per_90": 23.677855,
-        "bonus_per_90": 0.304054,
-        "influence_per_90": 22.661672,
-        "creativity_per_90": 27.317606,
-        "threat_per_90": 14.066151,
-        "xgi_per_90": 0.0864
+        "ict_index_per_90": 5.113954,
+        "bps_per_90": 25.356077,
+        "bonus_per_90": 0.45014,
+        "influence_per_90": 18.129337,
+        "creativity_per_90": 21.854085,
+        "threat_per_90": 11.252921,
+        "xgi_per_90": 0.088131
       },
       "historical_record": {
         "career": {
@@ -31729,14 +31729,14 @@
       "price": 0.45,
       "ownership": 0.1,
       "form": 2.2,
-      "prediction": 2.552289,
-      "prediction_p10": 0.124265,
-      "prediction_p90": 6.213333,
-      "prediction_range": 6.089069,
+      "prediction": 3.151028,
+      "prediction_p10": 0.537949,
+      "prediction_p90": 7.0,
+      "prediction_range": 6.462051,
       "confidence": "low",
-      "expected_minutes": 41.108054,
-      "start_probability": 0.50479,
-      "sixty_probability": 0.509273,
+      "expected_minutes": 85.842611,
+      "start_probability": 0.980408,
+      "sixty_probability": 0.921475,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -31759,18 +31759,18 @@
           "start_rate": 0.407609
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.03,
+          "points_per_90": 1.333333,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.13,
           "recent_3_xa": 0.043333,
-          "ict_index_per_90": 3.0,
-          "influence_per_90": 19.6,
-          "creativity_per_90": 3.225,
-          "threat_per_90": 7.25,
-          "bps_per_90": 5.25,
+          "ict_index_per_90": 2.4,
+          "influence_per_90": 15.68,
+          "creativity_per_90": 2.58,
+          "threat_per_90": 5.8,
+          "bps_per_90": 4.2,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.1
+          "xgi_per_90": 0.14
         },
         "current_club": {
           "points_per_90": 3.016863,
@@ -31786,7 +31786,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 41.108054,
+        "expected_minutes": 85.842611,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -31813,7 +31813,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -31833,7 +31833,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "41.11 min",
+          "value": "85.84 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -31922,13 +31922,13 @@
         "minutes": 1362,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 3.0,
-        "bps_per_90": 5.25,
+        "ict_index_per_90": 2.4,
+        "bps_per_90": 4.2,
         "bonus_per_90": 0.0,
-        "influence_per_90": 19.6,
-        "creativity_per_90": 3.225,
-        "threat_per_90": 7.25,
-        "xgi_per_90": 0.1
+        "influence_per_90": 15.68,
+        "creativity_per_90": 2.58,
+        "threat_per_90": 5.8,
+        "xgi_per_90": 0.14
       },
       "historical_record": {
         "career": {
@@ -35248,14 +35248,14 @@
       "price": 0.49000000000000005,
       "ownership": 0.7,
       "form": 0.8,
-      "prediction": 0.819262,
+      "prediction": 1.306499,
       "prediction_p10": 0.0,
-      "prediction_p90": 2.0,
-      "prediction_range": 2.0,
+      "prediction_p90": 3.603636,
+      "prediction_range": 3.603636,
       "confidence": "medium",
-      "expected_minutes": 38.355835,
-      "start_probability": 0.28916,
-      "sixty_probability": 0.309481,
+      "expected_minutes": 50.211708,
+      "start_probability": 0.516996,
+      "sixty_probability": 0.483669,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -35278,18 +35278,18 @@
           "start_rate": 0.196629
         },
         "current_form": {
-          "points_per_90": 0.0,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 8.0,
+          "points_per_90": 1.578947,
+          "recent_3_points": 0.666667,
+          "recent_3_minutes": 38.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 0.811475,
-          "influence_per_90": 2.655738,
-          "creativity_per_90": 5.794057,
+          "recent_3_xa": 0.043333,
+          "ict_index_per_90": 0.540984,
+          "influence_per_90": 1.770492,
+          "creativity_per_90": 3.862705,
           "threat_per_90": 0.0,
-          "bps_per_90": 4.364754,
+          "bps_per_90": 9.243169,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.021176
+          "xgi_per_90": 0.077143
         },
         "current_club": {
           "points_per_90": 3.693305,
@@ -35305,7 +35305,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 38.355835,
+        "expected_minutes": 50.211708,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -35332,7 +35332,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "0.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -35352,7 +35352,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "38.36 min",
+          "value": "50.21 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -35441,13 +35441,13 @@
         "minutes": 773,
         "goals": 2,
         "assists": 1,
-        "ict_index_per_90": 0.811475,
-        "bps_per_90": 4.364754,
+        "ict_index_per_90": 0.540984,
+        "bps_per_90": 9.243169,
         "bonus_per_90": 0.0,
-        "influence_per_90": 2.655738,
-        "creativity_per_90": 5.794057,
+        "influence_per_90": 1.770492,
+        "creativity_per_90": 3.862705,
         "threat_per_90": 0.0,
-        "xgi_per_90": 0.021176
+        "xgi_per_90": 0.077143
       },
       "historical_record": {
         "career": {
@@ -38444,14 +38444,14 @@
       "price": 0.44000000000000006,
       "ownership": 0.8,
       "form": 2.5,
-      "prediction": 2.219065,
-      "prediction_p10": 0.1,
-      "prediction_p90": 5.260294,
-      "prediction_range": 5.160294,
+      "prediction": 2.420648,
+      "prediction_p10": 0.248529,
+      "prediction_p90": 5.5,
+      "prediction_range": 5.251471,
       "confidence": "low",
-      "expected_minutes": 61.265602,
-      "start_probability": 0.610316,
-      "sixty_probability": 0.699534,
+      "expected_minutes": 74.602908,
+      "start_probability": 0.682173,
+      "sixty_probability": 0.812027,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -38474,16 +38474,16 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 1.333333,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 3.525,
-          "influence_per_90": 32.7,
-          "creativity_per_90": 2.5,
+          "ict_index_per_90": 2.82,
+          "influence_per_90": 26.16,
+          "creativity_per_90": 2.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 15.5,
+          "bps_per_90": 12.2,
           "bonus_per_90": 0.0,
           "xgi_per_90": 0.0
         },
@@ -38501,7 +38501,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 61.265602,
+        "expected_minutes": 74.602908,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -38528,7 +38528,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -38548,7 +38548,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "61.27 min",
+          "value": "74.60 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -38637,11 +38637,11 @@
         "minutes": 1530,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 3.525,
-        "bps_per_90": 15.5,
+        "ict_index_per_90": 2.82,
+        "bps_per_90": 12.2,
         "bonus_per_90": 0.0,
-        "influence_per_90": 32.7,
-        "creativity_per_90": 2.5,
+        "influence_per_90": 26.16,
+        "creativity_per_90": 2.0,
         "threat_per_90": 0.0,
         "xgi_per_90": 0.0
       },
@@ -47125,14 +47125,14 @@
       "price": 0.5700000000000001,
       "ownership": 0.6,
       "form": 1.3,
-      "prediction": 1.620783,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.402857,
-      "prediction_range": 4.402857,
+      "prediction": 1.966752,
+      "prediction_p10": 0.124265,
+      "prediction_p90": 5.225,
+      "prediction_range": 5.100735,
       "confidence": "low",
-      "expected_minutes": 43.878816,
-      "start_probability": 0.447452,
-      "sixty_probability": 0.449755,
+      "expected_minutes": 52.469957,
+      "start_probability": 0.65381,
+      "sixty_probability": 0.559345,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -47155,18 +47155,18 @@
           "start_rate": 0.364929
         },
         "current_form": {
-          "points_per_90": 2.093023,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 43.0,
-          "recent_3_xg": 0.096667,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 6.196978,
-          "influence_per_90": 11.391484,
-          "creativity_per_90": 7.385577,
-          "threat_per_90": 42.982143,
-          "bps_per_90": 11.552198,
+          "points_per_90": 2.352941,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 51.0,
+          "recent_3_xg": 0.11,
+          "recent_3_xa": 0.003333,
+          "ict_index_per_90": 4.957582,
+          "influence_per_90": 9.113187,
+          "creativity_per_90": 5.908462,
+          "threat_per_90": 34.385714,
+          "bps_per_90": 12.241758,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.230542
+          "xgi_per_90": 0.225991
         },
         "current_club": {
           "points_per_90": 4.91274,
@@ -47182,7 +47182,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 43.878816,
+        "expected_minutes": 52.469957,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -47209,7 +47209,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -47229,7 +47229,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "43.88 min",
+          "value": "52.47 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -47318,13 +47318,13 @@
         "minutes": 424,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 6.196978,
-        "bps_per_90": 11.552198,
+        "ict_index_per_90": 4.957582,
+        "bps_per_90": 12.241758,
         "bonus_per_90": 0.0,
-        "influence_per_90": 11.391484,
-        "creativity_per_90": 7.385577,
-        "threat_per_90": 42.982143,
-        "xgi_per_90": 0.230542
+        "influence_per_90": 9.113187,
+        "creativity_per_90": 5.908462,
+        "threat_per_90": 34.385714,
+        "xgi_per_90": 0.225991
       },
       "historical_record": {
         "career": {
@@ -49957,14 +49957,14 @@
       "price": 0.47000000000000003,
       "ownership": 0.7,
       "form": 2.5,
-      "prediction": 1.315251,
+      "prediction": 2.155763,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.379167,
-      "prediction_range": 3.379167,
-      "confidence": "medium",
-      "expected_minutes": 24.355948,
-      "start_probability": 0.257558,
-      "sixty_probability": 0.176273,
+      "prediction_p90": 5.731016,
+      "prediction_range": 5.731016,
+      "confidence": "low",
+      "expected_minutes": 30.271025,
+      "start_probability": 0.391425,
+      "sixty_probability": 0.307741,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -49987,18 +49987,18 @@
           "start_rate": 0.563636
         },
         "current_form": {
-          "points_per_90": 2.4,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 25.0,
+          "points_per_90": 7.248322,
+          "recent_3_points": 4.0,
+          "recent_3_minutes": 49.666667,
           "recent_3_xg": 0.01,
-          "recent_3_xa": 0.006667,
-          "ict_index_per_90": 5.935735,
-          "influence_per_90": 31.749828,
-          "creativity_per_90": 22.172372,
-          "threat_per_90": 5.597878,
-          "bps_per_90": 11.346088,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.123529
+          "recent_3_xa": 0.056667,
+          "ict_index_per_90": 4.748588,
+          "influence_per_90": 25.399862,
+          "creativity_per_90": 17.737898,
+          "threat_per_90": 4.478303,
+          "bps_per_90": 17.833627,
+          "bonus_per_90": 0.486486,
+          "xgi_per_90": 0.142731
         },
         "current_club": {
           "points_per_90": 3.626723,
@@ -50014,7 +50014,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 24.355948,
+        "expected_minutes": 30.271025,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -50041,7 +50041,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "4.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -50061,7 +50061,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "24.36 min",
+          "value": "30.27 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -50150,13 +50150,13 @@
         "minutes": 549,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 5.935735,
-        "bps_per_90": 11.346088,
-        "bonus_per_90": 0.0,
-        "influence_per_90": 31.749828,
-        "creativity_per_90": 22.172372,
-        "threat_per_90": 5.597878,
-        "xgi_per_90": 0.123529
+        "ict_index_per_90": 4.748588,
+        "bps_per_90": 17.833627,
+        "bonus_per_90": 0.486486,
+        "influence_per_90": 25.399862,
+        "creativity_per_90": 17.737898,
+        "threat_per_90": 4.478303,
+        "xgi_per_90": 0.142731
       },
       "historical_record": {
         "career": {
@@ -50301,14 +50301,14 @@
       "price": 0.5,
       "ownership": 0.2,
       "form": 0.0,
-      "prediction": 0.6098,
+      "prediction": 1.413069,
       "prediction_p10": 0.0,
-      "prediction_p90": 1.819697,
-      "prediction_range": 1.819697,
+      "prediction_p90": 3.32,
+      "prediction_range": 3.32,
       "confidence": "medium",
-      "expected_minutes": 3.836242,
-      "start_probability": 0.020079,
-      "sixty_probability": 0.012161,
+      "expected_minutes": 26.357034,
+      "start_probability": 0.317606,
+      "sixty_probability": 0.256459,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -50331,18 +50331,18 @@
           "start_rate": 0.193396
         },
         "current_form": {
-          "points_per_90": null,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 0.0,
+          "points_per_90": 6.0,
+          "recent_3_points": 0.333333,
+          "recent_3_minutes": 5.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
           "ict_index_per_90": 0.0,
           "influence_per_90": 0.0,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 0.0,
+          "bps_per_90": -6.0,
           "bonus_per_90": 0.0,
-          "xgi_per_90": null
+          "xgi_per_90": 0.0
         },
         "current_club": {
           "points_per_90": 2.952356,
@@ -50358,7 +50358,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 3.836242,
+        "expected_minutes": 26.357034,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -50385,7 +50385,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "0.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -50405,7 +50405,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "3.84 min",
+          "value": "26.36 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -50495,12 +50495,12 @@
         "goals": 0,
         "assists": 1,
         "ict_index_per_90": 0.0,
-        "bps_per_90": 0.0,
+        "bps_per_90": -6.0,
         "bonus_per_90": 0.0,
         "influence_per_90": 0.0,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
-        "xgi_per_90": null
+        "xgi_per_90": 0.0
       },
       "historical_record": {
         "career": {
@@ -52325,14 +52325,14 @@
       "price": 0.45,
       "ownership": 0.7,
       "form": 2.8,
-      "prediction": 2.206285,
-      "prediction_p10": 0.090152,
-      "prediction_p90": 5.633929,
-      "prediction_range": 5.543777,
+      "prediction": 2.946362,
+      "prediction_p10": 0.330769,
+      "prediction_p90": 6.825253,
+      "prediction_range": 6.494483,
       "confidence": "low",
-      "expected_minutes": 33.812519,
-      "start_probability": 0.434815,
-      "sixty_probability": 0.311087,
+      "expected_minutes": 75.329559,
+      "start_probability": 0.905688,
+      "sixty_probability": 0.845694,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -52356,17 +52356,17 @@
         },
         "current_form": {
           "points_per_90": 2.0,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 60.0,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 5.923214,
-          "influence_per_90": 41.782143,
-          "creativity_per_90": 10.101786,
-          "threat_per_90": 7.178571,
-          "bps_per_90": 24.910714,
+          "recent_3_xa": 0.006667,
+          "ict_index_per_90": 4.738571,
+          "influence_per_90": 33.425714,
+          "creativity_per_90": 8.081429,
+          "threat_per_90": 5.742857,
+          "bps_per_90": 22.728571,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.048322
+          "xgi_per_90": 0.039433
         },
         "current_club": {
           "points_per_90": 4.632353,
@@ -52382,7 +52382,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 33.812519,
+        "expected_minutes": 75.329559,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -52409,7 +52409,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.33 pts/GW",
+          "value": "2.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -52429,7 +52429,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "33.81 min",
+          "value": "75.33 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -52518,13 +52518,13 @@
         "minutes": 1125,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 5.923214,
-        "bps_per_90": 24.910714,
+        "ict_index_per_90": 4.738571,
+        "bps_per_90": 22.728571,
         "bonus_per_90": 0.0,
-        "influence_per_90": 41.782143,
-        "creativity_per_90": 10.101786,
-        "threat_per_90": 7.178571,
-        "xgi_per_90": 0.048322
+        "influence_per_90": 33.425714,
+        "creativity_per_90": 8.081429,
+        "threat_per_90": 5.742857,
+        "xgi_per_90": 0.039433
       },
       "historical_record": {
         "career": {
@@ -54104,14 +54104,14 @@
       "price": 0.6599999999999999,
       "ownership": 5.8,
       "form": 5.5,
-      "prediction": 3.226279,
-      "prediction_p10": 0.495455,
-      "prediction_p90": 7.009091,
-      "prediction_range": 6.513636,
+      "prediction": 3.74671,
+      "prediction_p10": 1.0,
+      "prediction_p90": 8.0875,
+      "prediction_range": 7.0875,
       "confidence": "low",
-      "expected_minutes": 67.673942,
-      "start_probability": 0.761474,
-      "sixty_probability": 0.718703,
+      "expected_minutes": 69.814619,
+      "start_probability": 0.847429,
+      "sixty_probability": 0.727151,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -54134,18 +54134,18 @@
           "start_rate": 0.340909
         },
         "current_form": {
-          "points_per_90": 5.5,
-          "recent_3_points": 3.666667,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.093333,
-          "recent_3_xa": 0.25,
-          "ict_index_per_90": 8.412805,
-          "influence_per_90": 27.647561,
-          "creativity_per_90": 43.071951,
-          "threat_per_90": 13.365854,
-          "bps_per_90": 25.859756,
-          "bonus_per_90": 1.02439,
-          "xgi_per_90": 0.475568
+          "points_per_90": 4.333333,
+          "recent_3_points": 4.333333,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.176667,
+          "recent_3_xa": 0.273333,
+          "ict_index_per_90": 6.730244,
+          "influence_per_90": 22.118049,
+          "creativity_per_90": 34.457561,
+          "threat_per_90": 10.692683,
+          "bps_per_90": 23.287805,
+          "bonus_per_90": 0.819512,
+          "xgi_per_90": 0.443891
         },
         "current_club": {
           "points_per_90": 4.19886,
@@ -54161,7 +54161,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 67.673942,
+        "expected_minutes": 69.814619,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -54188,7 +54188,7 @@
         },
         {
           "label": "Current form",
-          "value": "3.67 pts/GW",
+          "value": "4.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -54208,7 +54208,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "67.67 min",
+          "value": "69.81 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -54297,13 +54297,13 @@
         "minutes": 1296,
         "goals": 3,
         "assists": 6,
-        "ict_index_per_90": 8.412805,
-        "bps_per_90": 25.859756,
-        "bonus_per_90": 1.02439,
-        "influence_per_90": 27.647561,
-        "creativity_per_90": 43.071951,
-        "threat_per_90": 13.365854,
-        "xgi_per_90": 0.475568
+        "ict_index_per_90": 6.730244,
+        "bps_per_90": 23.287805,
+        "bonus_per_90": 0.819512,
+        "influence_per_90": 22.118049,
+        "creativity_per_90": 34.457561,
+        "threat_per_90": 10.692683,
+        "xgi_per_90": 0.443891
       },
       "historical_record": {
         "career": {
@@ -55116,14 +55116,14 @@
       "price": 0.53,
       "ownership": 1.3,
       "form": 5.2,
-      "prediction": 2.780167,
-      "prediction_p10": 0.122024,
-      "prediction_p90": 6.75,
-      "prediction_range": 6.627976,
+      "prediction": 3.720232,
+      "prediction_p10": 0.83,
+      "prediction_p90": 7.66,
+      "prediction_range": 6.83,
       "confidence": "low",
-      "expected_minutes": 60.69628,
-      "start_probability": 0.718807,
-      "sixty_probability": 0.705609,
+      "expected_minutes": 66.612364,
+      "start_probability": 0.754947,
+      "sixty_probability": 0.708105,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -55146,18 +55146,18 @@
           "start_rate": 0.811189
         },
         "current_form": {
-          "points_per_90": 2.727273,
-          "recent_3_points": 1.666667,
-          "recent_3_minutes": 55.0,
+          "points_per_90": 3.012552,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 79.666667,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.063333,
-          "ict_index_per_90": 6.96,
-          "influence_per_90": 33.2,
-          "creativity_per_90": 27.875,
-          "threat_per_90": 8.5,
-          "bps_per_90": 28.95,
-          "bonus_per_90": 0.75,
-          "xgi_per_90": 0.224348
+          "recent_3_xa": 0.07,
+          "ict_index_per_90": 5.568,
+          "influence_per_90": 26.56,
+          "creativity_per_90": 22.3,
+          "threat_per_90": 6.8,
+          "bps_per_90": 26.808649,
+          "bonus_per_90": 0.6,
+          "xgi_per_90": 0.189021
         },
         "current_club": {
           "points_per_90": 2.900208,
@@ -55173,7 +55173,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 60.69628,
+        "expected_minutes": 66.612364,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -55200,7 +55200,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.67 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -55220,7 +55220,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "60.70 min",
+          "value": "66.61 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -55309,13 +55309,13 @@
         "minutes": 970,
         "goals": 1,
         "assists": 1,
-        "ict_index_per_90": 6.96,
-        "bps_per_90": 28.95,
-        "bonus_per_90": 0.75,
-        "influence_per_90": 33.2,
-        "creativity_per_90": 27.875,
-        "threat_per_90": 8.5,
-        "xgi_per_90": 0.224348
+        "ict_index_per_90": 5.568,
+        "bps_per_90": 26.808649,
+        "bonus_per_90": 0.6,
+        "influence_per_90": 26.56,
+        "creativity_per_90": 22.3,
+        "threat_per_90": 6.8,
+        "xgi_per_90": 0.189021
       },
       "historical_record": {
         "career": {
@@ -55844,14 +55844,14 @@
       "price": 0.5,
       "ownership": 0.2,
       "form": 2.5,
-      "prediction": 1.606834,
+      "prediction": 1.562583,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.715584,
-      "prediction_range": 3.715584,
+      "prediction_p90": 3.585714,
+      "prediction_range": 3.585714,
       "confidence": "medium",
-      "expected_minutes": 57.746185,
-      "start_probability": 0.586044,
-      "sixty_probability": 0.564294,
+      "expected_minutes": 56.004303,
+      "start_probability": 0.732503,
+      "sixty_probability": 0.631357,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -55874,18 +55874,18 @@
           "start_rate": 0.195531
         },
         "current_form": {
-          "points_per_90": 3.576159,
+          "points_per_90": 3.253012,
           "recent_3_points": 2.0,
-          "recent_3_minutes": 50.333333,
+          "recent_3_minutes": 55.333333,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.02,
-          "ict_index_per_90": 3.189016,
-          "influence_per_90": 14.087541,
-          "creativity_per_90": 15.176393,
-          "threat_per_90": 2.7,
-          "bps_per_90": 20.477049,
+          "ict_index_per_90": 2.551213,
+          "influence_per_90": 11.270033,
+          "creativity_per_90": 12.141115,
+          "threat_per_90": 2.16,
+          "bps_per_90": 15.181639,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.037025
+          "xgi_per_90": 0.035347
         },
         "current_club": {
           "points_per_90": 2.934783,
@@ -55901,7 +55901,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 57.746185,
+        "expected_minutes": 56.004303,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -55948,7 +55948,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "57.75 min",
+          "value": "56.00 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -56037,13 +56037,13 @@
         "minutes": 968,
         "goals": 1,
         "assists": 1,
-        "ict_index_per_90": 3.189016,
-        "bps_per_90": 20.477049,
+        "ict_index_per_90": 2.551213,
+        "bps_per_90": 15.181639,
         "bonus_per_90": 0.0,
-        "influence_per_90": 14.087541,
-        "creativity_per_90": 15.176393,
-        "threat_per_90": 2.7,
-        "xgi_per_90": 0.037025
+        "influence_per_90": 11.270033,
+        "creativity_per_90": 12.141115,
+        "threat_per_90": 2.16,
+        "xgi_per_90": 0.035347
       },
       "historical_record": {
         "career": {
@@ -56228,14 +56228,14 @@
       "price": 0.45999999999999996,
       "ownership": 0.4,
       "form": 1.3,
-      "prediction": 1.265558,
+      "prediction": 1.368199,
       "prediction_p10": 0.0,
       "prediction_p90": 3.0,
       "prediction_range": 3.0,
       "confidence": "medium",
-      "expected_minutes": 27.783095,
-      "start_probability": 0.44446,
-      "sixty_probability": 0.368126,
+      "expected_minutes": 30.325718,
+      "start_probability": 0.489902,
+      "sixty_probability": 0.27646,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -56258,18 +56258,18 @@
           "start_rate": 0.102362
         },
         "current_form": {
-          "points_per_90": 1.985294,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 45.333333,
+          "points_per_90": 2.44898,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 49.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.013333,
-          "ict_index_per_90": 2.041414,
-          "influence_per_90": 10.825352,
-          "creativity_per_90": 7.36747,
-          "threat_per_90": 2.0,
-          "bps_per_90": 13.81961,
+          "ict_index_per_90": 1.633131,
+          "influence_per_90": 8.660282,
+          "creativity_per_90": 5.893976,
+          "threat_per_90": 1.6,
+          "bps_per_90": 19.237506,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.052282
+          "xgi_per_90": 0.05
         },
         "current_club": {
           "points_per_90": 3.392141,
@@ -56285,7 +56285,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 27.783095,
+        "expected_minutes": 30.325718,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -56312,7 +56312,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -56332,7 +56332,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "27.78 min",
+          "value": "30.33 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -56421,13 +56421,13 @@
         "minutes": 582,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 2.041414,
-        "bps_per_90": 13.81961,
+        "ict_index_per_90": 1.633131,
+        "bps_per_90": 19.237506,
         "bonus_per_90": 0.0,
-        "influence_per_90": 10.825352,
-        "creativity_per_90": 7.36747,
-        "threat_per_90": 2.0,
-        "xgi_per_90": 0.052282
+        "influence_per_90": 8.660282,
+        "creativity_per_90": 5.893976,
+        "threat_per_90": 1.6,
+        "xgi_per_90": 0.05
       },
       "historical_record": {
         "career": {
@@ -56916,14 +56916,14 @@
       "price": 0.52,
       "ownership": 0.0,
       "form": 0.3,
-      "prediction": 1.56377,
+      "prediction": 1.281193,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.9,
-      "prediction_range": 3.9,
+      "prediction_p90": 3.223077,
+      "prediction_range": 3.223077,
       "confidence": "medium",
-      "expected_minutes": 1.379635,
-      "start_probability": 0.020618,
-      "sixty_probability": 0.03567,
+      "expected_minutes": 17.088098,
+      "start_probability": 0.050298,
+      "sixty_probability": 0.069533,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -56946,18 +56946,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": null,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 0.0,
+          "points_per_90": 90.0,
+          "recent_3_points": 0.333333,
+          "recent_3_minutes": 0.333333,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
           "ict_index_per_90": 0.0,
           "influence_per_90": 0.0,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 0.0,
+          "bps_per_90": 360.0,
           "bonus_per_90": 0.0,
-          "xgi_per_90": null
+          "xgi_per_90": 0.0
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -56973,7 +56973,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 1.379635,
+        "expected_minutes": 17.088098,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -57000,7 +57000,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "0.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -57020,7 +57020,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "1.38 min",
+          "value": "17.09 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -57110,12 +57110,12 @@
         "goals": 0,
         "assists": 0,
         "ict_index_per_90": 0.0,
-        "bps_per_90": 0.0,
+        "bps_per_90": 360.0,
         "bonus_per_90": 0.0,
         "influence_per_90": 0.0,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
-        "xgi_per_90": null
+        "xgi_per_90": 0.0
       },
       "historical_record": {
         "career": {
@@ -57199,14 +57199,14 @@
       "price": 0.76,
       "ownership": 32.1,
       "form": 3.0,
-      "prediction": 2.098442,
-      "prediction_p10": 0.25,
-      "prediction_p90": 4.9,
-      "prediction_range": 4.65,
+      "prediction": 3.938335,
+      "prediction_p10": 0.569841,
+      "prediction_p90": 8.0,
+      "prediction_range": 7.430159,
       "confidence": "low",
-      "expected_minutes": 36.271899,
-      "start_probability": 0.412962,
-      "sixty_probability": 0.458437,
+      "expected_minutes": 63.586543,
+      "start_probability": 0.727451,
+      "sixty_probability": 0.710274,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -57229,18 +57229,18 @@
           "start_rate": 0.496552
         },
         "current_form": {
-          "points_per_90": 3.214286,
-          "recent_3_points": 0.333333,
-          "recent_3_minutes": 9.333333,
-          "recent_3_xg": 0.01,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 2.571429,
+          "points_per_90": 17.419355,
+          "recent_3_points": 6.0,
+          "recent_3_minutes": 31.0,
+          "recent_3_xg": 0.513333,
+          "recent_3_xa": 0.013333,
+          "ict_index_per_90": 1.285714,
           "influence_per_90": 0.0,
-          "creativity_per_90": 5.142857,
-          "threat_per_90": 25.714286,
-          "bps_per_90": 6.428571,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.096429
+          "creativity_per_90": 2.571429,
+          "threat_per_90": 12.857143,
+          "bps_per_90": 66.906593,
+          "bonus_per_90": 2.076923,
+          "xgi_per_90": 1.529032
         },
         "current_club": {
           "points_per_90": 6.168224,
@@ -57256,7 +57256,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 36.271899,
+        "expected_minutes": 63.586543,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -57283,7 +57283,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.33 pts/GW",
+          "value": "6.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -57303,7 +57303,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "36.27 min",
+          "value": "63.59 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -57392,13 +57392,13 @@
         "minutes": 614,
         "goals": 8,
         "assists": 3,
-        "ict_index_per_90": 2.571429,
-        "bps_per_90": 6.428571,
-        "bonus_per_90": 0.0,
+        "ict_index_per_90": 1.285714,
+        "bps_per_90": 66.906593,
+        "bonus_per_90": 2.076923,
         "influence_per_90": 0.0,
-        "creativity_per_90": 5.142857,
-        "threat_per_90": 25.714286,
-        "xgi_per_90": 0.096429
+        "creativity_per_90": 2.571429,
+        "threat_per_90": 12.857143,
+        "xgi_per_90": 1.529032
       },
       "historical_record": {
         "career": {
@@ -57907,14 +57907,14 @@
       "price": 0.53,
       "ownership": 2.3,
       "form": 4.2,
-      "prediction": 3.362681,
-      "prediction_p10": 0.7,
-      "prediction_p90": 7.616667,
-      "prediction_range": 6.916667,
+      "prediction": 3.709642,
+      "prediction_p10": 1.0,
+      "prediction_p90": 7.557143,
+      "prediction_range": 6.557143,
       "confidence": "low",
-      "expected_minutes": 49.802596,
-      "start_probability": 0.614668,
-      "sixty_probability": 0.58216,
+      "expected_minutes": 53.382116,
+      "start_probability": 0.645116,
+      "sixty_probability": 0.662042,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -57937,18 +57937,18 @@
           "start_rate": 0.275641
         },
         "current_form": {
-          "points_per_90": 12.0,
-          "recent_3_points": 6.666667,
-          "recent_3_minutes": 50.0,
-          "recent_3_xg": 0.566667,
+          "points_per_90": 7.875,
+          "recent_3_points": 7.0,
+          "recent_3_minutes": 80.0,
+          "recent_3_xg": 0.636667,
           "recent_3_xa": 0.04,
-          "ict_index_per_90": 7.623818,
-          "influence_per_90": 26.452437,
-          "creativity_per_90": 19.415161,
-          "threat_per_90": 36.209406,
-          "bps_per_90": 29.352543,
-          "bonus_per_90": 2.066175,
-          "xgi_per_90": 0.818182
+          "ict_index_per_90": 5.717863,
+          "influence_per_90": 19.839327,
+          "creativity_per_90": 14.561371,
+          "threat_per_90": 27.157055,
+          "bps_per_90": 23.264407,
+          "bonus_per_90": 1.549631,
+          "xgi_per_90": 0.635117
         },
         "current_club": {
           "points_per_90": 3.791374,
@@ -57964,7 +57964,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 49.802596,
+        "expected_minutes": 53.382116,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -57991,7 +57991,7 @@
         },
         {
           "label": "Current form",
-          "value": "6.67 pts/GW",
+          "value": "7.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -58011,7 +58011,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "49.80 min",
+          "value": "53.38 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -58100,13 +58100,13 @@
         "minutes": 1150,
         "goals": 5,
         "assists": 2,
-        "ict_index_per_90": 7.623818,
-        "bps_per_90": 29.352543,
-        "bonus_per_90": 2.066175,
-        "influence_per_90": 26.452437,
-        "creativity_per_90": 19.415161,
-        "threat_per_90": 36.209406,
-        "xgi_per_90": 0.818182
+        "ict_index_per_90": 5.717863,
+        "bps_per_90": 23.264407,
+        "bonus_per_90": 1.549631,
+        "influence_per_90": 19.839327,
+        "creativity_per_90": 14.561371,
+        "threat_per_90": 27.157055,
+        "xgi_per_90": 0.635117
       },
       "historical_record": {
         "career": {
@@ -59808,14 +59808,14 @@
       "price": 0.39,
       "ownership": 5.9,
       "form": 2.7,
-      "prediction": 2.162077,
+      "prediction": 2.447467,
       "prediction_p10": 0.0,
-      "prediction_p90": 5.335294,
-      "prediction_range": 5.335294,
+      "prediction_p90": 5.834615,
+      "prediction_range": 5.834615,
       "confidence": "low",
-      "expected_minutes": 43.153671,
-      "start_probability": 0.539124,
-      "sixty_probability": 0.464963,
+      "expected_minutes": 85.224056,
+      "start_probability": 0.764956,
+      "sixty_probability": 0.910752,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -59838,18 +59838,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 2.5,
-          "recent_3_points": 1.666667,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.0,
+          "points_per_90": 2.0,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.01,
           "recent_3_xa": 0.003333,
-          "ict_index_per_90": 3.7,
-          "influence_per_90": 30.6,
-          "creativity_per_90": 2.925,
-          "threat_per_90": 3.25,
-          "bps_per_90": 9.25,
+          "ict_index_per_90": 2.96,
+          "influence_per_90": 24.48,
+          "creativity_per_90": 2.34,
+          "threat_per_90": 2.6,
+          "bps_per_90": 7.0,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.0125
+          "xgi_per_90": 0.016
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -59865,7 +59865,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 43.153671,
+        "expected_minutes": 85.224056,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -59892,7 +59892,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.67 pts/GW",
+          "value": "2.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -59912,7 +59912,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "43.15 min",
+          "value": "85.22 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -60001,13 +60001,13 @@
         "minutes": 1306,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 3.7,
-        "bps_per_90": 9.25,
+        "ict_index_per_90": 2.96,
+        "bps_per_90": 7.0,
         "bonus_per_90": 0.0,
-        "influence_per_90": 30.6,
-        "creativity_per_90": 2.925,
-        "threat_per_90": 3.25,
-        "xgi_per_90": 0.0125
+        "influence_per_90": 24.48,
+        "creativity_per_90": 2.34,
+        "threat_per_90": 2.6,
+        "xgi_per_90": 0.016
       },
       "historical_record": {
         "career": {
@@ -60435,14 +60435,14 @@
       "price": 0.38,
       "ownership": 6.0,
       "form": 2.2,
-      "prediction": 1.841162,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.758333,
-      "prediction_range": 4.758333,
+      "prediction": 2.811743,
+      "prediction_p10": 0.25,
+      "prediction_p90": 6.166667,
+      "prediction_range": 5.916667,
       "confidence": "low",
-      "expected_minutes": 70.34263,
-      "start_probability": 0.582283,
-      "sixty_probability": 0.775898,
+      "expected_minutes": 61.325293,
+      "start_probability": 0.676716,
+      "sixty_probability": 0.639579,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -60465,18 +60465,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 0.0,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 1.0,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.003333,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 1.479032,
-          "influence_per_90": 11.924194,
-          "creativity_per_90": 1.290323,
-          "threat_per_90": 1.475806,
-          "bps_per_90": 2.66129,
+          "recent_3_xa": 0.01,
+          "ict_index_per_90": 1.183226,
+          "influence_per_90": 9.539355,
+          "creativity_per_90": 1.032258,
+          "threat_per_90": 1.180645,
+          "bps_per_90": 1.929032,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.016265
+          "xgi_per_90": 0.017062
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -60492,7 +60492,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 70.34263,
+        "expected_minutes": 61.325293,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -60519,7 +60519,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -60539,7 +60539,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "70.34 min",
+          "value": "61.33 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -60628,13 +60628,13 @@
         "minutes": 1412,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 1.479032,
-        "bps_per_90": 2.66129,
+        "ict_index_per_90": 1.183226,
+        "bps_per_90": 1.929032,
         "bonus_per_90": 0.0,
-        "influence_per_90": 11.924194,
-        "creativity_per_90": 1.290323,
-        "threat_per_90": 1.475806,
-        "xgi_per_90": 0.016265
+        "influence_per_90": 9.539355,
+        "creativity_per_90": 1.032258,
+        "threat_per_90": 1.180645,
+        "xgi_per_90": 0.017062
       },
       "historical_record": {
         "career": {
@@ -62498,14 +62498,14 @@
       "price": 0.38,
       "ownership": 0.4,
       "form": 0.5,
-      "prediction": 1.181027,
+      "prediction": 1.840243,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.011111,
-      "prediction_range": 3.011111,
-      "confidence": "medium",
-      "expected_minutes": 24.850584,
-      "start_probability": 0.209647,
-      "sixty_probability": 0.127335,
+      "prediction_p90": 4.8375,
+      "prediction_range": 4.8375,
+      "confidence": "low",
+      "expected_minutes": 40.367476,
+      "start_probability": 0.40128,
+      "sixty_probability": 0.385206,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -62528,18 +62528,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 2.8125,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 21.333333,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 0.5625,
-          "influence_per_90": 6.1875,
+          "points_per_90": 1.970803,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 45.666667,
+          "recent_3_xg": 0.066667,
+          "recent_3_xa": 0.006667,
+          "ict_index_per_90": 0.28125,
+          "influence_per_90": 3.09375,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 4.21875,
+          "bps_per_90": -4.055009,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.0
+          "xgi_per_90": 0.144526
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -62555,7 +62555,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 24.850584,
+        "expected_minutes": 40.367476,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -62582,7 +62582,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -62602,7 +62602,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "24.85 min",
+          "value": "40.37 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -62691,13 +62691,13 @@
         "minutes": 497,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 0.5625,
-        "bps_per_90": 4.21875,
+        "ict_index_per_90": 0.28125,
+        "bps_per_90": -4.055009,
         "bonus_per_90": 0.0,
-        "influence_per_90": 6.1875,
+        "influence_per_90": 3.09375,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
-        "xgi_per_90": 0.0
+        "xgi_per_90": 0.144526
       },
       "historical_record": {
         "career": {
@@ -63347,14 +63347,14 @@
       "price": 0.48,
       "ownership": 0.1,
       "form": 3.2,
-      "prediction": 3.211556,
-      "prediction_p10": 0.0,
-      "prediction_p90": 7.775641,
-      "prediction_range": 7.775641,
+      "prediction": 4.484749,
+      "prediction_p10": 0.580556,
+      "prediction_p90": 8.505556,
+      "prediction_range": 7.925,
       "confidence": "low",
-      "expected_minutes": 20.040863,
-      "start_probability": 0.280025,
-      "sixty_probability": 0.296731,
+      "expected_minutes": 61.118512,
+      "start_probability": 0.637056,
+      "sixty_probability": 0.654244,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -63377,18 +63377,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 9.183673,
-          "recent_3_points": 3.333333,
-          "recent_3_minutes": 32.666667,
+          "points_per_90": 5.744681,
+          "recent_3_points": 4.0,
+          "recent_3_minutes": 62.666667,
           "recent_3_xg": 0.083333,
           "recent_3_xa": 0.03,
-          "ict_index_per_90": 10.750962,
-          "influence_per_90": 46.484615,
-          "creativity_per_90": 23.272115,
-          "threat_per_90": 37.557692,
-          "bps_per_90": 31.581731,
-          "bonus_per_90": 1.730769,
-          "xgi_per_90": 0.317266
+          "ict_index_per_90": 8.600769,
+          "influence_per_90": 37.187692,
+          "creativity_per_90": 18.617692,
+          "threat_per_90": 30.046154,
+          "bps_per_90": 27.265385,
+          "bonus_per_90": 1.384615,
+          "xgi_per_90": 0.239674
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -63404,7 +63404,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 20.040863,
+        "expected_minutes": 61.118512,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -63431,7 +63431,7 @@
         },
         {
           "label": "Current form",
-          "value": "3.33 pts/GW",
+          "value": "4.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -63451,7 +63451,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "20.04 min",
+          "value": "61.12 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -63540,13 +63540,13 @@
         "minutes": 919,
         "goals": 3,
         "assists": 0,
-        "ict_index_per_90": 10.750962,
-        "bps_per_90": 31.581731,
-        "bonus_per_90": 1.730769,
-        "influence_per_90": 46.484615,
-        "creativity_per_90": 23.272115,
-        "threat_per_90": 37.557692,
-        "xgi_per_90": 0.317266
+        "ict_index_per_90": 8.600769,
+        "bps_per_90": 27.265385,
+        "bonus_per_90": 1.384615,
+        "influence_per_90": 37.187692,
+        "creativity_per_90": 18.617692,
+        "threat_per_90": 30.046154,
+        "xgi_per_90": 0.239674
       },
       "historical_record": {
         "career": {
@@ -63630,14 +63630,14 @@
       "price": 0.52,
       "ownership": 0.1,
       "form": 1.5,
-      "prediction": 1.772062,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.314583,
-      "prediction_range": 4.314583,
-      "confidence": "medium",
-      "expected_minutes": 24.080178,
-      "start_probability": 0.030525,
-      "sixty_probability": 0.131836,
+      "prediction": 2.611164,
+      "prediction_p10": 0.099091,
+      "prediction_p90": 5.767045,
+      "prediction_range": 5.667955,
+      "confidence": "low",
+      "expected_minutes": 22.416165,
+      "start_probability": 0.108847,
+      "sixty_probability": 0.254912,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -63660,18 +63660,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 3.6,
-          "recent_3_points": 0.333333,
-          "recent_3_minutes": 8.333333,
-          "recent_3_xg": 0.006667,
+          "points_per_90": 15.75,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 13.333333,
+          "recent_3_xg": 0.196667,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 7.68956,
-          "influence_per_90": 20.769231,
-          "creativity_per_90": 35.546703,
-          "threat_per_90": 21.63956,
-          "bps_per_90": 20.604396,
+          "ict_index_per_90": 5.76717,
+          "influence_per_90": 15.576923,
+          "creativity_per_90": 26.660027,
+          "threat_per_90": 16.22967,
+          "bps_per_90": 49.953297,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.177273
+          "xgi_per_90": 0.777778
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -63687,7 +63687,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 24.080178,
+        "expected_minutes": 22.416165,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -63714,7 +63714,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.33 pts/GW",
+          "value": "2.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -63734,7 +63734,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "24.08 min",
+          "value": "22.42 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -63823,13 +63823,13 @@
         "minutes": 407,
         "goals": 1,
         "assists": 0,
-        "ict_index_per_90": 7.68956,
-        "bps_per_90": 20.604396,
+        "ict_index_per_90": 5.76717,
+        "bps_per_90": 49.953297,
         "bonus_per_90": 0.0,
-        "influence_per_90": 20.769231,
-        "creativity_per_90": 35.546703,
-        "threat_per_90": 21.63956,
-        "xgi_per_90": 0.177273
+        "influence_per_90": 15.576923,
+        "creativity_per_90": 26.660027,
+        "threat_per_90": 16.22967,
+        "xgi_per_90": 0.777778
       },
       "historical_record": {
         "career": {
@@ -64196,14 +64196,14 @@
       "price": 0.52,
       "ownership": 0.1,
       "form": 3.5,
-      "prediction": 3.824454,
-      "prediction_p10": 0.582143,
-      "prediction_p90": 8.0,
-      "prediction_range": 7.417857,
+      "prediction": 3.977338,
+      "prediction_p10": 0.454545,
+      "prediction_p90": 8.274026,
+      "prediction_range": 7.819481,
       "confidence": "low",
-      "expected_minutes": 27.273757,
-      "start_probability": 0.352092,
-      "sixty_probability": 0.363025,
+      "expected_minutes": 59.264165,
+      "start_probability": 0.625751,
+      "sixty_probability": 0.611523,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -64226,18 +64226,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 6.513158,
-          "recent_3_points": 3.666667,
-          "recent_3_minutes": 50.666667,
-          "recent_3_xg": 0.076667,
-          "recent_3_xa": 0.076667,
-          "ict_index_per_90": 6.028289,
-          "influence_per_90": 18.821053,
-          "creativity_per_90": 29.851316,
-          "threat_per_90": 11.583882,
-          "bps_per_90": 25.850329,
-          "bonus_per_90": 0.84375,
-          "xgi_per_90": 0.257547
+          "points_per_90": 5.2,
+          "recent_3_points": 4.333333,
+          "recent_3_minutes": 75.0,
+          "recent_3_xg": 0.106667,
+          "recent_3_xa": 0.086667,
+          "ict_index_per_90": 4.822632,
+          "influence_per_90": 15.056842,
+          "creativity_per_90": 23.881053,
+          "threat_per_90": 9.267105,
+          "bps_per_90": 22.652866,
+          "bonus_per_90": 0.675,
+          "xgi_per_90": 0.237084
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -64253,7 +64253,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 27.273757,
+        "expected_minutes": 59.264165,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -64280,7 +64280,7 @@
         },
         {
           "label": "Current form",
-          "value": "3.67 pts/GW",
+          "value": "4.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -64300,7 +64300,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "27.27 min",
+          "value": "59.26 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -64389,13 +64389,13 @@
         "minutes": 701,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 6.028289,
-        "bps_per_90": 25.850329,
-        "bonus_per_90": 0.84375,
-        "influence_per_90": 18.821053,
-        "creativity_per_90": 29.851316,
-        "threat_per_90": 11.583882,
-        "xgi_per_90": 0.257547
+        "ict_index_per_90": 4.822632,
+        "bps_per_90": 22.652866,
+        "bonus_per_90": 0.675,
+        "influence_per_90": 15.056842,
+        "creativity_per_90": 23.881053,
+        "threat_per_90": 9.267105,
+        "xgi_per_90": 0.237084
       },
       "historical_record": {
         "career": {
@@ -65915,14 +65915,14 @@
       "price": 0.5,
       "ownership": 0.9,
       "form": 4.0,
-      "prediction": 3.801023,
-      "prediction_p10": 0.25,
-      "prediction_p90": 8.081731,
-      "prediction_range": 7.831731,
+      "prediction": 4.558193,
+      "prediction_p10": 0.666667,
+      "prediction_p90": 8.707778,
+      "prediction_range": 8.041111,
       "confidence": "low",
-      "expected_minutes": 40.347837,
-      "start_probability": 0.457646,
-      "sixty_probability": 0.397213,
+      "expected_minutes": 56.33961,
+      "start_probability": 0.49123,
+      "sixty_probability": 0.625767,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -65945,18 +65945,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 2.222222,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 54.0,
+          "points_per_90": 3.692308,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 65.0,
           "recent_3_xg": 0.356667,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 5.555288,
-          "influence_per_90": 17.761538,
-          "creativity_per_90": 4.474038,
-          "threat_per_90": 34.572115,
-          "bps_per_90": 19.057692,
-          "bonus_per_90": 0.75,
-          "xgi_per_90": 0.72
+          "recent_3_xa": 0.04,
+          "ict_index_per_90": 4.444231,
+          "influence_per_90": 14.209231,
+          "creativity_per_90": 3.579231,
+          "threat_per_90": 27.657692,
+          "bps_per_90": 22.337063,
+          "bonus_per_90": 0.6,
+          "xgi_per_90": 0.684298
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -65972,7 +65972,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 40.347837,
+        "expected_minutes": 56.33961,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -65999,7 +65999,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.33 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -66019,7 +66019,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "40.35 min",
+          "value": "56.34 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -66108,13 +66108,13 @@
         "minutes": 904,
         "goals": 2,
         "assists": 4,
-        "ict_index_per_90": 5.555288,
-        "bps_per_90": 19.057692,
-        "bonus_per_90": 0.75,
-        "influence_per_90": 17.761538,
-        "creativity_per_90": 4.474038,
-        "threat_per_90": 34.572115,
-        "xgi_per_90": 0.72
+        "ict_index_per_90": 4.444231,
+        "bps_per_90": 22.337063,
+        "bonus_per_90": 0.6,
+        "influence_per_90": 14.209231,
+        "creativity_per_90": 3.579231,
+        "threat_per_90": 27.657692,
+        "xgi_per_90": 0.684298
       },
       "historical_record": {
         "career": {
@@ -67856,14 +67856,14 @@
       "price": 0.58,
       "ownership": 3.7,
       "form": 0.5,
-      "prediction": 1.74164,
+      "prediction": 2.142395,
       "prediction_p10": 0.0,
-      "prediction_p90": 5.253571,
-      "prediction_range": 5.253571,
+      "prediction_p90": 5.546465,
+      "prediction_range": 5.546465,
       "confidence": "low",
-      "expected_minutes": 4.904349,
-      "start_probability": 0.070639,
-      "sixty_probability": 0.084384,
+      "expected_minutes": 49.421333,
+      "start_probability": 0.593828,
+      "sixty_probability": 0.578372,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -67886,18 +67886,18 @@
           "start_rate": 0.971014
         },
         "current_form": {
-          "points_per_90": null,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 0.0,
+          "points_per_90": 3.0,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 30.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
+          "recent_3_xa": 0.003333,
           "ict_index_per_90": 0.0,
           "influence_per_90": 0.0,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 0.0,
+          "bps_per_90": 8.0,
           "bonus_per_90": 0.0,
-          "xgi_per_90": null
+          "xgi_per_90": 0.01
         },
         "current_club": {
           "points_per_90": 3.95704,
@@ -67913,7 +67913,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 4.904349,
+        "expected_minutes": 49.421333,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -67940,7 +67940,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -67960,7 +67960,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "4.90 min",
+          "value": "49.42 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -68050,12 +68050,12 @@
         "goals": 0,
         "assists": 1,
         "ict_index_per_90": 0.0,
-        "bps_per_90": 0.0,
+        "bps_per_90": 8.0,
         "bonus_per_90": 0.0,
         "influence_per_90": 0.0,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
-        "xgi_per_90": null
+        "xgi_per_90": 0.01
       },
       "historical_record": {
         "career": {
@@ -68180,14 +68180,14 @@
       "price": 0.52,
       "ownership": 3.6,
       "form": 3.3,
-      "prediction": 2.36042,
-      "prediction_p10": 0.230769,
-      "prediction_p90": 5.425,
-      "prediction_range": 5.194231,
+      "prediction": 2.289132,
+      "prediction_p10": 0.360606,
+      "prediction_p90": 5.011111,
+      "prediction_range": 4.650505,
       "confidence": "low",
-      "expected_minutes": 71.66947,
-      "start_probability": 0.763611,
-      "sixty_probability": 0.734287,
+      "expected_minutes": 58.692094,
+      "start_probability": 0.656309,
+      "sixty_probability": 0.646955,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -68210,18 +68210,18 @@
           "start_rate": 0.75
         },
         "current_form": {
-          "points_per_90": 2.5,
-          "recent_3_points": 1.666667,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 2.4,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 75.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.036667,
-          "ict_index_per_90": 3.625,
-          "influence_per_90": 18.75,
-          "creativity_per_90": 15.075,
-          "threat_per_90": 2.5,
-          "bps_per_90": 13.75,
+          "recent_3_xa": 0.056667,
+          "ict_index_per_90": 2.9,
+          "influence_per_90": 15.0,
+          "creativity_per_90": 12.06,
+          "threat_per_90": 2.0,
+          "bps_per_90": 13.4,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.085
+          "xgi_per_90": 0.088889
         },
         "current_club": {
           "points_per_90": 5.284768,
@@ -68237,7 +68237,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 71.66947,
+        "expected_minutes": 58.692094,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -68264,7 +68264,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.67 pts/GW",
+          "value": "2.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -68284,7 +68284,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "71.67 min",
+          "value": "58.69 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -68373,13 +68373,13 @@
         "minutes": 1212,
         "goals": 0,
         "assists": 2,
-        "ict_index_per_90": 3.625,
-        "bps_per_90": 13.75,
+        "ict_index_per_90": 2.9,
+        "bps_per_90": 13.4,
         "bonus_per_90": 0.0,
-        "influence_per_90": 18.75,
-        "creativity_per_90": 15.075,
-        "threat_per_90": 2.5,
-        "xgi_per_90": 0.085
+        "influence_per_90": 15.0,
+        "creativity_per_90": 12.06,
+        "threat_per_90": 2.0,
+        "xgi_per_90": 0.088889
       },
       "historical_record": {
         "career": {
@@ -138973,14 +138973,14 @@
       "price": 0.47000000000000003,
       "ownership": 5.8,
       "form": 2.5,
-      "prediction": 2.094975,
-      "prediction_p10": 0.0,
-      "prediction_p90": 5.175,
-      "prediction_range": 5.175,
+      "prediction": 2.906164,
+      "prediction_p10": 0.8,
+      "prediction_p90": 5.781818,
+      "prediction_range": 4.981818,
       "confidence": "low",
-      "expected_minutes": 48.800062,
-      "start_probability": 0.552059,
-      "sixty_probability": 0.514028,
+      "expected_minutes": 84.734105,
+      "start_probability": 0.933761,
+      "sixty_probability": 0.894619,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -139003,16 +139003,16 @@
           "start_rate": 0.911765
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 3.333333,
+          "recent_3_points": 3.333333,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 2.525,
-          "influence_per_90": 25.25,
+          "ict_index_per_90": 2.02,
+          "influence_per_90": 20.2,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 9.75,
+          "bps_per_90": 13.0,
           "bonus_per_90": 0.0,
           "xgi_per_90": 0.0
         },
@@ -139030,7 +139030,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 48.800062,
+        "expected_minutes": 84.734105,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -139057,7 +139057,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "3.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -139077,7 +139077,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "48.80 min",
+          "value": "84.73 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -139166,10 +139166,10 @@
         "minutes": 1530,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 2.525,
-        "bps_per_90": 9.75,
+        "ict_index_per_90": 2.02,
+        "bps_per_90": 13.0,
         "bonus_per_90": 0.0,
-        "influence_per_90": 25.25,
+        "influence_per_90": 20.2,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
         "xgi_per_90": 0.0
@@ -139985,14 +139985,14 @@
       "price": 0.5700000000000001,
       "ownership": 0.3,
       "form": 1.7,
-      "prediction": 1.939873,
-      "prediction_p10": 0.0,
-      "prediction_p90": 5.115,
-      "prediction_range": 5.115,
+      "prediction": 2.549308,
+      "prediction_p10": 0.333333,
+      "prediction_p90": 6.166667,
+      "prediction_range": 5.833333,
       "confidence": "low",
-      "expected_minutes": 30.906044,
-      "start_probability": 0.348474,
-      "sixty_probability": 0.255275,
+      "expected_minutes": 50.511941,
+      "start_probability": 0.508854,
+      "sixty_probability": 0.459489,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -140015,18 +140015,18 @@
           "start_rate": 0.470588
         },
         "current_form": {
-          "points_per_90": 2.5,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 24.0,
+          "points_per_90": 4.5,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 46.666667,
           "recent_3_xg": 0.023333,
-          "recent_3_xa": 0.036667,
-          "ict_index_per_90": 6.72381,
-          "influence_per_90": 13.114286,
-          "creativity_per_90": 33.195238,
-          "threat_per_90": 19.97619,
-          "bps_per_90": 19.428571,
+          "recent_3_xa": 0.056667,
+          "ict_index_per_90": 5.379048,
+          "influence_per_90": 10.491429,
+          "creativity_per_90": 26.55619,
+          "threat_per_90": 15.980952,
+          "bps_per_90": 21.895798,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.195652
+          "xgi_per_90": 0.157282
         },
         "current_club": {
           "points_per_90": 3.853087,
@@ -140042,7 +140042,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 30.906044,
+        "expected_minutes": 50.511941,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -140069,7 +140069,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "2.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -140089,7 +140089,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "30.91 min",
+          "value": "50.51 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -140178,13 +140178,13 @@
         "minutes": 534,
         "goals": 1,
         "assists": 2,
-        "ict_index_per_90": 6.72381,
-        "bps_per_90": 19.428571,
+        "ict_index_per_90": 5.379048,
+        "bps_per_90": 21.895798,
         "bonus_per_90": 0.0,
-        "influence_per_90": 13.114286,
-        "creativity_per_90": 33.195238,
-        "threat_per_90": 19.97619,
-        "xgi_per_90": 0.195652
+        "influence_per_90": 10.491429,
+        "creativity_per_90": 26.55619,
+        "threat_per_90": 15.980952,
+        "xgi_per_90": 0.157282
       },
       "historical_record": {
         "career": {
@@ -140633,14 +140633,14 @@
       "price": 0.45999999999999996,
       "ownership": 1.1,
       "form": 1.8,
-      "prediction": 2.537885,
-      "prediction_p10": 0.125,
-      "prediction_p90": 6.014286,
-      "prediction_range": 5.889286,
+      "prediction": 2.302534,
+      "prediction_p10": 0.298571,
+      "prediction_p90": 5.009091,
+      "prediction_range": 4.710519,
       "confidence": "low",
-      "expected_minutes": 56.237126,
-      "start_probability": 0.653403,
-      "sixty_probability": 0.538869,
+      "expected_minutes": 66.641889,
+      "start_probability": 0.716984,
+      "sixty_probability": 0.691344,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -140663,18 +140663,18 @@
           "start_rate": 0.710345
         },
         "current_form": {
-          "points_per_90": 2.045455,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 58.666667,
-          "recent_3_xg": 0.083333,
-          "recent_3_xa": 0.08,
-          "ict_index_per_90": 3.943605,
-          "influence_per_90": 24.639535,
-          "creativity_per_90": 12.521512,
-          "threat_per_90": 2.75,
-          "bps_per_90": 9.569767,
+          "points_per_90": 2.284264,
+          "recent_3_points": 1.666667,
+          "recent_3_minutes": 65.666667,
+          "recent_3_xg": 0.1,
+          "recent_3_xa": 0.086667,
+          "ict_index_per_90": 3.154884,
+          "influence_per_90": 19.711628,
+          "creativity_per_90": 10.017209,
+          "threat_per_90": 2.2,
+          "bps_per_90": 11.941528,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.278648
+          "xgi_per_90": 0.280132
         },
         "current_club": {
           "points_per_90": 3.49623,
@@ -140690,7 +140690,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 56.237126,
+        "expected_minutes": 66.641889,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -140717,7 +140717,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.33 pts/GW",
+          "value": "1.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -140737,7 +140737,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "56.24 min",
+          "value": "66.64 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -140826,13 +140826,13 @@
         "minutes": 1194,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 3.943605,
-        "bps_per_90": 9.569767,
+        "ict_index_per_90": 3.154884,
+        "bps_per_90": 11.941528,
         "bonus_per_90": 0.0,
-        "influence_per_90": 24.639535,
-        "creativity_per_90": 12.521512,
-        "threat_per_90": 2.75,
-        "xgi_per_90": 0.278648
+        "influence_per_90": 19.711628,
+        "creativity_per_90": 10.017209,
+        "threat_per_90": 2.2,
+        "xgi_per_90": 0.280132
       },
       "historical_record": {
         "career": {
@@ -140997,14 +140997,14 @@
       "price": 0.45,
       "ownership": 3.8,
       "form": 1.8,
-      "prediction": 2.012038,
-      "prediction_p10": 0.058497,
-      "prediction_p90": 5.02,
-      "prediction_range": 4.961503,
+      "prediction": 2.963987,
+      "prediction_p10": 0.370833,
+      "prediction_p90": 6.503846,
+      "prediction_range": 6.133013,
       "confidence": "low",
-      "expected_minutes": 61.206293,
-      "start_probability": 0.71541,
-      "sixty_probability": 0.640392,
+      "expected_minutes": 78.150763,
+      "start_probability": 0.896038,
+      "sixty_probability": 0.83672,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -141027,18 +141027,18 @@
           "start_rate": 0.28169
         },
         "current_form": {
-          "points_per_90": 2.5,
-          "recent_3_points": 1.666667,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.173333,
-          "recent_3_xa": 0.016667,
-          "ict_index_per_90": 5.182456,
-          "influence_per_90": 13.089474,
-          "creativity_per_90": 14.421053,
-          "threat_per_90": 24.289474,
-          "bps_per_90": 9.675439,
+          "points_per_90": 3.333333,
+          "recent_3_points": 3.333333,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.21,
+          "recent_3_xa": 0.023333,
+          "ict_index_per_90": 3.886842,
+          "influence_per_90": 9.817105,
+          "creativity_per_90": 10.815789,
+          "threat_per_90": 18.217105,
+          "bps_per_90": 12.506579,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.242578
+          "xgi_per_90": 0.213295
         },
         "current_club": {
           "points_per_90": 3.47144,
@@ -141054,7 +141054,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 61.206293,
+        "expected_minutes": 78.150763,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -141081,7 +141081,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.67 pts/GW",
+          "value": "3.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -141101,7 +141101,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "61.21 min",
+          "value": "78.15 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -141190,13 +141190,13 @@
         "minutes": 1359,
         "goals": 0,
         "assists": 2,
-        "ict_index_per_90": 5.182456,
-        "bps_per_90": 9.675439,
+        "ict_index_per_90": 3.886842,
+        "bps_per_90": 12.506579,
         "bonus_per_90": 0.0,
-        "influence_per_90": 13.089474,
-        "creativity_per_90": 14.421053,
-        "threat_per_90": 24.289474,
-        "xgi_per_90": 0.242578
+        "influence_per_90": 9.817105,
+        "creativity_per_90": 10.815789,
+        "threat_per_90": 18.217105,
+        "xgi_per_90": 0.213295
       },
       "historical_record": {
         "career": {
@@ -142089,14 +142089,14 @@
       "price": 0.42000000000000004,
       "ownership": 0.2,
       "form": 0.7,
-      "prediction": 1.081219,
+      "prediction": 1.316531,
       "prediction_p10": 0.0,
-      "prediction_p90": 2.938462,
-      "prediction_range": 2.938462,
+      "prediction_p90": 4.011111,
+      "prediction_range": 4.011111,
       "confidence": "medium",
-      "expected_minutes": 17.591771,
-      "start_probability": 0.136467,
-      "sixty_probability": 0.142774,
+      "expected_minutes": 28.490476,
+      "start_probability": 0.289883,
+      "sixty_probability": 0.226737,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -142119,18 +142119,18 @@
           "start_rate": 0.180556
         },
         "current_form": {
-          "points_per_90": 1.451613,
-          "recent_3_points": 0.333333,
-          "recent_3_minutes": 20.666667,
+          "points_per_90": 2.432432,
+          "recent_3_points": 0.666667,
+          "recent_3_minutes": 24.666667,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 1.023656,
-          "influence_per_90": 8.903226,
-          "creativity_per_90": 1.126882,
+          "ict_index_per_90": 0.767742,
+          "influence_per_90": 6.677419,
+          "creativity_per_90": 0.845161,
           "threat_per_90": 0.0,
-          "bps_per_90": -1.698925,
+          "bps_per_90": 6.225806,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.007759
+          "xgi_per_90": 0.007031
         },
         "current_club": {
           "points_per_90": 4.297521,
@@ -142146,7 +142146,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 17.591771,
+        "expected_minutes": 28.490476,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -142173,7 +142173,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.33 pts/GW",
+          "value": "0.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -142193,7 +142193,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "17.59 min",
+          "value": "28.49 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -142282,13 +142282,13 @@
         "minutes": 352,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 1.023656,
-        "bps_per_90": -1.698925,
+        "ict_index_per_90": 0.767742,
+        "bps_per_90": 6.225806,
         "bonus_per_90": 0.0,
-        "influence_per_90": 8.903226,
-        "creativity_per_90": 1.126882,
+        "influence_per_90": 6.677419,
+        "creativity_per_90": 0.845161,
         "threat_per_90": 0.0,
-        "xgi_per_90": 0.007759
+        "xgi_per_90": 0.007031
       },
       "historical_record": {
         "career": {
@@ -142433,14 +142433,14 @@
       "price": 0.43,
       "ownership": 0.3,
       "form": 1.5,
-      "prediction": 1.220739,
+      "prediction": 2.470941,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.84,
-      "prediction_range": 3.84,
-      "confidence": "medium",
-      "expected_minutes": 48.670559,
-      "start_probability": 0.550045,
-      "sixty_probability": 0.488088,
+      "prediction_p90": 6.834615,
+      "prediction_range": 6.834615,
+      "confidence": "low",
+      "expected_minutes": 48.716954,
+      "start_probability": 0.550665,
+      "sixty_probability": 0.600458,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -142463,18 +142463,18 @@
           "start_rate": 0.586667
         },
         "current_form": {
-          "points_per_90": 0.0,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 29.333333,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.006667,
-          "ict_index_per_90": 2.271916,
-          "influence_per_90": 18.0,
-          "creativity_per_90": 4.821429,
+          "points_per_90": 4.363636,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 55.0,
+          "recent_3_xg": 0.013333,
+          "recent_3_xa": 0.013333,
+          "ict_index_per_90": 1.51461,
+          "influence_per_90": 12.0,
+          "creativity_per_90": 3.214286,
           "threat_per_90": 0.0,
-          "bps_per_90": 9.131494,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.026471
+          "bps_per_90": 19.334416,
+          "bonus_per_90": 0.779221,
+          "xgi_per_90": 0.045251
         },
         "current_club": {
           "points_per_90": 3.248663,
@@ -142490,7 +142490,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 48.670559,
+        "expected_minutes": 48.716954,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -142517,7 +142517,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -142537,7 +142537,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "48.67 min",
+          "value": "48.72 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -142626,13 +142626,13 @@
         "minutes": 436,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 2.271916,
-        "bps_per_90": 9.131494,
-        "bonus_per_90": 0.0,
-        "influence_per_90": 18.0,
-        "creativity_per_90": 4.821429,
+        "ict_index_per_90": 1.51461,
+        "bps_per_90": 19.334416,
+        "bonus_per_90": 0.779221,
+        "influence_per_90": 12.0,
+        "creativity_per_90": 3.214286,
         "threat_per_90": 0.0,
-        "xgi_per_90": 0.026471
+        "xgi_per_90": 0.045251
       },
       "historical_record": {
         "career": {
@@ -142757,14 +142757,14 @@
       "price": 0.42000000000000004,
       "ownership": 2.7,
       "form": 2.7,
-      "prediction": 1.936975,
-      "prediction_p10": 0.0,
-      "prediction_p90": 5.016667,
-      "prediction_range": 5.016667,
+      "prediction": 2.984619,
+      "prediction_p10": 0.424176,
+      "prediction_p90": 6.1125,
+      "prediction_range": 5.688324,
       "confidence": "low",
-      "expected_minutes": 38.038417,
-      "start_probability": 0.508643,
-      "sixty_probability": 0.502178,
+      "expected_minutes": 60.058341,
+      "start_probability": 0.725936,
+      "sixty_probability": 0.693827,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -142787,18 +142787,18 @@
           "start_rate": 0.328638
         },
         "current_form": {
-          "points_per_90": 1.0,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 2.666667,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.013333,
-          "ict_index_per_90": 4.975,
-          "influence_per_90": 20.05,
-          "creativity_per_90": 16.25,
-          "threat_per_90": 13.25,
-          "bps_per_90": 7.25,
+          "recent_3_xa": 0.016667,
+          "ict_index_per_90": 3.98,
+          "influence_per_90": 16.04,
+          "creativity_per_90": 13.0,
+          "threat_per_90": 10.6,
+          "bps_per_90": 10.6,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.225714
+          "xgi_per_90": 0.177778
         },
         "current_club": {
           "points_per_90": 3.405172,
@@ -142814,7 +142814,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 38.038417,
+        "expected_minutes": 60.058341,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -142841,7 +142841,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -142861,7 +142861,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "38.04 min",
+          "value": "60.06 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -142950,13 +142950,13 @@
         "minutes": 875,
         "goals": 1,
         "assists": 1,
-        "ict_index_per_90": 4.975,
-        "bps_per_90": 7.25,
+        "ict_index_per_90": 3.98,
+        "bps_per_90": 10.6,
         "bonus_per_90": 0.0,
-        "influence_per_90": 20.05,
-        "creativity_per_90": 16.25,
-        "threat_per_90": 13.25,
-        "xgi_per_90": 0.225714
+        "influence_per_90": 16.04,
+        "creativity_per_90": 13.0,
+        "threat_per_90": 10.6,
+        "xgi_per_90": 0.177778
       },
       "historical_record": {
         "career": {
@@ -143829,14 +143829,14 @@
       "price": 1.17,
       "ownership": 21.1,
       "form": 7.5,
-      "prediction": 4.329985,
-      "prediction_p10": 0.83,
-      "prediction_p90": 9.0,
-      "prediction_range": 8.17,
+      "prediction": 6.804697,
+      "prediction_p10": 2.0,
+      "prediction_p90": 12.112222,
+      "prediction_range": 10.112222,
       "confidence": "low",
-      "expected_minutes": 55.818828,
-      "start_probability": 0.58938,
-      "sixty_probability": 0.571163,
+      "expected_minutes": 83.899202,
+      "start_probability": 0.91703,
+      "sixty_probability": 0.916036,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -143859,18 +143859,18 @@
           "start_rate": 0.855172
         },
         "current_form": {
-          "points_per_90": 9.0,
-          "recent_3_points": 6.0,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.48,
-          "recent_3_xa": 0.31,
-          "ict_index_per_90": 16.5,
-          "influence_per_90": 52.15,
-          "creativity_per_90": 72.975,
-          "threat_per_90": 39.75,
-          "bps_per_90": 36.5,
-          "bonus_per_90": 1.75,
-          "xgi_per_90": 0.8875
+          "points_per_90": 8.0,
+          "recent_3_points": 8.0,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.53,
+          "recent_3_xa": 0.4,
+          "ict_index_per_90": 13.2,
+          "influence_per_90": 41.72,
+          "creativity_per_90": 58.38,
+          "threat_per_90": 31.8,
+          "bps_per_90": 35.4,
+          "bonus_per_90": 1.6,
+          "xgi_per_90": 0.794
         },
         "current_club": {
           "points_per_90": 5.275111,
@@ -143886,7 +143886,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 55.818828,
+        "expected_minutes": 83.899202,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -143913,7 +143913,7 @@
         },
         {
           "label": "Current form",
-          "value": "6.00 pts/GW",
+          "value": "8.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -143933,7 +143933,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "55.82 min",
+          "value": "83.90 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -144022,13 +144022,13 @@
         "minutes": 1440,
         "goals": 7,
         "assists": 5,
-        "ict_index_per_90": 16.5,
-        "bps_per_90": 36.5,
-        "bonus_per_90": 1.75,
-        "influence_per_90": 52.15,
-        "creativity_per_90": 72.975,
-        "threat_per_90": 39.75,
-        "xgi_per_90": 0.8875
+        "ict_index_per_90": 13.2,
+        "bps_per_90": 35.4,
+        "bonus_per_90": 1.6,
+        "influence_per_90": 41.72,
+        "creativity_per_90": 58.38,
+        "threat_per_90": 31.8,
+        "xgi_per_90": 0.794
       },
       "historical_record": {
         "career": {
@@ -144193,14 +144193,14 @@
       "price": 0.75,
       "ownership": 10.9,
       "form": 3.0,
-      "prediction": 3.94592,
-      "prediction_p10": 0.714286,
-      "prediction_p90": 7.78,
-      "prediction_range": 7.065714,
+      "prediction": 4.397855,
+      "prediction_p10": 0.992308,
+      "prediction_p90": 8.861538,
+      "prediction_range": 7.869231,
       "confidence": "low",
-      "expected_minutes": 60.410017,
-      "start_probability": 0.678453,
-      "sixty_probability": 0.65455,
+      "expected_minutes": 71.825353,
+      "start_probability": 0.85682,
+      "sixty_probability": 0.798831,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -144223,18 +144223,18 @@
           "start_rate": 0.597826
         },
         "current_form": {
-          "points_per_90": 4.285714,
-          "recent_3_points": 2.666667,
-          "recent_3_minutes": 56.0,
+          "points_per_90": 4.02439,
+          "recent_3_points": 3.666667,
+          "recent_3_minutes": 82.0,
           "recent_3_xg": 0.433333,
-          "recent_3_xa": 0.093333,
-          "ict_index_per_90": 9.385769,
-          "influence_per_90": 22.983077,
-          "creativity_per_90": 26.343462,
-          "threat_per_90": 44.630769,
-          "bps_per_90": 21.576923,
+          "recent_3_xa": 0.123333,
+          "ict_index_per_90": 7.508615,
+          "influence_per_90": 18.386462,
+          "creativity_per_90": 21.074769,
+          "threat_per_90": 35.704615,
+          "bps_per_90": 21.646154,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.840625
+          "xgi_per_90": 0.683607
         },
         "current_club": {
           "points_per_90": 4.929078,
@@ -144250,7 +144250,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 60.410017,
+        "expected_minutes": 71.825353,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -144277,7 +144277,7 @@
         },
         {
           "label": "Current form",
-          "value": "2.67 pts/GW",
+          "value": "3.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -144297,7 +144297,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "60.41 min",
+          "value": "71.83 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -144386,13 +144386,13 @@
         "minutes": 1324,
         "goals": 5,
         "assists": 2,
-        "ict_index_per_90": 9.385769,
-        "bps_per_90": 21.576923,
+        "ict_index_per_90": 7.508615,
+        "bps_per_90": 21.646154,
         "bonus_per_90": 0.0,
-        "influence_per_90": 22.983077,
-        "creativity_per_90": 26.343462,
-        "threat_per_90": 44.630769,
-        "xgi_per_90": 0.840625
+        "influence_per_90": 18.386462,
+        "creativity_per_90": 21.074769,
+        "threat_per_90": 35.704615,
+        "xgi_per_90": 0.683607
       },
       "historical_record": {
         "career": {
@@ -144941,14 +144941,14 @@
       "price": 0.6799999999999999,
       "ownership": 1.0,
       "form": 3.2,
-      "prediction": 2.608726,
-      "prediction_p10": 0.396364,
-      "prediction_p90": 5.591667,
-      "prediction_range": 5.195303,
+      "prediction": 3.223307,
+      "prediction_p10": 0.777778,
+      "prediction_p90": 6.778235,
+      "prediction_range": 6.000458,
       "confidence": "low",
-      "expected_minutes": 54.648461,
-      "start_probability": 0.552918,
-      "sixty_probability": 0.4238,
+      "expected_minutes": 56.557644,
+      "start_probability": 0.645526,
+      "sixty_probability": 0.658576,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -144971,18 +144971,18 @@
           "start_rate": 0.274882
         },
         "current_form": {
-          "points_per_90": 5.333333,
-          "recent_3_points": 2.666667,
-          "recent_3_minutes": 45.0,
-          "recent_3_xg": 0.233333,
-          "recent_3_xa": 0.31,
-          "ict_index_per_90": 10.3,
-          "influence_per_90": 30.5,
-          "creativity_per_90": 37.7,
-          "threat_per_90": 34.5,
-          "bps_per_90": 26.5,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 1.086667
+          "points_per_90": 7.702703,
+          "recent_3_points": 6.333333,
+          "recent_3_minutes": 74.0,
+          "recent_3_xg": 0.25,
+          "recent_3_xa": 0.32,
+          "ict_index_per_90": 6.866667,
+          "influence_per_90": 20.333333,
+          "creativity_per_90": 25.133333,
+          "threat_per_90": 23.0,
+          "bps_per_90": 30.08046,
+          "bonus_per_90": 1.034483,
+          "xgi_per_90": 0.693243
         },
         "current_club": {
           "points_per_90": 5.276287,
@@ -144998,7 +144998,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 54.648461,
+        "expected_minutes": 56.557644,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -145025,7 +145025,7 @@
         },
         {
           "label": "Current form",
-          "value": "2.67 pts/GW",
+          "value": "6.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -145045,7 +145045,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "54.65 min",
+          "value": "56.56 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -145134,13 +145134,13 @@
         "minutes": 574,
         "goals": 1,
         "assists": 2,
-        "ict_index_per_90": 10.3,
-        "bps_per_90": 26.5,
-        "bonus_per_90": 0.0,
-        "influence_per_90": 30.5,
-        "creativity_per_90": 37.7,
-        "threat_per_90": 34.5,
-        "xgi_per_90": 1.086667
+        "ict_index_per_90": 6.866667,
+        "bps_per_90": 30.08046,
+        "bonus_per_90": 1.034483,
+        "influence_per_90": 20.333333,
+        "creativity_per_90": 25.133333,
+        "threat_per_90": 23.0,
+        "xgi_per_90": 0.693243
       },
       "historical_record": {
         "career": {
@@ -145365,14 +145365,14 @@
       "price": 0.54,
       "ownership": 0.1,
       "form": 2.2,
-      "prediction": 2.229278,
-      "prediction_p10": 0.109091,
-      "prediction_p90": 6.005882,
-      "prediction_range": 5.896791,
+      "prediction": 2.286522,
+      "prediction_p10": 0.415,
+      "prediction_p90": 4.666667,
+      "prediction_range": 4.251667,
       "confidence": "low",
-      "expected_minutes": 36.541997,
-      "start_probability": 0.478017,
-      "sixty_probability": 0.400832,
+      "expected_minutes": 68.162417,
+      "start_probability": 0.69086,
+      "sixty_probability": 0.699457,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -145395,18 +145395,18 @@
           "start_rate": 0.148148
         },
         "current_form": {
-          "points_per_90": 1.333333,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 45.0,
-          "recent_3_xg": 0.143333,
-          "recent_3_xa": 0.076667,
-          "ict_index_per_90": 7.766667,
-          "influence_per_90": 14.066667,
-          "creativity_per_90": 28.766667,
-          "threat_per_90": 34.666667,
-          "bps_per_90": 15.333333,
+          "points_per_90": 3.2,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 75.0,
+          "recent_3_xg": 0.186667,
+          "recent_3_xa": 0.083333,
+          "ict_index_per_90": 5.825,
+          "influence_per_90": 10.55,
+          "creativity_per_90": 21.575,
+          "threat_per_90": 26.0,
+          "bps_per_90": 15.5,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.432
+          "xgi_per_90": 0.351429
         },
         "current_club": {
           "points_per_90": 4.414764,
@@ -145422,7 +145422,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 36.541997,
+        "expected_minutes": 68.162417,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -145449,7 +145449,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -145469,7 +145469,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "36.54 min",
+          "value": "68.16 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -145558,13 +145558,13 @@
         "minutes": 511,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 7.766667,
-        "bps_per_90": 15.333333,
+        "ict_index_per_90": 5.825,
+        "bps_per_90": 15.5,
         "bonus_per_90": 0.0,
-        "influence_per_90": 14.066667,
-        "creativity_per_90": 28.766667,
-        "threat_per_90": 34.666667,
-        "xgi_per_90": 0.432
+        "influence_per_90": 10.55,
+        "creativity_per_90": 21.575,
+        "threat_per_90": 26.0,
+        "xgi_per_90": 0.351429
       },
       "historical_record": {
         "career": {
@@ -146173,14 +146173,14 @@
       "price": 0.55,
       "ownership": 1.0,
       "form": 2.5,
-      "prediction": 2.343848,
-      "prediction_p10": 0.415,
-      "prediction_p90": 5.227273,
-      "prediction_range": 4.812273,
+      "prediction": 2.918393,
+      "prediction_p10": 0.5,
+      "prediction_p90": 5.930769,
+      "prediction_range": 5.430769,
       "confidence": "low",
-      "expected_minutes": 37.762069,
-      "start_probability": 0.459653,
-      "sixty_probability": 0.363232,
+      "expected_minutes": 57.286404,
+      "start_probability": 0.73763,
+      "sixty_probability": 0.616718,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -146203,18 +146203,18 @@
           "start_rate": 0.416058
         },
         "current_form": {
-          "points_per_90": 2.571429,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 35.0,
+          "points_per_90": 3.692308,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 65.0,
           "recent_3_xg": 0.06,
-          "recent_3_xa": 0.06,
-          "ict_index_per_90": 7.975214,
-          "influence_per_90": 23.494017,
-          "creativity_per_90": 49.177778,
-          "threat_per_90": 7.119658,
-          "bps_per_90": 29.82906,
-          "bonus_per_90": 0.333333,
-          "xgi_per_90": 0.184615
+          "recent_3_xa": 0.07,
+          "ict_index_per_90": 5.98141,
+          "influence_per_90": 17.620513,
+          "creativity_per_90": 36.883333,
+          "threat_per_90": 5.339744,
+          "bps_per_90": 27.871795,
+          "bonus_per_90": 0.25,
+          "xgi_per_90": 0.135789
         },
         "current_club": {
           "points_per_90": 3.36432,
@@ -146230,7 +146230,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 37.762069,
+        "expected_minutes": 57.286404,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -146257,7 +146257,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -146277,7 +146277,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "37.76 min",
+          "value": "57.29 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -146366,13 +146366,13 @@
         "minutes": 1027,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 7.975214,
-        "bps_per_90": 29.82906,
-        "bonus_per_90": 0.333333,
-        "influence_per_90": 23.494017,
-        "creativity_per_90": 49.177778,
-        "threat_per_90": 7.119658,
-        "xgi_per_90": 0.184615
+        "ict_index_per_90": 5.98141,
+        "bps_per_90": 27.871795,
+        "bonus_per_90": 0.25,
+        "influence_per_90": 17.620513,
+        "creativity_per_90": 36.883333,
+        "threat_per_90": 5.339744,
+        "xgi_per_90": 0.135789
       },
       "historical_record": {
         "career": {
@@ -147165,14 +147165,14 @@
       "price": 0.49000000000000005,
       "ownership": 0.1,
       "form": 0.7,
-      "prediction": 1.21618,
-      "prediction_p10": 0.052941,
-      "prediction_p90": 2.890909,
-      "prediction_range": 2.837968,
-      "confidence": "medium",
-      "expected_minutes": 39.761661,
-      "start_probability": 0.045548,
-      "sixty_probability": 0.38582,
+      "prediction": 1.673853,
+      "prediction_p10": 0.090152,
+      "prediction_p90": 4.464646,
+      "prediction_range": 4.374495,
+      "confidence": "low",
+      "expected_minutes": 31.085173,
+      "start_probability": 0.093538,
+      "sixty_probability": 0.258662,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -147195,18 +147195,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 6.0,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 10.0,
+          "points_per_90": 8.4375,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 10.666667,
           "recent_3_xg": 0.1,
-          "recent_3_xa": 0.006667,
-          "ict_index_per_90": 7.125,
-          "influence_per_90": 11.25,
-          "creativity_per_90": 5.75,
-          "threat_per_90": 55.0,
-          "bps_per_90": 35.0,
+          "recent_3_xa": 0.013333,
+          "ict_index_per_90": 4.75,
+          "influence_per_90": 7.5,
+          "creativity_per_90": 3.833333,
+          "threat_per_90": 36.666667,
+          "bps_per_90": 68.333333,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.96
+          "xgi_per_90": 0.95625
         },
         "current_club": {
           "points_per_90": 15.0,
@@ -147222,7 +147222,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 39.761661,
+        "expected_minutes": 31.085173,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -147249,7 +147249,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -147269,7 +147269,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "39.76 min",
+          "value": "31.09 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -147358,13 +147358,13 @@
         "minutes": 98,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 7.125,
-        "bps_per_90": 35.0,
+        "ict_index_per_90": 4.75,
+        "bps_per_90": 68.333333,
         "bonus_per_90": 0.0,
-        "influence_per_90": 11.25,
-        "creativity_per_90": 5.75,
-        "threat_per_90": 55.0,
-        "xgi_per_90": 0.96
+        "influence_per_90": 7.5,
+        "creativity_per_90": 3.833333,
+        "threat_per_90": 36.666667,
+        "xgi_per_90": 0.95625
       },
       "historical_record": {
         "career": {
@@ -148725,14 +148725,14 @@
       "price": 0.53,
       "ownership": 0.4,
       "form": 1.5,
-      "prediction": 1.564553,
-      "prediction_p10": 0.070536,
-      "prediction_p90": 4.0125,
-      "prediction_range": 3.941964,
+      "prediction": 1.367983,
+      "prediction_p10": 0.0,
+      "prediction_p90": 3.41,
+      "prediction_range": 3.41,
       "confidence": "medium",
-      "expected_minutes": 27.35858,
-      "start_probability": 0.272405,
-      "sixty_probability": 0.26084,
+      "expected_minutes": 28.020404,
+      "start_probability": 0.270951,
+      "sixty_probability": 0.206102,
       "fixture": {
         "gw": 18,
         "team_code": 1,
@@ -148755,18 +148755,18 @@
           "start_rate": 0.253333
         },
         "current_form": {
-          "points_per_90": 3.913043,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 15.333333,
+          "points_per_90": 5.625,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 16.0,
           "recent_3_xg": 0.086667,
           "recent_3_xa": 0.02,
-          "ict_index_per_90": 6.971429,
-          "influence_per_90": 3.3,
-          "creativity_per_90": 30.528571,
-          "threat_per_90": 36.428571,
-          "bps_per_90": 53.714286,
-          "bonus_per_90": 0.25,
-          "xgi_per_90": 0.618
+          "ict_index_per_90": 5.577143,
+          "influence_per_90": 2.64,
+          "creativity_per_90": 24.422857,
+          "threat_per_90": 29.142857,
+          "bps_per_90": 69.971429,
+          "bonus_per_90": 0.2,
+          "xgi_per_90": 0.609868
         },
         "current_club": {
           "points_per_90": 4.782389,
@@ -148782,7 +148782,7 @@
           "xg_against_per_90": 1.58,
           "goals_against_per_90": 1.3
         },
-        "expected_minutes": 27.35858,
+        "expected_minutes": 28.020404,
         "home_away": "home",
         "fixture_environment": 2.828
       },
@@ -148809,7 +148809,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -148829,7 +148829,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "27.36 min",
+          "value": "28.02 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -148918,13 +148918,13 @@
         "minutes": 348,
         "goals": 1,
         "assists": 0,
-        "ict_index_per_90": 6.971429,
-        "bps_per_90": 53.714286,
-        "bonus_per_90": 0.25,
-        "influence_per_90": 3.3,
-        "creativity_per_90": 30.528571,
-        "threat_per_90": 36.428571,
-        "xgi_per_90": 0.618
+        "ict_index_per_90": 5.577143,
+        "bps_per_90": 69.971429,
+        "bonus_per_90": 0.2,
+        "influence_per_90": 2.64,
+        "creativity_per_90": 24.422857,
+        "threat_per_90": 29.142857,
+        "xgi_per_90": 0.609868
       },
       "historical_record": {
         "career": {
@@ -158510,14 +158510,14 @@
       "price": 0.49000000000000005,
       "ownership": 1.2,
       "form": 2.3,
-      "prediction": 2.52491,
-      "prediction_p10": 0.0,
-      "prediction_p90": 6.574286,
-      "prediction_range": 6.574286,
+      "prediction": 3.623414,
+      "prediction_p10": 1.06625,
+      "prediction_p90": 6.785714,
+      "prediction_range": 5.719464,
       "confidence": "low",
-      "expected_minutes": 48.77058,
-      "start_probability": 0.553968,
-      "sixty_probability": 0.514028,
+      "expected_minutes": 84.782105,
+      "start_probability": 0.932761,
+      "sixty_probability": 0.896485,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -158540,16 +158540,16 @@
           "start_rate": 0.912088
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 1.333333,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 1.725,
-          "influence_per_90": 17.15,
+          "ict_index_per_90": 1.38,
+          "influence_per_90": 13.72,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 14.5,
+          "bps_per_90": 12.6,
           "bonus_per_90": 0.0,
           "xgi_per_90": 0.0
         },
@@ -158567,7 +158567,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 48.77058,
+        "expected_minutes": 84.782105,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -158594,7 +158594,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -158614,7 +158614,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "48.77 min",
+          "value": "84.78 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -158703,10 +158703,10 @@
         "minutes": 1530,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 1.725,
-        "bps_per_90": 14.5,
+        "ict_index_per_90": 1.38,
+        "bps_per_90": 12.6,
         "bonus_per_90": 0.0,
-        "influence_per_90": 17.15,
+        "influence_per_90": 13.72,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
         "xgi_per_90": 0.0
@@ -159158,14 +159158,14 @@
       "price": 0.47000000000000003,
       "ownership": 4.1,
       "form": 1.8,
-      "prediction": 1.406329,
+      "prediction": 1.540308,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.729545,
-      "prediction_range": 3.729545,
-      "confidence": "medium",
-      "expected_minutes": 34.462355,
-      "start_probability": 0.41015,
-      "sixty_probability": 0.43001,
+      "prediction_p90": 4.071978,
+      "prediction_range": 4.071978,
+      "confidence": "low",
+      "expected_minutes": 59.391116,
+      "start_probability": 0.657972,
+      "sixty_probability": 0.687049,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -159188,18 +159188,18 @@
           "start_rate": 0.4
         },
         "current_form": {
-          "points_per_90": 1.875,
+          "points_per_90": 1.276596,
           "recent_3_points": 0.666667,
-          "recent_3_minutes": 32.0,
+          "recent_3_minutes": 47.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.02,
-          "ict_index_per_90": 3.085294,
-          "influence_per_90": 10.030882,
-          "creativity_per_90": 12.165441,
-          "threat_per_90": 7.573529,
-          "bps_per_90": 21.367647,
+          "recent_3_xa": 0.03,
+          "ict_index_per_90": 2.468235,
+          "influence_per_90": 8.024706,
+          "creativity_per_90": 9.732353,
+          "threat_per_90": 6.058824,
+          "bps_per_90": 17.894118,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.095669
+          "xgi_per_90": 0.090301
         },
         "current_club": {
           "points_per_90": 3.219576,
@@ -159215,7 +159215,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 34.462355,
+        "expected_minutes": 59.391116,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -159262,7 +159262,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "34.46 min",
+          "value": "59.39 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -159351,13 +159351,13 @@
         "minutes": 1353,
         "goals": 1,
         "assists": 1,
-        "ict_index_per_90": 3.085294,
-        "bps_per_90": 21.367647,
+        "ict_index_per_90": 2.468235,
+        "bps_per_90": 17.894118,
         "bonus_per_90": 0.0,
-        "influence_per_90": 10.030882,
-        "creativity_per_90": 12.165441,
-        "threat_per_90": 7.573529,
-        "xgi_per_90": 0.095669
+        "influence_per_90": 8.024706,
+        "creativity_per_90": 9.732353,
+        "threat_per_90": 6.058824,
+        "xgi_per_90": 0.090301
       },
       "historical_record": {
         "career": {
@@ -159886,14 +159886,14 @@
       "price": 0.54,
       "ownership": 0.7,
       "form": 1.2,
-      "prediction": 2.29484,
-      "prediction_p10": 0.0,
-      "prediction_p90": 5.405455,
-      "prediction_range": 5.405455,
+      "prediction": 2.572511,
+      "prediction_p10": 0.198182,
+      "prediction_p90": 5.74125,
+      "prediction_range": 5.543068,
       "confidence": "low",
-      "expected_minutes": 62.369639,
-      "start_probability": 0.640218,
-      "sixty_probability": 0.643865,
+      "expected_minutes": 69.753013,
+      "start_probability": 0.809276,
+      "sixty_probability": 0.795312,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -159916,18 +159916,18 @@
           "start_rate": 0.973333
         },
         "current_form": {
-          "points_per_90": 5.0,
-          "recent_3_points": 1.666667,
-          "recent_3_minutes": 30.0,
+          "points_per_90": 4.736842,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 38.0,
           "recent_3_xg": 0.106667,
           "recent_3_xa": 0.033333,
-          "ict_index_per_90": 6.0,
-          "influence_per_90": 33.8,
-          "creativity_per_90": 20.6,
-          "threat_per_90": 6.0,
-          "bps_per_90": 23.0,
+          "ict_index_per_90": 3.0,
+          "influence_per_90": 16.9,
+          "creativity_per_90": 10.3,
+          "threat_per_90": 3.0,
+          "bps_per_90": 19.0,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.42
+          "xgi_per_90": 0.331579
         },
         "current_club": {
           "points_per_90": 3.537415,
@@ -159943,7 +159943,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 62.369639,
+        "expected_minutes": 69.753013,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -159970,7 +159970,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.67 pts/GW",
+          "value": "2.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -159990,7 +159990,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "62.37 min",
+          "value": "69.75 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -160079,13 +160079,13 @@
         "minutes": 834,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 6.0,
-        "bps_per_90": 23.0,
+        "ict_index_per_90": 3.0,
+        "bps_per_90": 19.0,
         "bonus_per_90": 0.0,
-        "influence_per_90": 33.8,
-        "creativity_per_90": 20.6,
-        "threat_per_90": 6.0,
-        "xgi_per_90": 0.42
+        "influence_per_90": 16.9,
+        "creativity_per_90": 10.3,
+        "threat_per_90": 3.0,
+        "xgi_per_90": 0.331579
       },
       "historical_record": {
         "career": {
@@ -160210,14 +160210,14 @@
       "price": 0.55,
       "ownership": 1.7,
       "form": 3.2,
-      "prediction": 1.613466,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.31,
-      "prediction_range": 4.31,
+      "prediction": 2.768418,
+      "prediction_p10": 0.22,
+      "prediction_p90": 6.56,
+      "prediction_range": 6.34,
       "confidence": "low",
-      "expected_minutes": 30.679323,
-      "start_probability": 0.426372,
-      "sixty_probability": 0.281459,
+      "expected_minutes": 47.707814,
+      "start_probability": 0.693942,
+      "sixty_probability": 0.590738,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -160240,18 +160240,18 @@
           "start_rate": 0.675676
         },
         "current_form": {
-          "points_per_90": 0.0,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 30.0,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.01,
-          "ict_index_per_90": 3.1,
-          "influence_per_90": 24.933333,
-          "creativity_per_90": 4.666667,
-          "threat_per_90": 1.333333,
-          "bps_per_90": 13.333333,
-          "bonus_per_90": 1.0,
-          "xgi_per_90": 0.06
+          "points_per_90": 0.5,
+          "recent_3_points": 0.333333,
+          "recent_3_minutes": 60.0,
+          "recent_3_xg": 0.02,
+          "recent_3_xa": 0.016667,
+          "ict_index_per_90": 2.325,
+          "influence_per_90": 18.7,
+          "creativity_per_90": 3.5,
+          "threat_per_90": 1.0,
+          "bps_per_90": 11.5,
+          "bonus_per_90": 0.75,
+          "xgi_per_90": 0.065
         },
         "current_club": {
           "points_per_90": 3.507042,
@@ -160267,7 +160267,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 30.679323,
+        "expected_minutes": 47.707814,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -160294,7 +160294,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "0.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -160314,7 +160314,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "30.68 min",
+          "value": "47.71 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -160403,13 +160403,13 @@
         "minutes": 1439,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 3.1,
-        "bps_per_90": 13.333333,
-        "bonus_per_90": 1.0,
-        "influence_per_90": 24.933333,
-        "creativity_per_90": 4.666667,
-        "threat_per_90": 1.333333,
-        "xgi_per_90": 0.06
+        "ict_index_per_90": 2.325,
+        "bps_per_90": 11.5,
+        "bonus_per_90": 0.75,
+        "influence_per_90": 18.7,
+        "creativity_per_90": 3.5,
+        "threat_per_90": 1.0,
+        "xgi_per_90": 0.065
       },
       "historical_record": {
         "career": {
@@ -160858,14 +160858,14 @@
       "price": 0.44000000000000006,
       "ownership": 0.3,
       "form": 2.5,
-      "prediction": 1.373233,
-      "prediction_p10": 0.0,
-      "prediction_p90": 3.770085,
-      "prediction_range": 3.770085,
-      "confidence": "medium",
-      "expected_minutes": 63.795504,
-      "start_probability": 0.616761,
-      "sixty_probability": 0.696226,
+      "prediction": 2.502193,
+      "prediction_p10": 0.22,
+      "prediction_p90": 5.714286,
+      "prediction_range": 5.494286,
+      "confidence": "low",
+      "expected_minutes": 67.341573,
+      "start_probability": 0.851415,
+      "sixty_probability": 0.706224,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -160888,18 +160888,18 @@
           "start_rate": 0.135135
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 1.469388,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 81.666667,
           "recent_3_xg": 0.033333,
-          "recent_3_xa": 0.023333,
-          "ict_index_per_90": 2.65,
-          "influence_per_90": 16.85,
-          "creativity_per_90": 6.375,
-          "threat_per_90": 3.5,
-          "bps_per_90": 12.5,
+          "recent_3_xa": 0.026667,
+          "ict_index_per_90": 2.12,
+          "influence_per_90": 13.48,
+          "creativity_per_90": 5.1,
+          "threat_per_90": 2.8,
+          "bps_per_90": 11.384615,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.0475
+          "xgi_per_90": 0.042353
         },
         "current_club": {
           "points_per_90": 2.190265,
@@ -160915,7 +160915,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 63.795504,
+        "expected_minutes": 67.341573,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -160942,7 +160942,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -160962,7 +160962,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "63.80 min",
+          "value": "67.34 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -161051,13 +161051,13 @@
         "minutes": 1319,
         "goals": 1,
         "assists": 0,
-        "ict_index_per_90": 2.65,
-        "bps_per_90": 12.5,
+        "ict_index_per_90": 2.12,
+        "bps_per_90": 11.384615,
         "bonus_per_90": 0.0,
-        "influence_per_90": 16.85,
-        "creativity_per_90": 6.375,
-        "threat_per_90": 3.5,
-        "xgi_per_90": 0.0475
+        "influence_per_90": 13.48,
+        "creativity_per_90": 5.1,
+        "threat_per_90": 2.8,
+        "xgi_per_90": 0.042353
       },
       "historical_record": {
         "career": {
@@ -162154,14 +162154,14 @@
       "price": 0.44000000000000006,
       "ownership": 0.0,
       "form": 0.7,
-      "prediction": 1.118151,
+      "prediction": 1.831008,
       "prediction_p10": 0.0,
-      "prediction_p90": 2.81,
-      "prediction_range": 2.81,
-      "confidence": "medium",
-      "expected_minutes": 24.918656,
-      "start_probability": 0.250488,
-      "sixty_probability": 0.23744,
+      "prediction_p90": 4.91049,
+      "prediction_range": 4.91049,
+      "confidence": "low",
+      "expected_minutes": 63.49269,
+      "start_probability": 0.677403,
+      "sixty_probability": 0.635064,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -162184,18 +162184,18 @@
           "start_rate": 0.230769
         },
         "current_form": {
-          "points_per_90": 2.168675,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 27.666667,
-          "recent_3_xg": 0.026667,
-          "recent_3_xa": 0.033333,
-          "ict_index_per_90": 4.546472,
-          "influence_per_90": 12.733219,
-          "creativity_per_90": 18.697074,
-          "threat_per_90": 13.554217,
-          "bps_per_90": 18.304647,
+          "points_per_90": 1.560694,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 57.666667,
+          "recent_3_xg": 0.04,
+          "recent_3_xa": 0.036667,
+          "ict_index_per_90": 3.030981,
+          "influence_per_90": 8.488812,
+          "creativity_per_90": 12.464716,
+          "threat_per_90": 9.036145,
+          "bps_per_90": 14.869765,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.155769
+          "xgi_per_90": 0.106701
         },
         "current_club": {
           "points_per_90": 2.760736,
@@ -162211,7 +162211,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 24.918656,
+        "expected_minutes": 63.49269,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -162238,7 +162238,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -162258,7 +162258,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "24.92 min",
+          "value": "63.49 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -162347,13 +162347,13 @@
         "minutes": 270,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 4.546472,
-        "bps_per_90": 18.304647,
+        "ict_index_per_90": 3.030981,
+        "bps_per_90": 14.869765,
         "bonus_per_90": 0.0,
-        "influence_per_90": 12.733219,
-        "creativity_per_90": 18.697074,
-        "threat_per_90": 13.554217,
-        "xgi_per_90": 0.155769
+        "influence_per_90": 8.488812,
+        "creativity_per_90": 12.464716,
+        "threat_per_90": 9.036145,
+        "xgi_per_90": 0.106701
       },
       "historical_record": {
         "career": {
@@ -162741,14 +162741,14 @@
       "price": 0.8,
       "ownership": 13.9,
       "form": 5.0,
-      "prediction": 4.131402,
-      "prediction_p10": 0.531282,
-      "prediction_p90": 8.935714,
-      "prediction_range": 8.404432,
+      "prediction": 4.86018,
+      "prediction_p10": 1.333333,
+      "prediction_p90": 10.13125,
+      "prediction_range": 8.797917,
       "confidence": "low",
-      "expected_minutes": 69.959592,
-      "start_probability": 0.755248,
-      "sixty_probability": 0.791731,
+      "expected_minutes": 88.282594,
+      "start_probability": 0.972383,
+      "sixty_probability": 0.961148,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -162772,17 +162772,17 @@
         },
         "current_form": {
           "points_per_90": 2.0,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.09,
-          "recent_3_xa": 0.18,
-          "ict_index_per_90": 10.625,
-          "influence_per_90": 23.45,
-          "creativity_per_90": 53.875,
-          "threat_per_90": 29.0,
-          "bps_per_90": 24.0,
-          "bonus_per_90": 0.75,
-          "xgi_per_90": 0.585
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.31,
+          "recent_3_xa": 0.216667,
+          "ict_index_per_90": 8.5,
+          "influence_per_90": 18.76,
+          "creativity_per_90": 43.1,
+          "threat_per_90": 23.2,
+          "bps_per_90": 21.2,
+          "bonus_per_90": 0.6,
+          "xgi_per_90": 0.622
         },
         "current_club": {
           "points_per_90": 4.661718,
@@ -162798,7 +162798,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 69.959592,
+        "expected_minutes": 88.282594,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -162825,7 +162825,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.33 pts/GW",
+          "value": "2.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -162845,7 +162845,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "69.96 min",
+          "value": "88.28 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -162934,13 +162934,13 @@
         "minutes": 1440,
         "goals": 3,
         "assists": 4,
-        "ict_index_per_90": 10.625,
-        "bps_per_90": 24.0,
-        "bonus_per_90": 0.75,
-        "influence_per_90": 23.45,
-        "creativity_per_90": 53.875,
-        "threat_per_90": 29.0,
-        "xgi_per_90": 0.585
+        "ict_index_per_90": 8.5,
+        "bps_per_90": 21.2,
+        "bonus_per_90": 0.6,
+        "influence_per_90": 18.76,
+        "creativity_per_90": 43.1,
+        "threat_per_90": 23.2,
+        "xgi_per_90": 0.622
       },
       "historical_record": {
         "career": {
@@ -163993,14 +163993,14 @@
       "price": 0.54,
       "ownership": 0.5,
       "form": 4.0,
-      "prediction": 2.999172,
-      "prediction_p10": 0.333333,
-      "prediction_p90": 6.145238,
-      "prediction_range": 5.811905,
+      "prediction": 3.151779,
+      "prediction_p10": 0.495455,
+      "prediction_p90": 7.42,
+      "prediction_range": 6.924545,
       "confidence": "low",
-      "expected_minutes": 32.893889,
-      "start_probability": 0.484478,
-      "sixty_probability": 0.301871,
+      "expected_minutes": 46.558601,
+      "start_probability": 0.499152,
+      "sixty_probability": 0.482181,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -164023,18 +164023,18 @@
           "start_rate": 0.378378
         },
         "current_form": {
-          "points_per_90": 12.413793,
-          "recent_3_points": 6.666667,
-          "recent_3_minutes": 48.333333,
-          "recent_3_xg": 0.513333,
-          "recent_3_xa": 0.013333,
-          "ict_index_per_90": 10.516345,
-          "influence_per_90": 40.343576,
-          "creativity_per_90": 11.217473,
-          "threat_per_90": 53.289882,
-          "bps_per_90": 32.213142,
-          "bonus_per_90": 1.304348,
-          "xgi_per_90": 0.859701
+          "points_per_90": 9.428571,
+          "recent_3_points": 7.333333,
+          "recent_3_minutes": 70.0,
+          "recent_3_xg": 0.52,
+          "recent_3_xa": 0.08,
+          "ict_index_per_90": 7.887259,
+          "influence_per_90": 30.257682,
+          "creativity_per_90": 8.413105,
+          "threat_per_90": 39.967412,
+          "bps_per_90": 30.044472,
+          "bonus_per_90": 0.978261,
+          "xgi_per_90": 0.72406
         },
         "current_club": {
           "points_per_90": 3.856041,
@@ -164050,7 +164050,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 32.893889,
+        "expected_minutes": 46.558601,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -164077,7 +164077,7 @@
         },
         {
           "label": "Current form",
-          "value": "6.67 pts/GW",
+          "value": "7.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -164097,7 +164097,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "32.89 min",
+          "value": "46.56 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -164186,13 +164186,13 @@
         "minutes": 945,
         "goals": 4,
         "assists": 1,
-        "ict_index_per_90": 10.516345,
-        "bps_per_90": 32.213142,
-        "bonus_per_90": 1.304348,
-        "influence_per_90": 40.343576,
-        "creativity_per_90": 11.217473,
-        "threat_per_90": 53.289882,
-        "xgi_per_90": 0.859701
+        "ict_index_per_90": 7.887259,
+        "bps_per_90": 30.044472,
+        "bonus_per_90": 0.978261,
+        "influence_per_90": 30.257682,
+        "creativity_per_90": 8.413105,
+        "threat_per_90": 39.967412,
+        "xgi_per_90": 0.72406
       },
       "historical_record": {
         "career": {
@@ -164945,14 +164945,14 @@
       "price": 0.55,
       "ownership": 0.1,
       "form": 0.8,
-      "prediction": 0.769943,
-      "prediction_p10": 0.0,
-      "prediction_p90": 2.606667,
-      "prediction_range": 2.606667,
-      "confidence": "medium",
-      "expected_minutes": 18.402304,
-      "start_probability": 0.162659,
-      "sixty_probability": 0.143553,
+      "prediction": 3.02775,
+      "prediction_p10": 0.125,
+      "prediction_p90": 7.314583,
+      "prediction_range": 7.189583,
+      "confidence": "low",
+      "expected_minutes": 31.551999,
+      "start_probability": 0.352511,
+      "sixty_probability": 0.320312,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -164975,18 +164975,18 @@
           "start_rate": 0.140351
         },
         "current_form": {
-          "points_per_90": null,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 0.0,
+          "points_per_90": 3.75,
+          "recent_3_points": 0.333333,
+          "recent_3_minutes": 8.0,
           "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
+          "recent_3_xa": 0.03,
           "ict_index_per_90": 0.0,
           "influence_per_90": 0.0,
           "creativity_per_90": 0.0,
           "threat_per_90": 0.0,
-          "bps_per_90": 0.0,
+          "bps_per_90": 26.25,
           "bonus_per_90": 0.0,
-          "xgi_per_90": null
+          "xgi_per_90": 0.3375
         },
         "current_club": {
           "points_per_90": 5.217391,
@@ -165002,7 +165002,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 18.402304,
+        "expected_minutes": 31.551999,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -165029,7 +165029,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "0.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -165049,7 +165049,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "18.40 min",
+          "value": "31.55 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -165139,12 +165139,12 @@
         "goals": 0,
         "assists": 0,
         "ict_index_per_90": 0.0,
-        "bps_per_90": 0.0,
+        "bps_per_90": 26.25,
         "bonus_per_90": 0.0,
         "influence_per_90": 0.0,
         "creativity_per_90": 0.0,
         "threat_per_90": 0.0,
-        "xgi_per_90": null
+        "xgi_per_90": 0.3375
       },
       "historical_record": {
         "career": {
@@ -165713,14 +165713,14 @@
       "price": 0.45999999999999996,
       "ownership": 0.2,
       "form": 2.2,
-      "prediction": 2.095581,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.947059,
-      "prediction_range": 4.947059,
+      "prediction": 2.230479,
+      "prediction_p10": 0.33,
+      "prediction_p90": 5.145238,
+      "prediction_range": 4.815238,
       "confidence": "low",
-      "expected_minutes": 48.099931,
-      "start_probability": 0.520394,
-      "sixty_probability": 0.413151,
+      "expected_minutes": 65.012906,
+      "start_probability": 0.818456,
+      "sixty_probability": 0.712609,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -165743,18 +165743,18 @@
           "start_rate": 0.40367
         },
         "current_form": {
-          "points_per_90": 6.864407,
-          "recent_3_points": 3.0,
-          "recent_3_minutes": 39.333333,
-          "recent_3_xg": 0.006667,
-          "recent_3_xa": 0.043333,
-          "ict_index_per_90": 4.472808,
-          "influence_per_90": 31.780195,
-          "creativity_per_90": 10.437581,
-          "threat_per_90": 3.607143,
-          "bps_per_90": 24.377435,
-          "bonus_per_90": 0.5,
-          "xgi_per_90": 0.107547
+          "points_per_90": 4.759615,
+          "recent_3_points": 3.666667,
+          "recent_3_minutes": 69.333333,
+          "recent_3_xg": 0.02,
+          "recent_3_xa": 0.05,
+          "ict_index_per_90": 3.578247,
+          "influence_per_90": 25.424156,
+          "creativity_per_90": 8.350065,
+          "threat_per_90": 2.885714,
+          "bps_per_90": 22.301948,
+          "bonus_per_90": 0.4,
+          "xgi_per_90": 0.090361
         },
         "current_club": {
           "points_per_90": 3.228477,
@@ -165770,7 +165770,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 48.099931,
+        "expected_minutes": 65.012906,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -165797,7 +165797,7 @@
         },
         {
           "label": "Current form",
-          "value": "3.00 pts/GW",
+          "value": "3.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -165817,7 +165817,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "48.10 min",
+          "value": "65.01 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -165906,13 +165906,13 @@
         "minutes": 411,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 4.472808,
-        "bps_per_90": 24.377435,
-        "bonus_per_90": 0.5,
-        "influence_per_90": 31.780195,
-        "creativity_per_90": 10.437581,
-        "threat_per_90": 3.607143,
-        "xgi_per_90": 0.107547
+        "ict_index_per_90": 3.578247,
+        "bps_per_90": 22.301948,
+        "bonus_per_90": 0.4,
+        "influence_per_90": 25.424156,
+        "creativity_per_90": 8.350065,
+        "threat_per_90": 2.885714,
+        "xgi_per_90": 0.090361
       },
       "historical_record": {
         "career": {
@@ -166865,14 +166865,14 @@
       "price": 0.5599999999999999,
       "ownership": 1.1,
       "form": 2.0,
-      "prediction": 1.80424,
+      "prediction": 1.7276,
       "prediction_p10": 0.0,
-      "prediction_p90": 4.616346,
-      "prediction_range": 4.616346,
+      "prediction_p90": 4.505556,
+      "prediction_range": 4.505556,
       "confidence": "low",
-      "expected_minutes": 32.611717,
-      "start_probability": 0.281781,
-      "sixty_probability": 0.260107,
+      "expected_minutes": 38.66897,
+      "start_probability": 0.322988,
+      "sixty_probability": 0.322691,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -166895,18 +166895,18 @@
           "start_rate": 0.72973
         },
         "current_form": {
-          "points_per_90": 4.090909,
-          "recent_3_points": 0.333333,
-          "recent_3_minutes": 7.333333,
+          "points_per_90": 3.829787,
+          "recent_3_points": 0.666667,
+          "recent_3_minutes": 15.666667,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 2.77127,
-          "influence_per_90": 13.049534,
-          "creativity_per_90": 11.179487,
-          "threat_per_90": 3.910256,
-          "bps_per_90": 13.624709,
+          "ict_index_per_90": 2.078453,
+          "influence_per_90": 9.78715,
+          "creativity_per_90": 8.384615,
+          "threat_per_90": 2.932692,
+          "bps_per_90": 13.818531,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.115116
+          "xgi_per_90": 0.100508
         },
         "current_club": {
           "points_per_90": 4.575579,
@@ -166922,7 +166922,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 32.611717,
+        "expected_minutes": 38.66897,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -166949,7 +166949,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.33 pts/GW",
+          "value": "0.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -166969,7 +166969,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "32.61 min",
+          "value": "38.67 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -167058,13 +167058,13 @@
         "minutes": 573,
         "goals": 2,
         "assists": 0,
-        "ict_index_per_90": 2.77127,
-        "bps_per_90": 13.624709,
+        "ict_index_per_90": 2.078453,
+        "bps_per_90": 13.818531,
         "bonus_per_90": 0.0,
-        "influence_per_90": 13.049534,
-        "creativity_per_90": 11.179487,
-        "threat_per_90": 3.910256,
-        "xgi_per_90": 0.115116
+        "influence_per_90": 9.78715,
+        "creativity_per_90": 8.384615,
+        "threat_per_90": 2.932692,
+        "xgi_per_90": 0.100508
       },
       "historical_record": {
         "career": {
@@ -189410,14 +189410,14 @@
       "price": 0.49000000000000005,
       "ownership": 0.1,
       "form": 3.7,
-      "prediction": 2.895616,
-      "prediction_p10": 0.139683,
-      "prediction_p90": 6.71125,
-      "prediction_range": 6.571567,
+      "prediction": 2.936638,
+      "prediction_p10": 0.270455,
+      "prediction_p90": 6.666667,
+      "prediction_range": 6.396212,
       "confidence": "low",
-      "expected_minutes": 38.085191,
-      "start_probability": 0.455904,
-      "sixty_probability": 0.474064,
+      "expected_minutes": 66.160379,
+      "start_probability": 0.627544,
+      "sixty_probability": 0.677283,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -189440,18 +189440,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 3.233533,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 55.666667,
+          "points_per_90": 3.103448,
+          "recent_3_points": 2.666667,
+          "recent_3_minutes": 77.333333,
           "recent_3_xg": 0.04,
-          "recent_3_xa": 0.013333,
-          "ict_index_per_90": 2.081169,
-          "influence_per_90": 9.84026,
-          "creativity_per_90": 8.726948,
-          "threat_per_90": 2.211039,
-          "bps_per_90": 16.636364,
+          "recent_3_xa": 0.06,
+          "ict_index_per_90": 1.664935,
+          "influence_per_90": 7.872208,
+          "creativity_per_90": 6.981558,
+          "threat_per_90": 1.768831,
+          "bps_per_90": 18.016783,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.057061
+          "xgi_per_90": 0.078641
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -189467,7 +189467,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 38.085191,
+        "expected_minutes": 66.160379,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -189494,7 +189494,7 @@
         },
         {
           "label": "Current form",
-          "value": "2.00 pts/GW",
+          "value": "2.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -189514,7 +189514,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "38.09 min",
+          "value": "66.16 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -189603,13 +189603,13 @@
         "minutes": 1296,
         "goals": 0,
         "assists": 2,
-        "ict_index_per_90": 2.081169,
-        "bps_per_90": 16.636364,
+        "ict_index_per_90": 1.664935,
+        "bps_per_90": 18.016783,
         "bonus_per_90": 0.0,
-        "influence_per_90": 9.84026,
-        "creativity_per_90": 8.726948,
-        "threat_per_90": 2.211039,
-        "xgi_per_90": 0.057061
+        "influence_per_90": 7.872208,
+        "creativity_per_90": 6.981558,
+        "threat_per_90": 1.768831,
+        "xgi_per_90": 0.078641
       },
       "historical_record": {
         "career": {
@@ -192383,14 +192383,14 @@
       "price": 0.53,
       "ownership": 0.1,
       "form": 1.0,
-      "prediction": 1.432991,
+      "prediction": 1.406628,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.571429,
-      "prediction_range": 3.571429,
+      "prediction_p90": 3.703333,
+      "prediction_range": 3.703333,
       "confidence": "medium",
-      "expected_minutes": 17.823446,
-      "start_probability": 0.036752,
-      "sixty_probability": 0.049492,
+      "expected_minutes": 10.92459,
+      "start_probability": 0.04211,
+      "sixty_probability": 0.03919,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -192413,18 +192413,18 @@
           "start_rate": 0.06
         },
         "current_form": {
-          "points_per_90": 0.0,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 3.333333,
+          "points_per_90": 8.181818,
+          "recent_3_points": 0.333333,
+          "recent_3_minutes": 3.666667,
           "recent_3_xg": 0.096667,
           "recent_3_xa": 0.023333,
-          "ict_index_per_90": 30.2,
-          "influence_per_90": 107.0,
-          "creativity_per_90": 171.271429,
-          "threat_per_90": 30.0,
-          "bps_per_90": 68.571429,
+          "ict_index_per_90": 22.65,
+          "influence_per_90": 80.25,
+          "creativity_per_90": 128.453571,
+          "threat_per_90": 22.5,
+          "bps_per_90": 118.928571,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 1.878261
+          "xgi_per_90": 1.8
         },
         "current_club": {
           "points_per_90": 1.465798,
@@ -192440,7 +192440,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 17.823446,
+        "expected_minutes": 10.92459,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -192467,7 +192467,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.00 pts/GW",
+          "value": "0.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -192487,7 +192487,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "17.82 min",
+          "value": "10.92 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -192576,13 +192576,13 @@
         "minutes": 142,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 30.2,
-        "bps_per_90": 68.571429,
+        "ict_index_per_90": 22.65,
+        "bps_per_90": 118.928571,
         "bonus_per_90": 0.0,
-        "influence_per_90": 107.0,
-        "creativity_per_90": 171.271429,
-        "threat_per_90": 30.0,
-        "xgi_per_90": 1.878261
+        "influence_per_90": 80.25,
+        "creativity_per_90": 128.453571,
+        "threat_per_90": 22.5,
+        "xgi_per_90": 1.8
       },
       "historical_record": {
         "career": {
@@ -194426,14 +194426,14 @@
       "price": 0.45999999999999996,
       "ownership": 0.1,
       "form": 0.2,
-      "prediction": 1.201976,
+      "prediction": 1.396139,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.639394,
-      "prediction_range": 3.639394,
+      "prediction_p90": 3.803333,
+      "prediction_range": 3.803333,
       "confidence": "medium",
-      "expected_minutes": 28.128045,
-      "start_probability": 0.335082,
-      "sixty_probability": 0.314795,
+      "expected_minutes": 41.107587,
+      "start_probability": 0.347371,
+      "sixty_probability": 0.48675,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -194456,16 +194456,16 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 1.451613,
+          "points_per_90": 1.153846,
           "recent_3_points": 0.333333,
-          "recent_3_minutes": 20.666667,
+          "recent_3_minutes": 26.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 3.705882,
-          "influence_per_90": 9.0,
-          "creativity_per_90": 28.358824,
+          "ict_index_per_90": 2.470588,
+          "influence_per_90": 6.0,
+          "creativity_per_90": 18.905882,
           "threat_per_90": 0.0,
-          "bps_per_90": 10.588235,
+          "bps_per_90": 10.808824,
           "bonus_per_90": 0.0,
           "xgi_per_90": 0.0
         },
@@ -194483,7 +194483,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 28.128045,
+        "expected_minutes": 41.107587,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -194530,7 +194530,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "28.13 min",
+          "value": "41.11 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -194619,11 +194619,11 @@
         "minutes": 725,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 3.705882,
-        "bps_per_90": 10.588235,
+        "ict_index_per_90": 2.470588,
+        "bps_per_90": 10.808824,
         "bonus_per_90": 0.0,
-        "influence_per_90": 9.0,
-        "creativity_per_90": 28.358824,
+        "influence_per_90": 6.0,
+        "creativity_per_90": 18.905882,
         "threat_per_90": 0.0,
         "xgi_per_90": 0.0
       },
@@ -196327,14 +196327,14 @@
       "price": 0.53,
       "ownership": 0.5,
       "form": 2.7,
-      "prediction": 2.234606,
-      "prediction_p10": 0.0,
-      "prediction_p90": 5.545455,
-      "prediction_range": 5.545455,
+      "prediction": 2.572749,
+      "prediction_p10": 0.180303,
+      "prediction_p90": 6.0,
+      "prediction_range": 5.819697,
       "confidence": "low",
-      "expected_minutes": 51.447221,
-      "start_probability": 0.621667,
-      "sixty_probability": 0.552078,
+      "expected_minutes": 80.60408,
+      "start_probability": 0.636937,
+      "sixty_probability": 0.821556,
       "fixture": {
         "gw": 18,
         "team_code": 17,
@@ -196357,18 +196357,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 1.666667,
+          "recent_3_points": 1.666667,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.193333,
-          "recent_3_xa": 0.013333,
-          "ict_index_per_90": 3.225,
-          "influence_per_90": 26.05,
-          "creativity_per_90": 1.825,
-          "threat_per_90": 4.25,
-          "bps_per_90": 10.0,
+          "recent_3_xa": 0.016667,
+          "ict_index_per_90": 2.58,
+          "influence_per_90": 20.84,
+          "creativity_per_90": 1.46,
+          "threat_per_90": 3.4,
+          "bps_per_90": 8.2,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.165
+          "xgi_per_90": 0.134
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -196384,7 +196384,7 @@
           "xg_against_per_90": 1.395,
           "goals_against_per_90": 0.8
         },
-        "expected_minutes": 51.447221,
+        "expected_minutes": 80.60408,
         "home_away": "away",
         "fixture_environment": 2.987
       },
@@ -196411,7 +196411,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -196431,7 +196431,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "51.45 min",
+          "value": "80.60 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -196520,13 +196520,13 @@
         "minutes": 793,
         "goals": 0,
         "assists": 0,
-        "ict_index_per_90": 3.225,
-        "bps_per_90": 10.0,
+        "ict_index_per_90": 2.58,
+        "bps_per_90": 8.2,
         "bonus_per_90": 0.0,
-        "influence_per_90": 26.05,
-        "creativity_per_90": 1.825,
-        "threat_per_90": 4.25,
-        "xgi_per_90": 0.165
+        "influence_per_90": 20.84,
+        "creativity_per_90": 1.46,
+        "threat_per_90": 3.4,
+        "xgi_per_90": 0.134
       },
       "historical_record": {
         "career": {
@@ -196893,14 +196893,14 @@
       "price": 0.49000000000000005,
       "ownership": 0.2,
       "form": 2.0,
-      "prediction": 1.738162,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.253571,
-      "prediction_range": 4.253571,
-      "confidence": "medium",
-      "expected_minutes": 41.870785,
-      "start_probability": 0.464788,
-      "sixty_probability": 0.501142,
+      "prediction": 2.199676,
+      "prediction_p10": 0.109091,
+      "prediction_p90": 4.842308,
+      "prediction_range": 4.733217,
+      "confidence": "low",
+      "expected_minutes": 73.057403,
+      "start_probability": 0.722302,
+      "sixty_probability": 0.755789,
       "fixture": {
         "gw": 18,
         "team_code": 8,
@@ -196923,18 +196923,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 0.532544,
-          "recent_3_points": 0.333333,
-          "recent_3_minutes": 56.333333,
+          "points_per_90": 1.042471,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 86.333333,
           "recent_3_xg": 0.013333,
-          "recent_3_xa": 0.056667,
-          "ict_index_per_90": 3.120642,
-          "influence_per_90": 9.179838,
-          "creativity_per_90": 16.721523,
-          "threat_per_90": 5.063291,
-          "bps_per_90": 10.07267,
+          "recent_3_xa": 0.06,
+          "ict_index_per_90": 2.496514,
+          "influence_per_90": 7.343871,
+          "creativity_per_90": 13.377218,
+          "threat_per_90": 4.050633,
+          "bps_per_90": 10.858136,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.115789
+          "xgi_per_90": 0.09375
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -196950,7 +196950,7 @@
           "xg_against_per_90": 2.133,
           "goals_against_per_90": 2.3
         },
-        "expected_minutes": 41.870785,
+        "expected_minutes": 73.057403,
         "home_away": "away",
         "fixture_environment": 2.383
       },
@@ -196977,7 +196977,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.33 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -196997,7 +196997,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "41.87 min",
+          "value": "73.06 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -197086,13 +197086,13 @@
         "minutes": 986,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 3.120642,
-        "bps_per_90": 10.07267,
+        "ict_index_per_90": 2.496514,
+        "bps_per_90": 10.858136,
         "bonus_per_90": 0.0,
-        "influence_per_90": 9.179838,
-        "creativity_per_90": 16.721523,
-        "threat_per_90": 5.063291,
-        "xgi_per_90": 0.115789
+        "influence_per_90": 7.343871,
+        "creativity_per_90": 13.377218,
+        "threat_per_90": 4.050633,
+        "xgi_per_90": 0.09375
       },
       "historical_record": {
         "career": {
@@ -197176,14 +197176,14 @@
       "price": 0.52,
       "ownership": 0.1,
       "form": 2.3,
-      "prediction": 2.582189,
-      "prediction_p10": 0.428571,
-      "prediction_p90": 5.175,
-      "prediction_range": 4.746429,
+      "prediction": 2.848536,
+      "prediction_p10": 0.5,
+      "prediction_p90": 6.0,
+      "prediction_range": 5.5,
       "confidence": "low",
-      "expected_minutes": 67.27372,
-      "start_probability": 0.773951,
-      "sixty_probability": 0.780164,
+      "expected_minutes": 72.147736,
+      "start_probability": 0.805899,
+      "sixty_probability": 0.677112,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -197206,18 +197206,18 @@
           "start_rate": 0.914286
         },
         "current_form": {
-          "points_per_90": 4.0,
-          "recent_3_points": 2.666667,
-          "recent_3_minutes": 60.0,
-          "recent_3_xg": 0.03,
-          "recent_3_xa": 0.1,
-          "ict_index_per_90": 2.910714,
-          "influence_per_90": 12.135714,
-          "creativity_per_90": 9.767857,
-          "threat_per_90": 5.25,
-          "bps_per_90": 22.303571,
+          "points_per_90": 3.666667,
+          "recent_3_points": 3.666667,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.036667,
+          "recent_3_xa": 0.183333,
+          "ict_index_per_90": 2.328571,
+          "influence_per_90": 9.708571,
+          "creativity_per_90": 7.814286,
+          "threat_per_90": 4.2,
+          "bps_per_90": 20.842857,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.190141
+          "xgi_per_90": 0.213861
         },
         "current_club": {
           "points_per_90": 3.217804,
@@ -197233,7 +197233,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 67.27372,
+        "expected_minutes": 72.147736,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -197260,7 +197260,7 @@
         },
         {
           "label": "Current form",
-          "value": "2.67 pts/GW",
+          "value": "3.67 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -197280,7 +197280,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "67.27 min",
+          "value": "72.15 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -197369,13 +197369,13 @@
         "minutes": 450,
         "goals": 0,
         "assists": 1,
-        "ict_index_per_90": 2.910714,
-        "bps_per_90": 22.303571,
+        "ict_index_per_90": 2.328571,
+        "bps_per_90": 20.842857,
         "bonus_per_90": 0.0,
-        "influence_per_90": 12.135714,
-        "creativity_per_90": 9.767857,
-        "threat_per_90": 5.25,
-        "xgi_per_90": 0.190141
+        "influence_per_90": 9.708571,
+        "creativity_per_90": 7.814286,
+        "threat_per_90": 4.2,
+        "xgi_per_90": 0.213861
       },
       "historical_record": {
         "career": {
@@ -201584,14 +201584,14 @@
       "price": 0.5,
       "ownership": 0.3,
       "form": 1.2,
-      "prediction": 1.713628,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.473529,
-      "prediction_range": 4.473529,
+      "prediction": 2.571563,
+      "prediction_p10": 0.166667,
+      "prediction_p90": 5.666667,
+      "prediction_range": 5.5,
       "confidence": "low",
-      "expected_minutes": 23.627257,
-      "start_probability": 0.185738,
-      "sixty_probability": 0.203172,
+      "expected_minutes": 38.7035,
+      "start_probability": 0.428766,
+      "sixty_probability": 0.373948,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -201614,16 +201614,16 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 4.186047,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 14.333333,
+          "points_per_90": 2.727273,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 33.0,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 0.391968,
-          "influence_per_90": 1.323529,
-          "creativity_per_90": 1.097234,
-          "threat_per_90": 3.461538,
-          "bps_per_90": 78.157651,
+          "ict_index_per_90": 0.313575,
+          "influence_per_90": 1.058824,
+          "creativity_per_90": 0.877787,
+          "threat_per_90": 2.769231,
+          "bps_per_90": 63.168978,
           "bonus_per_90": 0.0,
           "xgi_per_90": 0.0
         },
@@ -201641,7 +201641,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 23.627257,
+        "expected_minutes": 38.7035,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -201668,7 +201668,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "1.00 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -201688,7 +201688,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "23.63 min",
+          "value": "38.70 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -201777,12 +201777,12 @@
         "minutes": 471,
         "goals": 1,
         "assists": 1,
-        "ict_index_per_90": 0.391968,
-        "bps_per_90": 78.157651,
+        "ict_index_per_90": 0.313575,
+        "bps_per_90": 63.168978,
         "bonus_per_90": 0.0,
-        "influence_per_90": 1.323529,
-        "creativity_per_90": 1.097234,
-        "threat_per_90": 3.461538,
+        "influence_per_90": 1.058824,
+        "creativity_per_90": 0.877787,
+        "threat_per_90": 2.769231,
         "xgi_per_90": 0.0
       },
       "historical_record": {
@@ -218192,14 +218192,14 @@
       "price": 0.55,
       "ownership": 0.0,
       "form": 1.5,
-      "prediction": 2.383418,
-      "prediction_p10": 0.071429,
-      "prediction_p90": 5.603636,
-      "prediction_range": 5.532208,
+      "prediction": 2.673506,
+      "prediction_p10": 0.181818,
+      "prediction_p90": 6.074286,
+      "prediction_range": 5.892468,
       "confidence": "low",
-      "expected_minutes": 21.003568,
-      "start_probability": 0.200807,
-      "sixty_probability": 0.221421,
+      "expected_minutes": 22.383209,
+      "start_probability": 0.276459,
+      "sixty_probability": 0.264003,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -218222,18 +218222,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 6.923077,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 8.666667,
-          "recent_3_xg": 0.02,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 4.959017,
-          "influence_per_90": 4.030728,
-          "creativity_per_90": 13.551316,
-          "threat_per_90": 30.934211,
-          "bps_per_90": 15.51548,
+          "points_per_90": 3.6,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 33.333333,
+          "recent_3_xg": 0.063333,
+          "recent_3_xa": 0.09,
+          "ict_index_per_90": 3.967214,
+          "influence_per_90": 3.224582,
+          "creativity_per_90": 10.841053,
+          "threat_per_90": 24.747368,
+          "bps_per_90": 15.817789,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.177551
+          "xgi_per_90": 0.276923
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -218249,7 +218249,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 21.003568,
+        "expected_minutes": 22.383209,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -218276,7 +218276,7 @@
         },
         {
           "label": "Current form",
-          "value": "0.67 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -218296,7 +218296,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "21.00 min",
+          "value": "22.38 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -218385,13 +218385,13 @@
         "minutes": 460,
         "goals": 1,
         "assists": 0,
-        "ict_index_per_90": 4.959017,
-        "bps_per_90": 15.51548,
+        "ict_index_per_90": 3.967214,
+        "bps_per_90": 15.817789,
         "bonus_per_90": 0.0,
-        "influence_per_90": 4.030728,
-        "creativity_per_90": 13.551316,
-        "threat_per_90": 30.934211,
-        "xgi_per_90": 0.177551
+        "influence_per_90": 3.224582,
+        "creativity_per_90": 10.841053,
+        "threat_per_90": 24.747368,
+        "xgi_per_90": 0.276923
       },
       "historical_record": {
         "career": {
@@ -218475,14 +218475,14 @@
       "price": 0.4,
       "ownership": 0.2,
       "form": 2.8,
-      "prediction": 1.813386,
+      "prediction": 3.193742,
       "prediction_p10": 0.0,
-      "prediction_p90": 4.819697,
-      "prediction_range": 4.819697,
+      "prediction_p90": 6.8375,
+      "prediction_range": 6.8375,
       "confidence": "low",
-      "expected_minutes": 62.29273,
-      "start_probability": 0.585608,
-      "sixty_probability": 0.665485,
+      "expected_minutes": 76.594256,
+      "start_probability": 0.759996,
+      "sixty_probability": 0.878481,
       "fixture": {
         "gw": 18,
         "team_code": 9,
@@ -218505,18 +218505,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 1.5,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 60.0,
+          "points_per_90": 1.333333,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.04,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 4.85,
-          "influence_per_90": 26.35,
-          "creativity_per_90": 15.875,
-          "threat_per_90": 6.25,
-          "bps_per_90": 11.5,
-          "bonus_per_90": 0.25,
-          "xgi_per_90": 0.1325
+          "recent_3_xa": 0.19,
+          "ict_index_per_90": 3.88,
+          "influence_per_90": 21.08,
+          "creativity_per_90": 12.7,
+          "threat_per_90": 5.0,
+          "bps_per_90": 8.8,
+          "bonus_per_90": 0.2,
+          "xgi_per_90": 0.218
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -218532,7 +218532,7 @@
           "xg_against_per_90": 1.803,
           "goals_against_per_90": 1.1
         },
-        "expected_minutes": 62.29273,
+        "expected_minutes": 76.594256,
         "home_away": "home",
         "fixture_environment": 2.698
       },
@@ -218559,7 +218559,7 @@
         },
         {
           "label": "Current form",
-          "value": "1.00 pts/GW",
+          "value": "1.33 pts/GW",
           "detail": "Average points across the previous three completed gameweeks."
         },
         {
@@ -218579,7 +218579,7 @@
         },
         {
           "label": "Expected minutes",
-          "value": "62.29 min",
+          "value": "76.59 min",
           "detail": "Separate expected-minutes model output."
         },
         {
@@ -218668,13 +218668,13 @@
         "minutes": 937,
         "goals": 1,
         "assists": 0,
-        "ict_index_per_90": 4.85,
-        "bps_per_90": 11.5,
-        "bonus_per_90": 0.25,
-        "influence_per_90": 26.35,
-        "creativity_per_90": 15.875,
-        "threat_per_90": 6.25,
-        "xgi_per_90": 0.1325
+        "ict_index_per_90": 3.88,
+        "bps_per_90": 8.8,
+        "bonus_per_90": 0.2,
+        "influence_per_90": 21.08,
+        "creativity_per_90": 12.7,
+        "threat_per_90": 5.0,
+        "xgi_per_90": 0.218
       },
       "historical_record": {
         "career": {
