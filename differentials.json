@@ -1,92 +1,92 @@
 {
   "season": "2026/27",
-  "data_gameweek": 17,
-  "next_gameweek": 18,
-  "generated_at_utc": "2026-12-29T17:25:01.878374+00:00",
+  "data_gameweek": 18,
+  "next_gameweek": 19,
+  "generated_at_utc": "2026-12-29T23:45:54.964460+00:00",
   "picks": [
-    {
-      "name": "Osorio",
-      "team": "Crystal Palace",
-      "position": "Midfielder",
-      "ownership": 0.2,
-      "prediction": 5.122076,
-      "differential_score": 5.112,
-      "price": 5.4,
-      "form": 6.0,
-      "fixture": {
-        "home": "Crystal Palace",
-        "away": "Bournemouth",
-        "is_home": true,
-        "kickoff": "2026-12-30T19:30:00",
-        "match_id": "26-27-prem-crystal-palace-vs-afc-bournemouth"
-      }
-    },
     {
       "name": "Doku",
       "team": "Man City",
       "position": "Midfielder",
       "ownership": 3.2,
-      "prediction": 5.078394,
-      "differential_score": 4.916,
+      "prediction": 4.100846,
+      "differential_score": 3.97,
       "price": 7.4,
-      "form": 4.2,
+      "form": 3.8,
       "fixture": {
-        "home": "Everton",
-        "away": "Man City",
-        "is_home": false,
-        "kickoff": "2026-12-29T20:15:00",
-        "match_id": "26-27-prem-everton-vs-manchester-city"
+        "home": "Man City",
+        "away": "Spurs",
+        "is_home": true,
+        "kickoff": "2027-01-03T16:30:00",
+        "match_id": "26-27-prem-manchester-city-vs-tottenham-hotspur"
       }
     },
     {
-      "name": "Pickford",
-      "team": "Everton",
+      "name": "Silva",
+      "team": "Bournemouth",
+      "position": "Defender",
+      "ownership": 8.0,
+      "prediction": 4.261907,
+      "differential_score": 3.921,
+      "price": 5.3,
+      "form": 4.0,
+      "fixture": {
+        "home": "Bournemouth",
+        "away": "Aston Villa",
+        "is_home": true,
+        "kickoff": "2027-01-02T17:30:00",
+        "match_id": "26-27-prem-afc-bournemouth-vs-aston-villa"
+      }
+    },
+    {
+      "name": "Osorio",
+      "team": "Crystal Palace",
+      "position": "Midfielder",
+      "ownership": 0.2,
+      "prediction": 3.840777,
+      "differential_score": 3.833,
+      "price": 5.4,
+      "form": 5.0,
+      "fixture": {
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "is_home": false,
+        "kickoff": "2027-01-02T15:00:00",
+        "match_id": "26-27-prem-brentford-vs-crystal-palace"
+      }
+    },
+    {
+      "name": "Kluivert",
+      "team": "Bournemouth",
+      "position": "Midfielder",
+      "ownership": 1.2,
+      "prediction": 3.754157,
+      "differential_score": 3.709,
+      "price": 5.9,
+      "form": 1.8,
+      "fixture": {
+        "home": "Bournemouth",
+        "away": "Aston Villa",
+        "is_home": true,
+        "kickoff": "2027-01-02T17:30:00",
+        "match_id": "26-27-prem-afc-bournemouth-vs-aston-villa"
+      }
+    },
+    {
+      "name": "Suzuki",
+      "team": "Aston Villa",
       "position": "Goalkeeper",
-      "ownership": 7.3,
-      "prediction": 5.251309,
-      "differential_score": 4.868,
-      "price": 5.5,
-      "form": 1.6,
+      "ownership": 3.7,
+      "prediction": 3.747752,
+      "differential_score": 3.609,
+      "price": 5.1,
+      "form": 4.0,
       "fixture": {
-        "home": "Everton",
-        "away": "Man City",
-        "is_home": true,
-        "kickoff": "2026-12-29T20:15:00",
-        "match_id": "26-27-prem-everton-vs-manchester-city"
-      }
-    },
-    {
-      "name": "Havertz",
-      "team": "Arsenal",
-      "position": "Forward",
-      "ownership": 8.6,
-      "prediction": 5.084583,
-      "differential_score": 4.647,
-      "price": 7.5,
-      "form": 5.7,
-      "fixture": {
-        "home": "Fulham",
-        "away": "Arsenal",
+        "home": "Bournemouth",
+        "away": "Aston Villa",
         "is_home": false,
-        "kickoff": "2026-12-30T19:30:00",
-        "match_id": "26-27-prem-fulham-vs-arsenal"
-      }
-    },
-    {
-      "name": "Thomas-Asante",
-      "team": "Coventry City",
-      "position": "Forward",
-      "ownership": 1.0,
-      "prediction": 4.558193,
-      "differential_score": 4.513,
-      "price": 5.0,
-      "form": 4.6,
-      "fixture": {
-        "home": "Coventry City",
-        "away": "Brentford",
-        "is_home": true,
-        "kickoff": "2026-12-30T19:30:00",
-        "match_id": "26-27-prem-coventry-city-vs-brentford"
+        "kickoff": "2027-01-02T17:30:00",
+        "match_id": "26-27-prem-afc-bournemouth-vs-aston-villa"
       }
     }
   ]
