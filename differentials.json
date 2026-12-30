@@ -2,7 +2,7 @@
   "season": "2026/27",
   "data_gameweek": 18,
   "next_gameweek": 19,
-  "generated_at_utc": "2026-12-30T17:09:58.615336+00:00",
+  "generated_at_utc": "2026-12-30T23:50:20.581896+00:00",
   "picks": [
     {
       "name": "Doku",
@@ -19,6 +19,23 @@
         "is_home": true,
         "kickoff": "2027-01-03T16:30:00",
         "match_id": "26-27-prem-manchester-city-vs-tottenham-hotspur"
+      }
+    },
+    {
+      "name": "Osorio",
+      "team": "Crystal Palace",
+      "position": "Midfielder",
+      "ownership": 0.2,
+      "prediction": 4.318178,
+      "differential_score": 4.31,
+      "price": 5.4,
+      "form": 5.2,
+      "fixture": {
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "is_home": false,
+        "kickoff": "2027-01-02T15:00:00",
+        "match_id": "26-27-prem-brentford-vs-crystal-palace"
       }
     },
     {
@@ -39,31 +56,14 @@
       }
     },
     {
-      "name": "Dewsbury-Hall",
-      "team": "Everton",
-      "position": "Midfielder",
-      "ownership": 5.5,
-      "prediction": 4.203206,
-      "differential_score": 3.972,
-      "price": 6.6,
-      "form": 3.3,
-      "fixture": {
-        "home": "Leeds",
-        "away": "Everton",
-        "is_home": false,
-        "kickoff": "2027-01-01T20:00:00",
-        "match_id": "26-27-prem-leeds-united-vs-everton"
-      }
-    },
-    {
-      "name": "Silva",
+      "name": "Kluivert",
       "team": "Bournemouth",
-      "position": "Defender",
-      "ownership": 7.9,
-      "prediction": 4.261907,
-      "differential_score": 3.925,
-      "price": 5.3,
-      "form": 4.0,
+      "position": "Midfielder",
+      "ownership": 1.2,
+      "prediction": 4.208023,
+      "differential_score": 4.158,
+      "price": 5.9,
+      "form": 2.0,
       "fixture": {
         "home": "Bournemouth",
         "away": "Aston Villa",
@@ -73,20 +73,20 @@
       }
     },
     {
-      "name": "Enzo",
-      "team": "Man City",
+      "name": "Dewsbury-Hall",
+      "team": "Everton",
       "position": "Midfielder",
-      "ownership": 3.9,
-      "prediction": 4.076982,
-      "differential_score": 3.918,
-      "price": 6.8,
-      "form": 4.3,
+      "ownership": 5.4,
+      "prediction": 4.203206,
+      "differential_score": 3.976,
+      "price": 6.6,
+      "form": 3.3,
       "fixture": {
-        "home": "Man City",
-        "away": "Spurs",
-        "is_home": true,
-        "kickoff": "2027-01-03T16:30:00",
-        "match_id": "26-27-prem-manchester-city-vs-tottenham-hotspur"
+        "home": "Leeds",
+        "away": "Everton",
+        "is_home": false,
+        "kickoff": "2027-01-01T20:00:00",
+        "match_id": "26-27-prem-leeds-united-vs-everton"
       }
     }
   ]
