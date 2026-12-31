@@ -2,15 +2,66 @@
   "season": "2026/27",
   "data_gameweek": 18,
   "next_gameweek": 19,
-  "generated_at_utc": "2026-12-30T23:50:20.581896+00:00",
+  "generated_at_utc": "2026-12-31T06:32:42.853009+00:00",
   "picks": [
+    {
+      "name": "Muniz",
+      "team": "Fulham",
+      "position": "Forward",
+      "ownership": 0.9,
+      "prediction": 4.822882,
+      "differential_score": 4.779,
+      "price": 5.3,
+      "form": 3.3,
+      "fixture": {
+        "home": "Nott'm Forest",
+        "away": "Fulham",
+        "is_home": false,
+        "kickoff": "2027-01-02T15:00:00",
+        "match_id": "26-27-prem-nottingham-forest-vs-fulham"
+      }
+    },
+    {
+      "name": "Osorio",
+      "team": "Crystal Palace",
+      "position": "Midfielder",
+      "ownership": 0.2,
+      "prediction": 4.681867,
+      "differential_score": 4.673,
+      "price": 5.4,
+      "form": 5.5,
+      "fixture": {
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "is_home": false,
+        "kickoff": "2027-01-02T15:00:00",
+        "match_id": "26-27-prem-brentford-vs-crystal-palace"
+      }
+    },
+    {
+      "name": "Rashford",
+      "team": "Man Utd",
+      "position": "Midfielder",
+      "ownership": 3.0,
+      "prediction": 4.543885,
+      "differential_score": 4.408,
+      "price": 6.9,
+      "form": 5.5,
+      "fixture": {
+        "home": "Brighton",
+        "away": "Man Utd",
+        "is_home": false,
+        "kickoff": "2027-01-02T12:30:00",
+        "match_id": "26-27-prem-brighton-hove-albion-vs-manchester-united"
+      }
+    },
     {
       "name": "Doku",
       "team": "Man City",
       "position": "Midfielder",
-      "ownership": 3.2,
+      "ownership": 3.1,
       "prediction": 4.509236,
-      "differential_score": 4.365,
+      "differential_score": 4.369,
       "price": 7.4,
       "form": 4.2,
       "fixture": {
@@ -22,29 +73,12 @@
       }
     },
     {
-      "name": "Osorio",
-      "team": "Crystal Palace",
-      "position": "Midfielder",
-      "ownership": 0.2,
-      "prediction": 4.318178,
-      "differential_score": 4.31,
-      "price": 5.4,
-      "form": 5.2,
-      "fixture": {
-        "home": "Brentford",
-        "away": "Crystal Palace",
-        "is_home": false,
-        "kickoff": "2027-01-02T15:00:00",
-        "match_id": "26-27-prem-brentford-vs-crystal-palace"
-      }
-    },
-    {
       "name": "Kostoulas",
       "team": "Brighton",
       "position": "Forward",
-      "ownership": 5.5,
+      "ownership": 5.6,
       "prediction": 4.538158,
-      "differential_score": 4.289,
+      "differential_score": 4.284,
       "price": 5.4,
       "form": 5.3,
       "fixture": {
@@ -53,40 +87,6 @@
         "is_home": true,
         "kickoff": "2027-01-02T12:30:00",
         "match_id": "26-27-prem-brighton-hove-albion-vs-manchester-united"
-      }
-    },
-    {
-      "name": "Kluivert",
-      "team": "Bournemouth",
-      "position": "Midfielder",
-      "ownership": 1.2,
-      "prediction": 4.208023,
-      "differential_score": 4.158,
-      "price": 5.9,
-      "form": 2.0,
-      "fixture": {
-        "home": "Bournemouth",
-        "away": "Aston Villa",
-        "is_home": true,
-        "kickoff": "2027-01-02T17:30:00",
-        "match_id": "26-27-prem-afc-bournemouth-vs-aston-villa"
-      }
-    },
-    {
-      "name": "Dewsbury-Hall",
-      "team": "Everton",
-      "position": "Midfielder",
-      "ownership": 5.4,
-      "prediction": 4.203206,
-      "differential_score": 3.976,
-      "price": 6.6,
-      "form": 3.3,
-      "fixture": {
-        "home": "Leeds",
-        "away": "Everton",
-        "is_home": false,
-        "kickoff": "2027-01-01T20:00:00",
-        "match_id": "26-27-prem-leeds-united-vs-everton"
       }
     }
   ]
