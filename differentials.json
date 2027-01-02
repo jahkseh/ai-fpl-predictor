@@ -2,7 +2,7 @@
   "season": "2026/27",
   "data_gameweek": 19,
   "next_gameweek": 20,
-  "generated_at_utc": "2027-01-01T23:46:00.330245+00:00",
+  "generated_at_utc": "2027-01-02T06:27:24.537151+00:00",
   "picks": [
     {
       "name": "Osorio",
@@ -19,6 +19,23 @@
         "is_home": true,
         "kickoff": "2027-01-06T19:30:00",
         "match_id": "26-27-prem-crystal-palace-vs-chelsea"
+      }
+    },
+    {
+      "name": "Pickford",
+      "team": "Everton",
+      "position": "Goalkeeper",
+      "ownership": 7.1,
+      "prediction": 4.638231,
+      "differential_score": 4.309,
+      "price": 5.4,
+      "form": 2.5,
+      "fixture": {
+        "home": "Everton",
+        "away": "Aston Villa",
+        "is_home": true,
+        "kickoff": "2027-01-05T19:30:00",
+        "match_id": "26-27-prem-everton-vs-aston-villa"
       }
     },
     {
@@ -39,31 +56,14 @@
       }
     },
     {
-      "name": "Elvedi",
-      "team": "Leeds",
-      "position": "Defender",
-      "ownership": 2.4,
-      "prediction": 4.191048,
-      "differential_score": 4.09,
-      "price": 4.6,
-      "form": 6.2,
-      "fixture": {
-        "home": "Leeds",
-        "away": "Man City",
-        "is_home": true,
-        "kickoff": "2027-01-06T20:15:00",
-        "match_id": "26-27-prem-leeds-united-vs-manchester-city"
-      }
-    },
-    {
       "name": "Dewsbury-Hall",
       "team": "Everton",
       "position": "Midfielder",
       "ownership": 4.9,
-      "prediction": 4.114711,
-      "differential_score": 3.913,
-      "price": 6.6,
-      "form": 3.3,
+      "prediction": 4.278869,
+      "differential_score": 4.069,
+      "price": 6.5,
+      "form": 3.5,
       "fixture": {
         "home": "Everton",
         "away": "Aston Villa",

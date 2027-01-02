@@ -655,6 +655,76 @@
       "players": [
         {
           "rank": 1,
+          "name": "Pickford",
+          "prediction": 4.638231,
+          "prediction_std": 2.999257,
+          "prediction_p10": 1.362987,
+          "prediction_p90": 9.278788,
+          "prediction_range": 7.915801,
+          "confidence": "low",
+          "fixture_difficulty": 3,
+          "expected_minutes": 86.458057,
+          "start_probability": 0.959576,
+          "sixty_probability": 0.953691,
+          "fixture_context": {
+            "opponent": "Aston Villa",
+            "is_home": true,
+            "team_strength": 3.0,
+            "opponent_strength": 3.0,
+            "home_elo": null,
+            "away_elo": null,
+            "team_xg_for_per90": 1.273,
+            "team_xg_against_per90": 1.762,
+            "opponent_xg_for_per90": 1.87,
+            "opponent_xg_against_per90": 1.386,
+            "fixture_attack_mismatch": -0.113,
+            "fixture_defence_mismatch": 0.108,
+            "fixture_xg_environment": 3.143
+          },
+          "model_inputs": {
+            "historical_ability": {
+              "points_per_90": 3.656765,
+              "xg_per_90": 0.0,
+              "xa_per_90": 0.004422,
+              "goals_per_90": 0.0,
+              "assists_per_90": 0.004843,
+              "start_rate": 0.617512
+            },
+            "current_form": {
+              "points_per_90": 3.333333,
+              "recent_3_points": 3.333333,
+              "recent_3_minutes": 90.0,
+              "recent_3_xg": 0.0,
+              "recent_3_xa": 0.003333,
+              "ict_index_per_90": 2.04,
+              "influence_per_90": 18.2,
+              "creativity_per_90": 2.02,
+              "threat_per_90": 0.0,
+              "bps_per_90": 12.4,
+              "bonus_per_90": 0.0,
+              "xgi_per_90": 0.02
+            },
+            "current_club": {
+              "points_per_90": 3.656765,
+              "xg_per_90": 0.0,
+              "xa_per_90": 0.004422,
+              "start_rate": 0.617512
+            },
+            "team_attack": {
+              "xg_for_per_90": 1.273,
+              "goals_for_per_90": 1.0
+            },
+            "opponent_defence": {
+              "xg_against_per_90": 1.386,
+              "goals_against_per_90": 1.2
+            },
+            "expected_minutes": 86.458057,
+            "home_away": "home",
+            "fixture_environment": 3.143
+          }
+        },
+        {
+          "rank": 2,
           "name": "Manzambi",
           "prediction": 4.395316,
           "prediction_std": 3.158342,
@@ -724,18 +794,18 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "Dewsbury-Hall",
-          "prediction": 4.114711,
-          "prediction_std": 3.037949,
-          "prediction_p10": 0.83,
-          "prediction_p90": 8.381944,
-          "prediction_range": 7.551944,
+          "prediction": 4.278869,
+          "prediction_std": 3.072453,
+          "prediction_p10": 1.0,
+          "prediction_p90": 8.930769,
+          "prediction_range": 7.930769,
           "confidence": "low",
           "fixture_difficulty": 3,
-          "expected_minutes": 69.323722,
-          "start_probability": 0.760304,
-          "sixty_probability": 0.759214,
+          "expected_minutes": 66.701148,
+          "start_probability": 0.856872,
+          "sixty_probability": 0.767906,
           "fixture_context": {
             "opponent": "Aston Villa",
             "is_home": true,
@@ -761,18 +831,18 @@
               "start_rate": 0.306122
             },
             "current_form": {
-              "points_per_90": 2.389381,
-              "recent_3_points": 2.0,
-              "recent_3_minutes": 75.333333,
-              "recent_3_xg": 0.05,
-              "recent_3_xa": 0.323333,
+              "points_per_90": 2.451362,
+              "recent_3_points": 2.333333,
+              "recent_3_minutes": 85.666667,
+              "recent_3_xg": 0.106667,
+              "recent_3_xa": 0.326667,
               "ict_index_per_90": 3.6,
               "influence_per_90": 7.16,
               "creativity_per_90": 19.56,
               "threat_per_90": 9.2,
-              "bps_per_90": 14.373913,
+              "bps_per_90": 14.135065,
               "bonus_per_90": 0.0,
-              "xgi_per_90": 0.288177
+              "xgi_per_90": 0.304805
             },
             "current_club": {
               "points_per_90": 5.267086,
@@ -788,78 +858,8 @@
               "xg_against_per_90": 1.386,
               "goals_against_per_90": 1.2
             },
-            "expected_minutes": 69.323722,
+            "expected_minutes": 66.701148,
             "home_away": "home",
-            "fixture_environment": 3.143
-          }
-        },
-        {
-          "rank": 3,
-          "name": "N.Jackson",
-          "prediction": 3.599084,
-          "prediction_std": 3.10728,
-          "prediction_p10": 0.5,
-          "prediction_p90": 8.428571,
-          "prediction_range": 7.928571,
-          "confidence": "low",
-          "fixture_difficulty": 3,
-          "expected_minutes": 47.411214,
-          "start_probability": 0.613246,
-          "sixty_probability": 0.525275,
-          "fixture_context": {
-            "opponent": "Everton",
-            "is_home": false,
-            "team_strength": 3.0,
-            "opponent_strength": 3.0,
-            "home_elo": null,
-            "away_elo": null,
-            "team_xg_for_per90": 1.87,
-            "team_xg_against_per90": 1.386,
-            "opponent_xg_for_per90": 1.273,
-            "opponent_xg_against_per90": 1.762,
-            "fixture_attack_mismatch": 0.108,
-            "fixture_defence_mismatch": -0.113,
-            "fixture_xg_environment": 3.143
-          },
-          "model_inputs": {
-            "historical_ability": {
-              "points_per_90": 4.759347,
-              "xg_per_90": 0.533939,
-              "xa_per_90": 0.089238,
-              "goals_per_90": 0.427598,
-              "assists_per_90": 0.223094,
-              "start_rate": 0.518182
-            },
-            "current_form": {
-              "points_per_90": 6.346154,
-              "recent_3_points": 3.666667,
-              "recent_3_minutes": 52.0,
-              "recent_3_xg": 0.303333,
-              "recent_3_xa": 0.073333,
-              "ict_index_per_90": 10.421716,
-              "influence_per_90": 40.076735,
-              "creativity_per_90": 24.590183,
-              "threat_per_90": 39.905626,
-              "bps_per_90": 40.126078,
-              "bonus_per_90": 1.638158,
-              "xgi_per_90": 1.002703
-            },
-            "current_club": {
-              "points_per_90": 4.759347,
-              "xg_per_90": 0.533939,
-              "xa_per_90": 0.089238,
-              "start_rate": 0.518182
-            },
-            "team_attack": {
-              "xg_for_per_90": 1.87,
-              "goals_for_per_90": 2.4
-            },
-            "opponent_defence": {
-              "xg_against_per_90": 1.762,
-              "goals_against_per_90": 1.8
-            },
-            "expected_minutes": 47.411214,
-            "home_away": "away",
             "fixture_environment": 3.143
           }
         }
@@ -1374,16 +1374,16 @@
         {
           "rank": 2,
           "name": "Calvert-Lewin",
-          "prediction": 4.250779,
-          "prediction_std": 3.165779,
-          "prediction_p10": 0.922436,
-          "prediction_p90": 8.678571,
-          "prediction_range": 7.756136,
+          "prediction": 4.950775,
+          "prediction_std": 3.451951,
+          "prediction_p10": 1.22,
+          "prediction_p90": 10.011111,
+          "prediction_range": 8.791111,
           "confidence": "low",
           "fixture_difficulty": 5,
-          "expected_minutes": 38.72153,
-          "start_probability": 0.462084,
-          "sixty_probability": 0.411761,
+          "expected_minutes": 77.589947,
+          "start_probability": 0.930704,
+          "sixty_probability": 0.898204,
           "fixture_context": {
             "opponent": "Man City",
             "is_home": true,
@@ -1409,18 +1409,18 @@
               "start_rate": 0.386047
             },
             "current_form": {
-              "points_per_90": 8.465347,
-              "recent_3_points": 6.333333,
-              "recent_3_minutes": 67.333333,
-              "recent_3_xg": 0.7,
+              "points_per_90": 7.317073,
+              "recent_3_points": 6.666667,
+              "recent_3_minutes": 82.0,
+              "recent_3_xg": 0.72,
               "recent_3_xa": 0.013333,
               "ict_index_per_90": 6.863636,
               "influence_per_90": 25.421818,
               "creativity_per_90": 11.150909,
               "threat_per_90": 32.018182,
-              "bps_per_90": 34.150988,
-              "bonus_per_90": 1.773913,
-              "xgi_per_90": 1.239267
+              "bps_per_90": 27.872727,
+              "bonus_per_90": 1.2,
+              "xgi_per_90": 1.123944
             },
             "current_club": {
               "points_per_90": 4.705423,
@@ -1436,24 +1436,24 @@
               "xg_against_per_90": 1.065,
               "goals_against_per_90": 1.5
             },
-            "expected_minutes": 38.72153,
+            "expected_minutes": 77.589947,
             "home_away": "home",
             "fixture_environment": 3.531
           }
         },
         {
           "rank": 3,
-          "name": "Elvedi",
-          "prediction": 4.191048,
-          "prediction_std": 3.237631,
-          "prediction_p10": 0.3,
-          "prediction_p90": 9.156643,
-          "prediction_range": 8.856643,
+          "name": "Muharemović",
+          "prediction": 3.877709,
+          "prediction_std": 2.694447,
+          "prediction_p10": 0.748333,
+          "prediction_p90": 7.677778,
+          "prediction_range": 6.929444,
           "confidence": "low",
           "fixture_difficulty": 5,
-          "expected_minutes": 50.558979,
-          "start_probability": 0.574002,
-          "sixty_probability": 0.571743,
+          "expected_minutes": 74.602908,
+          "start_probability": 0.682173,
+          "sixty_probability": 0.812027,
           "fixture_context": {
             "opponent": "Man City",
             "is_home": true,
@@ -1479,18 +1479,18 @@
               "start_rate": 0.0
             },
             "current_form": {
-              "points_per_90": 7.570093,
-              "recent_3_points": 6.0,
-              "recent_3_minutes": 71.333333,
-              "recent_3_xg": 0.09,
-              "recent_3_xa": 0.003333,
-              "ict_index_per_90": 3.207692,
-              "influence_per_90": 23.627692,
-              "creativity_per_90": 1.375385,
-              "threat_per_90": 7.107692,
-              "bps_per_90": 24.391973,
-              "bonus_per_90": 0.461538,
-              "xgi_per_90": 0.089086
+              "points_per_90": 3.0,
+              "recent_3_points": 3.0,
+              "recent_3_minutes": 90.0,
+              "recent_3_xg": 0.013333,
+              "recent_3_xa": 0.013333,
+              "ict_index_per_90": 2.94,
+              "influence_per_90": 15.24,
+              "creativity_per_90": 3.8,
+              "threat_per_90": 10.2,
+              "bps_per_90": 18.4,
+              "bonus_per_90": 0.0,
+              "xgi_per_90": 0.102
             },
             "current_club": {
               "points_per_90": 0.0,
@@ -1506,7 +1506,7 @@
               "xg_against_per_90": 1.065,
               "goals_against_per_90": 1.5
             },
-            "expected_minutes": 50.558979,
+            "expected_minutes": 74.602908,
             "home_away": "home",
             "fixture_environment": 3.531
           }
@@ -1876,11 +1876,11 @@
         {
           "rank": 3,
           "name": "Belloumi",
-          "prediction": 3.285638,
-          "prediction_std": 2.485488,
-          "prediction_p10": 0.666667,
+          "prediction": 3.22669,
+          "prediction_std": 2.521339,
+          "prediction_p10": 0.5,
           "prediction_p90": 7.105385,
-          "prediction_range": 6.438718,
+          "prediction_range": 6.605385,
           "confidence": "low",
           "fixture_difficulty": 2,
           "expected_minutes": 42.390312,
@@ -2022,8 +2022,8 @@
         {
           "rank": 2,
           "name": "Wirtz",
-          "prediction": 4.227219,
-          "prediction_std": 3.34048,
+          "prediction": 4.215156,
+          "prediction_std": 3.332299,
           "prediction_p10": 0.598824,
           "prediction_p90": 9.0,
           "prediction_range": 8.401176,
@@ -2168,7 +2168,7 @@
       "name": "Thiago",
       "prediction": 3.968786,
       "price": 8.0,
-      "ownership": 13.2,
+      "ownership": 13.1,
       "position": "Forward",
       "team": "",
       "fixture_home": "Arsenal",
@@ -2548,7 +2548,7 @@
       "name": "Raya",
       "prediction": 3.109339,
       "price": 6.2,
-      "ownership": 42.6,
+      "ownership": 42.5,
       "position": "Goalkeeper",
       "team": "",
       "fixture_home": "Arsenal",
@@ -4828,7 +4828,7 @@
       "name": "Calafiori",
       "prediction": 1.092118,
       "price": 5.4,
-      "ownership": 31.1,
+      "ownership": 31.0,
       "position": "Defender",
       "team": "",
       "fixture_home": "Arsenal",
@@ -6954,17 +6954,17 @@
     {
       "rank": 6,
       "name": "Evanilson",
-      "prediction": 2.982705,
-      "price": 6.5,
-      "ownership": 16.0,
+      "prediction": 2.982883,
+      "price": 6.4,
+      "ownership": 15.9,
       "position": "Forward",
       "team": "",
       "fixture_home": "Brighton",
       "fixture_away": "Bournemouth",
-      "prediction_std": 2.806533,
-      "prediction_p10": 0.166667,
+      "prediction_std": 2.813778,
+      "prediction_p10": 0.116993,
       "prediction_p90": 7.0,
-      "prediction_range": 6.833333,
+      "prediction_range": 6.883007,
       "confidence": "low",
       "fixture_difficulty": 4,
       "expected_minutes": 54.431338,
@@ -7029,82 +7029,6 @@
     },
     {
       "rank": 7,
-      "name": "Tavernier",
-      "prediction": 2.963524,
-      "price": 6.6,
-      "ownership": 21.7,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Brighton",
-      "fixture_away": "Bournemouth",
-      "prediction_std": 2.732584,
-      "prediction_p10": 0.142857,
-      "prediction_p90": 7.290476,
-      "prediction_range": 7.147619,
-      "confidence": "low",
-      "fixture_difficulty": 4,
-      "expected_minutes": 50.354609,
-      "start_probability": 0.579397,
-      "sixty_probability": 0.434655,
-      "fixture_context": {
-        "opponent": "Brighton",
-        "is_home": false,
-        "team_strength": 3.0,
-        "opponent_strength": 4.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.8,
-        "team_xg_against_per90": 1.47,
-        "opponent_xg_for_per90": 1.997,
-        "opponent_xg_against_per90": 1.149,
-        "fixture_attack_mismatch": 0.651,
-        "fixture_defence_mismatch": 0.527,
-        "fixture_xg_environment": 3.797
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 4.162418,
-          "xg_per_90": 0.207378,
-          "xa_per_90": 0.130467,
-          "goals_per_90": 0.163875,
-          "assists_per_90": 0.207575,
-          "start_rate": 0.530612
-        },
-        "current_form": {
-          "points_per_90": 2.307692,
-          "recent_3_points": 1.0,
-          "recent_3_minutes": 39.0,
-          "recent_3_xg": 0.013333,
-          "recent_3_xa": 0.233333,
-          "ict_index_per_90": 6.994894,
-          "influence_per_90": 10.67456,
-          "creativity_per_90": 45.701922,
-          "threat_per_90": 12.894219,
-          "bps_per_90": 22.286385,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.345896
-        },
-        "current_club": {
-          "points_per_90": 4.162418,
-          "xg_per_90": 0.207378,
-          "xa_per_90": 0.130467,
-          "start_rate": 0.530612
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.8,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.149,
-          "goals_against_per_90": 0.6
-        },
-        "expected_minutes": 50.354609,
-        "home_away": "away",
-        "fixture_environment": 3.797
-      }
-    },
-    {
-      "rank": 8,
       "name": "Kroupi.Jr",
       "prediction": 2.940557,
       "price": 7.3,
@@ -7180,7 +7104,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "De Cuyper",
       "prediction": 2.922881,
       "price": 5.9,
@@ -7256,7 +7180,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Hinshelwood",
       "prediction": 2.88188,
       "price": 5.8,
@@ -7332,7 +7256,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Kostoulas",
       "prediction": 2.868223,
       "price": 5.4,
@@ -7408,7 +7332,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Gomez",
       "prediction": 2.812596,
       "price": 5.1,
@@ -7484,7 +7408,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Verbruggen",
       "prediction": 2.811162,
       "price": 5.0,
@@ -7556,6 +7480,82 @@
         },
         "expected_minutes": 57.408306,
         "home_away": "home",
+        "fixture_environment": 3.797
+      }
+    },
+    {
+      "rank": 13,
+      "name": "Tavernier",
+      "prediction": 2.758273,
+      "price": 6.5,
+      "ownership": 21.6,
+      "position": "Midfielder",
+      "team": "",
+      "fixture_home": "Brighton",
+      "fixture_away": "Bournemouth",
+      "prediction_std": 2.61458,
+      "prediction_p10": 0.0,
+      "prediction_p90": 6.85,
+      "prediction_range": 6.85,
+      "confidence": "low",
+      "fixture_difficulty": 4,
+      "expected_minutes": 50.354609,
+      "start_probability": 0.579397,
+      "sixty_probability": 0.434655,
+      "fixture_context": {
+        "opponent": "Brighton",
+        "is_home": false,
+        "team_strength": 3.0,
+        "opponent_strength": 4.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.8,
+        "team_xg_against_per90": 1.47,
+        "opponent_xg_for_per90": 1.997,
+        "opponent_xg_against_per90": 1.149,
+        "fixture_attack_mismatch": 0.651,
+        "fixture_defence_mismatch": 0.527,
+        "fixture_xg_environment": 3.797
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 4.162418,
+          "xg_per_90": 0.207378,
+          "xa_per_90": 0.130467,
+          "goals_per_90": 0.163875,
+          "assists_per_90": 0.207575,
+          "start_rate": 0.530612
+        },
+        "current_form": {
+          "points_per_90": 2.307692,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 39.0,
+          "recent_3_xg": 0.013333,
+          "recent_3_xa": 0.233333,
+          "ict_index_per_90": 6.994894,
+          "influence_per_90": 10.67456,
+          "creativity_per_90": 45.701922,
+          "threat_per_90": 12.894219,
+          "bps_per_90": 22.286385,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.345896
+        },
+        "current_club": {
+          "points_per_90": 4.162418,
+          "xg_per_90": 0.207378,
+          "xa_per_90": 0.130467,
+          "start_rate": 0.530612
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.8,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.149,
+          "goals_against_per_90": 0.6
+        },
+        "expected_minutes": 50.354609,
+        "home_away": "away",
         "fixture_environment": 3.797
       }
     },
@@ -7638,17 +7638,17 @@
     {
       "rank": 15,
       "name": "Hill",
-      "prediction": 2.527779,
-      "price": 6.0,
-      "ownership": 10.5,
+      "prediction": 2.521532,
+      "price": 5.9,
+      "ownership": 10.4,
       "position": "Defender",
       "team": "",
       "fixture_home": "Brighton",
       "fixture_away": "Bournemouth",
-      "prediction_std": 2.491035,
+      "prediction_std": 2.486402,
       "prediction_p10": 0.0,
-      "prediction_p90": 6.393056,
-      "prediction_range": 6.393056,
+      "prediction_p90": 6.2375,
+      "prediction_range": 6.2375,
       "confidence": "low",
       "fixture_difficulty": 4,
       "expected_minutes": 37.646364,
@@ -8550,17 +8550,17 @@
     {
       "rank": 27,
       "name": "Ayari",
-      "prediction": 1.578751,
-      "price": 5.2,
+      "prediction": 1.563528,
+      "price": 5.1,
       "ownership": 1.3,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Brighton",
       "fixture_away": "Bournemouth",
-      "prediction_std": 1.570876,
+      "prediction_std": 1.562021,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.863095,
-      "prediction_range": 3.863095,
+      "prediction_p90": 3.6,
+      "prediction_range": 3.6,
       "confidence": "medium",
       "fixture_difficulty": 3,
       "expected_minutes": 33.301448,
@@ -11893,6 +11893,82 @@
     },
     {
       "rank": 5,
+      "name": "João Pedro",
+      "prediction": 3.287975,
+      "price": 7.9,
+      "ownership": 41.4,
+      "position": "Forward",
+      "team": "",
+      "fixture_home": "Crystal Palace",
+      "fixture_away": "Chelsea",
+      "prediction_std": 2.652007,
+      "prediction_p10": 0.396842,
+      "prediction_p90": 7.288722,
+      "prediction_range": 6.89188,
+      "confidence": "low",
+      "fixture_difficulty": 2,
+      "expected_minutes": 46.466197,
+      "start_probability": 0.495944,
+      "sixty_probability": 0.39658,
+      "fixture_context": {
+        "opponent": "Crystal Palace",
+        "is_home": false,
+        "team_strength": 4.0,
+        "opponent_strength": 2.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.521,
+        "team_xg_against_per90": 1.644,
+        "opponent_xg_for_per90": 1.195,
+        "opponent_xg_against_per90": 1.943,
+        "fixture_attack_mismatch": -0.422,
+        "fixture_defence_mismatch": -0.449,
+        "fixture_xg_environment": 2.716
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 5.194254,
+          "xg_per_90": 0.396765,
+          "xa_per_90": 0.109057,
+          "goals_per_90": 0.41599,
+          "assists_per_90": 0.213616,
+          "start_rate": 0.496552
+        },
+        "current_form": {
+          "points_per_90": 26.4,
+          "recent_3_points": 7.333333,
+          "recent_3_minutes": 25.0,
+          "recent_3_xg": 0.54,
+          "recent_3_xa": 0.01,
+          "ict_index_per_90": 29.98022,
+          "influence_per_90": 150.230769,
+          "creativity_per_90": 4.345055,
+          "threat_per_90": 146.340659,
+          "bps_per_90": 137.604396,
+          "bonus_per_90": 1.384615,
+          "xgi_per_90": 1.467961
+        },
+        "current_club": {
+          "points_per_90": 6.168224,
+          "xg_per_90": 0.501869,
+          "xa_per_90": 0.068692,
+          "start_rate": 0.833333
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.521,
+          "goals_for_per_90": 1.6
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.943,
+          "goals_against_per_90": 2.2
+        },
+        "expected_minutes": 46.466197,
+        "home_away": "away",
+        "fixture_environment": 2.716
+      }
+    },
+    {
+      "rank": 6,
       "name": "Gusto",
       "prediction": 3.266469,
       "price": 4.7,
@@ -11963,82 +12039,6 @@
           "goals_against_per_90": 2.2
         },
         "expected_minutes": 31.973037,
-        "home_away": "away",
-        "fixture_environment": 2.716
-      }
-    },
-    {
-      "rank": 6,
-      "name": "João Pedro",
-      "prediction": 3.259995,
-      "price": 7.8,
-      "ownership": 41.2,
-      "position": "Forward",
-      "team": "",
-      "fixture_home": "Crystal Palace",
-      "fixture_away": "Chelsea",
-      "prediction_std": 2.61412,
-      "prediction_p10": 0.396842,
-      "prediction_p90": 7.092857,
-      "prediction_range": 6.696015,
-      "confidence": "low",
-      "fixture_difficulty": 2,
-      "expected_minutes": 46.466197,
-      "start_probability": 0.495944,
-      "sixty_probability": 0.39658,
-      "fixture_context": {
-        "opponent": "Crystal Palace",
-        "is_home": false,
-        "team_strength": 4.0,
-        "opponent_strength": 2.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.521,
-        "team_xg_against_per90": 1.644,
-        "opponent_xg_for_per90": 1.195,
-        "opponent_xg_against_per90": 1.943,
-        "fixture_attack_mismatch": -0.422,
-        "fixture_defence_mismatch": -0.449,
-        "fixture_xg_environment": 2.716
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 5.194254,
-          "xg_per_90": 0.396765,
-          "xa_per_90": 0.109057,
-          "goals_per_90": 0.41599,
-          "assists_per_90": 0.213616,
-          "start_rate": 0.496552
-        },
-        "current_form": {
-          "points_per_90": 26.4,
-          "recent_3_points": 7.333333,
-          "recent_3_minutes": 25.0,
-          "recent_3_xg": 0.54,
-          "recent_3_xa": 0.01,
-          "ict_index_per_90": 29.98022,
-          "influence_per_90": 150.230769,
-          "creativity_per_90": 4.345055,
-          "threat_per_90": 146.340659,
-          "bps_per_90": 137.604396,
-          "bonus_per_90": 1.384615,
-          "xgi_per_90": 1.467961
-        },
-        "current_club": {
-          "points_per_90": 6.168224,
-          "xg_per_90": 0.501869,
-          "xa_per_90": 0.068692,
-          "start_rate": 0.833333
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.521,
-          "goals_for_per_90": 1.6
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.943,
-          "goals_against_per_90": 2.2
-        },
-        "expected_minutes": 46.466197,
         "home_away": "away",
         "fixture_environment": 2.716
       }
@@ -14556,7 +14556,7 @@
       "name": "Hughes",
       "prediction": 0.686129,
       "price": 4.1,
-      "ownership": 4.6,
+      "ownership": 4.7,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Crystal Palace",
@@ -17365,6 +17365,82 @@
     },
     {
       "rank": 1,
+      "name": "Pickford",
+      "prediction": 4.638231,
+      "price": 5.4,
+      "ownership": 7.1,
+      "position": "Goalkeeper",
+      "team": "",
+      "fixture_home": "Everton",
+      "fixture_away": "Aston Villa",
+      "prediction_std": 2.999257,
+      "prediction_p10": 1.362987,
+      "prediction_p90": 9.278788,
+      "prediction_range": 7.915801,
+      "confidence": "low",
+      "fixture_difficulty": 3,
+      "expected_minutes": 86.458057,
+      "start_probability": 0.959576,
+      "sixty_probability": 0.953691,
+      "fixture_context": {
+        "opponent": "Aston Villa",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 3.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.273,
+        "team_xg_against_per90": 1.762,
+        "opponent_xg_for_per90": 1.87,
+        "opponent_xg_against_per90": 1.386,
+        "fixture_attack_mismatch": -0.113,
+        "fixture_defence_mismatch": 0.108,
+        "fixture_xg_environment": 3.143
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 3.656765,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.004422,
+          "goals_per_90": 0.0,
+          "assists_per_90": 0.004843,
+          "start_rate": 0.617512
+        },
+        "current_form": {
+          "points_per_90": 3.333333,
+          "recent_3_points": 3.333333,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.003333,
+          "ict_index_per_90": 2.04,
+          "influence_per_90": 18.2,
+          "creativity_per_90": 2.02,
+          "threat_per_90": 0.0,
+          "bps_per_90": 12.4,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.02
+        },
+        "current_club": {
+          "points_per_90": 3.656765,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.004422,
+          "start_rate": 0.617512
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.273,
+          "goals_for_per_90": 1.0
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.386,
+          "goals_against_per_90": 1.2
+        },
+        "expected_minutes": 86.458057,
+        "home_away": "home",
+        "fixture_environment": 3.143
+      }
+    },
+    {
+      "rank": 2,
       "name": "Manzambi",
       "prediction": 4.395316,
       "price": 6.4,
@@ -17440,24 +17516,24 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "Dewsbury-Hall",
-      "prediction": 4.114711,
-      "price": 6.6,
+      "prediction": 4.278869,
+      "price": 6.5,
       "ownership": 4.9,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 3.037949,
-      "prediction_p10": 0.83,
-      "prediction_p90": 8.381944,
-      "prediction_range": 7.551944,
+      "prediction_std": 3.072453,
+      "prediction_p10": 1.0,
+      "prediction_p90": 8.930769,
+      "prediction_range": 7.930769,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 69.323722,
-      "start_probability": 0.760304,
-      "sixty_probability": 0.759214,
+      "expected_minutes": 66.701148,
+      "start_probability": 0.856872,
+      "sixty_probability": 0.767906,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -17483,18 +17559,18 @@
           "start_rate": 0.306122
         },
         "current_form": {
-          "points_per_90": 2.389381,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 75.333333,
-          "recent_3_xg": 0.05,
-          "recent_3_xa": 0.323333,
+          "points_per_90": 2.451362,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 85.666667,
+          "recent_3_xg": 0.106667,
+          "recent_3_xa": 0.326667,
           "ict_index_per_90": 3.6,
           "influence_per_90": 7.16,
           "creativity_per_90": 19.56,
           "threat_per_90": 9.2,
-          "bps_per_90": 14.373913,
+          "bps_per_90": 14.135065,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.288177
+          "xgi_per_90": 0.304805
         },
         "current_club": {
           "points_per_90": 5.267086,
@@ -17510,13 +17586,89 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 69.323722,
+        "expected_minutes": 66.701148,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "name": "Tarkowski",
+      "prediction": 4.140345,
+      "price": 6.1,
+      "ownership": 10.3,
+      "position": "Defender",
+      "team": "",
+      "fixture_home": "Everton",
+      "fixture_away": "Aston Villa",
+      "prediction_std": 3.025586,
+      "prediction_p10": 0.725974,
+      "prediction_p90": 8.503846,
+      "prediction_range": 7.777872,
+      "confidence": "low",
+      "fixture_difficulty": 3,
+      "expected_minutes": 86.552332,
+      "start_probability": 0.937165,
+      "sixty_probability": 0.950401,
+      "fixture_context": {
+        "opponent": "Aston Villa",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 3.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.273,
+        "team_xg_against_per90": 1.762,
+        "opponent_xg_for_per90": 1.87,
+        "opponent_xg_against_per90": 1.386,
+        "fixture_attack_mismatch": -0.113,
+        "fixture_defence_mismatch": 0.108,
+        "fixture_xg_environment": 3.143
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 3.171075,
+          "xg_per_90": 0.040829,
+          "xa_per_90": 0.039772,
+          "goals_per_90": 0.03415,
+          "assists_per_90": 0.03415,
+          "start_rate": 0.595349
+        },
+        "current_form": {
+          "points_per_90": 3.0,
+          "recent_3_points": 3.0,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.02,
+          "recent_3_xa": 0.013333,
+          "ict_index_per_90": 3.32,
+          "influence_per_90": 22.72,
+          "creativity_per_90": 5.42,
+          "threat_per_90": 5.0,
+          "bps_per_90": 10.0,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.04
+        },
+        "current_club": {
+          "points_per_90": 3.378888,
+          "xg_per_90": 0.059159,
+          "xa_per_90": 0.057628,
+          "start_rate": 0.864865
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.273,
+          "goals_for_per_90": 1.0
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.386,
+          "goals_against_per_90": 1.2
+        },
+        "expected_minutes": 86.552332,
+        "home_away": "home",
+        "fixture_environment": 3.143
+      }
+    },
+    {
+      "rank": 5,
       "name": "N.Jackson",
       "prediction": 3.599084,
       "price": 7.0,
@@ -17592,7 +17744,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 6,
       "name": "Suzuki",
       "prediction": 3.342514,
       "price": 5.1,
@@ -17668,24 +17820,24 @@
       }
     },
     {
-      "rank": 5,
-      "name": "Tarkowski",
-      "prediction": 3.069691,
-      "price": 6.1,
-      "ownership": 10.3,
-      "position": "Defender",
+      "rank": 7,
+      "name": "Armstrong",
+      "prediction": 3.246383,
+      "price": 5.0,
+      "ownership": 0.2,
+      "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.590006,
-      "prediction_p10": 0.425714,
-      "prediction_p90": 7.011111,
-      "prediction_range": 6.585397,
+      "prediction_std": 2.696677,
+      "prediction_p10": 0.218182,
+      "prediction_p90": 7.35,
+      "prediction_range": 7.131818,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 42.959599,
-      "start_probability": 0.542536,
-      "sixty_probability": 0.446105,
+      "expected_minutes": 62.356811,
+      "start_probability": 0.668169,
+      "sixty_probability": 0.696491,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -17703,32 +17855,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 3.171075,
-          "xg_per_90": 0.040829,
-          "xa_per_90": 0.039772,
-          "goals_per_90": 0.03415,
-          "assists_per_90": 0.03415,
-          "start_rate": 0.595349
+          "points_per_90": 3.646409,
+          "xg_per_90": 0.192265,
+          "xa_per_90": 0.034807,
+          "goals_per_90": 0.0,
+          "assists_per_90": 0.0,
+          "start_rate": 0.081081
         },
         "current_form": {
-          "points_per_90": 3.185841,
-          "recent_3_points": 2.666667,
-          "recent_3_minutes": 75.333333,
-          "recent_3_xg": 0.02,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 3.32,
-          "influence_per_90": 22.72,
-          "creativity_per_90": 5.42,
-          "threat_per_90": 5.0,
-          "bps_per_90": 6.669565,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.037685
+          "points_per_90": 2.093023,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 86.0,
+          "recent_3_xg": 0.056667,
+          "recent_3_xa": 0.013333,
+          "ict_index_per_90": 5.198462,
+          "influence_per_90": 21.330256,
+          "creativity_per_90": 12.937436,
+          "threat_per_90": 18.0,
+          "bps_per_90": 26.805128,
+          "bonus_per_90": 0.4,
+          "xgi_per_90": 0.163636
         },
         "current_club": {
-          "points_per_90": 3.378888,
-          "xg_per_90": 0.059159,
-          "xa_per_90": 0.057628,
-          "start_rate": 0.864865
+          "points_per_90": 3.646409,
+          "xg_per_90": 0.192265,
+          "xa_per_90": 0.034807,
+          "start_rate": 0.081081
         },
         "team_attack": {
           "xg_for_per_90": 1.273,
@@ -17738,13 +17890,89 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 42.959599,
+        "expected_minutes": 62.356811,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "name": "Branthwaite",
+      "prediction": 3.110734,
+      "price": 5.5,
+      "ownership": 2.2,
+      "position": "Defender",
+      "team": "",
+      "fixture_home": "Everton",
+      "fixture_away": "Aston Villa",
+      "prediction_std": 2.377655,
+      "prediction_p10": 0.545455,
+      "prediction_p90": 6.448214,
+      "prediction_range": 5.90276,
+      "confidence": "low",
+      "fixture_difficulty": 3,
+      "expected_minutes": 68.912472,
+      "start_probability": 0.745889,
+      "sixty_probability": 0.721254,
+      "fixture_context": {
+        "opponent": "Aston Villa",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 3.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.273,
+        "team_xg_against_per90": 1.762,
+        "opponent_xg_for_per90": 1.87,
+        "opponent_xg_against_per90": 1.386,
+        "fixture_attack_mismatch": -0.113,
+        "fixture_defence_mismatch": 0.108,
+        "fixture_xg_environment": 3.143
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 3.368243,
+          "xg_per_90": 0.039781,
+          "xa_per_90": 0.027584,
+          "goals_per_90": 0.069305,
+          "assists_per_90": 0.041583,
+          "start_rate": 0.313364
+        },
+        "current_form": {
+          "points_per_90": 3.432203,
+          "recent_3_points": 3.0,
+          "recent_3_minutes": 78.666667,
+          "recent_3_xg": 0.073333,
+          "recent_3_xa": 0.013333,
+          "ict_index_per_90": 3.08,
+          "influence_per_90": 20.48,
+          "creativity_per_90": 5.26,
+          "threat_per_90": 5.0,
+          "bps_per_90": 8.192857,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.060577
+        },
+        "current_club": {
+          "points_per_90": 3.368243,
+          "xg_per_90": 0.039781,
+          "xa_per_90": 0.027584,
+          "start_rate": 0.313364
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.273,
+          "goals_for_per_90": 1.0
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.386,
+          "goals_against_per_90": 1.2
+        },
+        "expected_minutes": 68.912472,
+        "home_away": "home",
+        "fixture_environment": 3.143
+      }
+    },
+    {
+      "rank": 9,
       "name": "McGinn",
       "prediction": 2.991559,
       "price": 5.3,
@@ -17820,7 +18048,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 10,
       "name": "Mbaye",
       "prediction": 2.96314,
       "price": 6.0,
@@ -17896,24 +18124,100 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 11,
+      "name": "Barry",
+      "prediction": 2.874935,
+      "price": 5.6,
+      "ownership": 8.3,
+      "position": "Forward",
+      "team": "",
+      "fixture_home": "Everton",
+      "fixture_away": "Aston Villa",
+      "prediction_std": 2.637007,
+      "prediction_p10": 0.25,
+      "prediction_p90": 6.603158,
+      "prediction_range": 6.353158,
+      "confidence": "low",
+      "fixture_difficulty": 3,
+      "expected_minutes": 50.704107,
+      "start_probability": 0.612625,
+      "sixty_probability": 0.637278,
+      "fixture_context": {
+        "opponent": "Aston Villa",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 3.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.273,
+        "team_xg_against_per90": 1.762,
+        "opponent_xg_for_per90": 1.87,
+        "opponent_xg_against_per90": 1.386,
+        "fixture_attack_mismatch": -0.113,
+        "fixture_defence_mismatch": 0.108,
+        "fixture_xg_environment": 3.143
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 4.61157,
+          "xg_per_90": 0.403636,
+          "xa_per_90": 0.021818,
+          "goals_per_90": 0.396694,
+          "assists_per_90": 0.0,
+          "start_rate": 0.540541
+        },
+        "current_form": {
+          "points_per_90": 2.465753,
+          "recent_3_points": 1.333333,
+          "recent_3_minutes": 48.666667,
+          "recent_3_xg": 0.246667,
+          "recent_3_xa": 0.003333,
+          "ict_index_per_90": 0.66,
+          "influence_per_90": 0.0,
+          "creativity_per_90": 4.082991,
+          "threat_per_90": 4.6,
+          "bps_per_90": 6.141349,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.259732
+        },
+        "current_club": {
+          "points_per_90": 4.61157,
+          "xg_per_90": 0.403636,
+          "xa_per_90": 0.021818,
+          "start_rate": 0.540541
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.273,
+          "goals_for_per_90": 1.0
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.386,
+          "goals_against_per_90": 1.2
+        },
+        "expected_minutes": 50.704107,
+        "home_away": "home",
+        "fixture_environment": 3.143
+      }
+    },
+    {
+      "rank": 12,
       "name": "Mykolenko",
-      "prediction": 2.845814,
+      "prediction": 2.736499,
       "price": 4.4,
-      "ownership": 1.9,
+      "ownership": 1.8,
       "position": "Defender",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.365956,
-      "prediction_p10": 0.222222,
-      "prediction_p90": 6.507143,
-      "prediction_range": 6.284921,
+      "prediction_std": 2.27574,
+      "prediction_p10": 0.354762,
+      "prediction_p90": 6.364773,
+      "prediction_range": 6.010011,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 46.466633,
-      "start_probability": 0.577267,
-      "sixty_probability": 0.406456,
+      "expected_minutes": 81.671899,
+      "start_probability": 0.954241,
+      "sixty_probability": 0.906173,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -17939,18 +18243,18 @@
           "start_rate": 0.654545
         },
         "current_form": {
-          "points_per_90": 2.389381,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 75.333333,
+          "points_per_90": 2.333333,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.05,
-          "recent_3_xa": 0.07,
+          "recent_3_xa": 0.103333,
           "ict_index_per_90": 2.91253,
           "influence_per_90": 14.532048,
           "creativity_per_90": 11.408193,
           "threat_per_90": 3.0,
-          "bps_per_90": 5.506757,
+          "bps_per_90": 9.60241,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.099248
+          "xgi_per_90": 0.109707
         },
         "current_club": {
           "points_per_90": 3.177295,
@@ -17966,13 +18270,13 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 46.466633,
+        "expected_minutes": 81.671899,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 9,
+      "rank": 13,
       "name": "Madjo",
       "prediction": 2.654237,
       "price": 5.3,
@@ -18048,24 +18352,24 @@
       }
     },
     {
-      "rank": 10,
-      "name": "Pickford",
-      "prediction": 2.525283,
+      "rank": 14,
+      "name": "George",
+      "prediction": 2.532078,
       "price": 5.4,
-      "ownership": 7.1,
-      "position": "Goalkeeper",
+      "ownership": 0.3,
+      "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.245038,
-      "prediction_p10": 0.284416,
-      "prediction_p90": 5.755,
-      "prediction_range": 5.470584,
+      "prediction_std": 2.083065,
+      "prediction_p10": 0.428571,
+      "prediction_p90": 5.51,
+      "prediction_range": 5.081429,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 51.458945,
-      "start_probability": 0.591551,
-      "sixty_probability": 0.577239,
+      "expected_minutes": 47.092176,
+      "start_probability": 0.566351,
+      "sixty_probability": 0.525209,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -18083,32 +18387,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 3.656765,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.004422,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.004843,
-          "start_rate": 0.617512
+          "points_per_90": 5.76,
+          "xg_per_90": 0.1458,
+          "xa_per_90": 0.2592,
+          "goals_per_90": 0.18,
+          "assists_per_90": 0.18,
+          "start_rate": 0.030303
         },
         "current_form": {
-          "points_per_90": 3.185841,
-          "recent_3_points": 2.666667,
-          "recent_3_minutes": 75.333333,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 2.04,
-          "influence_per_90": 18.2,
-          "creativity_per_90": 2.02,
-          "threat_per_90": 0.0,
-          "bps_per_90": 11.4,
+          "points_per_90": 3.061224,
+          "recent_3_points": 1.666667,
+          "recent_3_minutes": 49.0,
+          "recent_3_xg": 0.046667,
+          "recent_3_xa": 0.12,
+          "ict_index_per_90": 6.62,
+          "influence_per_90": 11.493333,
+          "creativity_per_90": 33.526667,
+          "threat_per_90": 20.666667,
+          "bps_per_90": 18.766667,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.022167
+          "xgi_per_90": 0.225
         },
         "current_club": {
-          "points_per_90": 3.656765,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.004422,
-          "start_rate": 0.617512
+          "points_per_90": 5.469613,
+          "xg_per_90": 0.144199,
+          "xa_per_90": 0.546961,
+          "start_rate": 0.076923
         },
         "team_attack": {
           "xg_for_per_90": 1.273,
@@ -18118,30 +18422,30 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 51.458945,
+        "expected_minutes": 47.092176,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 11,
+      "rank": 15,
       "name": "O'Brien",
-      "prediction": 2.514705,
+      "prediction": 2.50066,
       "price": 4.8,
       "ownership": 0.3,
       "position": "Defender",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.358876,
-      "prediction_p10": 0.131765,
-      "prediction_p90": 6.0,
-      "prediction_range": 5.868235,
+      "prediction_std": 2.216708,
+      "prediction_p10": 0.247222,
+      "prediction_p90": 5.91,
+      "prediction_range": 5.662778,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 71.454714,
-      "start_probability": 0.73802,
-      "sixty_probability": 0.739181,
+      "expected_minutes": 70.613217,
+      "start_probability": 0.795697,
+      "sixty_probability": 0.694825,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -18167,18 +18471,18 @@
           "start_rate": 0.45045
         },
         "current_form": {
-          "points_per_90": 2.983425,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 60.333333,
+          "points_per_90": 2.8,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 75.0,
           "recent_3_xg": 0.023333,
           "recent_3_xa": 0.006667,
           "ict_index_per_90": 4.55,
           "influence_per_90": 9.1,
           "creativity_per_90": 2.3,
           "threat_per_90": 34.0,
-          "bps_per_90": 4.282609,
+          "bps_per_90": 6.5,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.035841
+          "xgi_per_90": 0.03
         },
         "current_club": {
           "points_per_90": 3.453142,
@@ -18194,30 +18498,30 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 71.454714,
+        "expected_minutes": 70.613217,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 12,
-      "name": "Branthwaite",
-      "prediction": 2.497672,
-      "price": 5.5,
-      "ownership": 2.2,
-      "position": "Defender",
+      "rank": 16,
+      "name": "Garner",
+      "prediction": 2.498467,
+      "price": 6.0,
+      "ownership": 0.2,
+      "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.262219,
-      "prediction_p10": 0.151795,
-      "prediction_p90": 5.835714,
-      "prediction_range": 5.683919,
+      "prediction_std": 2.318512,
+      "prediction_p10": 0.064286,
+      "prediction_p90": 6.122549,
+      "prediction_range": 6.058263,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 57.033159,
-      "start_probability": 0.5826,
-      "sixty_probability": 0.556559,
+      "expected_minutes": 66.57619,
+      "start_probability": 0.700828,
+      "sixty_probability": 0.651187,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -18235,32 +18539,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 3.368243,
-          "xg_per_90": 0.039781,
-          "xa_per_90": 0.027584,
-          "goals_per_90": 0.069305,
-          "assists_per_90": 0.041583,
-          "start_rate": 0.313364
+          "points_per_90": 3.158262,
+          "xg_per_90": 0.062224,
+          "xa_per_90": 0.114931,
+          "goals_per_90": 0.031373,
+          "assists_per_90": 0.104578,
+          "start_rate": 0.516484
         },
         "current_form": {
-          "points_per_90": 3.584071,
-          "recent_3_points": 3.0,
-          "recent_3_minutes": 75.333333,
-          "recent_3_xg": 0.073333,
-          "recent_3_xa": 0.013333,
-          "ict_index_per_90": 3.08,
-          "influence_per_90": 20.48,
-          "creativity_per_90": 5.26,
-          "threat_per_90": 5.0,
-          "bps_per_90": 7.06087,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.062069
+          "points_per_90": 3.0,
+          "recent_3_points": 2.0,
+          "recent_3_minutes": 60.0,
+          "recent_3_xg": 0.036667,
+          "recent_3_xa": 0.05,
+          "ict_index_per_90": 3.7,
+          "influence_per_90": 16.45,
+          "creativity_per_90": 18.825,
+          "threat_per_90": 1.75,
+          "bps_per_90": 19.25,
+          "bonus_per_90": 0.25,
+          "xgi_per_90": 0.1775
         },
         "current_club": {
-          "points_per_90": 3.368243,
-          "xg_per_90": 0.039781,
-          "xa_per_90": 0.027584,
-          "start_rate": 0.313364
+          "points_per_90": 3.158262,
+          "xg_per_90": 0.062224,
+          "xa_per_90": 0.114931,
+          "start_rate": 0.657343
         },
         "team_attack": {
           "xg_for_per_90": 1.273,
@@ -18270,13 +18574,13 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 57.033159,
+        "expected_minutes": 66.57619,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 13,
+      "rank": 17,
       "name": "Buendía",
       "prediction": 2.487906,
       "price": 5.6,
@@ -18352,159 +18656,7 @@
       }
     },
     {
-      "rank": 14,
-      "name": "Armstrong",
-      "prediction": 2.481486,
-      "price": 5.0,
-      "ownership": 0.2,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Everton",
-      "fixture_away": "Aston Villa",
-      "prediction_std": 2.252152,
-      "prediction_p10": 0.164286,
-      "prediction_p90": 5.617778,
-      "prediction_range": 5.453492,
-      "confidence": "low",
-      "fixture_difficulty": 3,
-      "expected_minutes": 70.927483,
-      "start_probability": 0.819583,
-      "sixty_probability": 0.773813,
-      "fixture_context": {
-        "opponent": "Aston Villa",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 3.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.273,
-        "team_xg_against_per90": 1.762,
-        "opponent_xg_for_per90": 1.87,
-        "opponent_xg_against_per90": 1.386,
-        "fixture_attack_mismatch": -0.113,
-        "fixture_defence_mismatch": 0.108,
-        "fixture_xg_environment": 3.143
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 3.646409,
-          "xg_per_90": 0.192265,
-          "xa_per_90": 0.034807,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.0,
-          "start_rate": 0.081081
-        },
-        "current_form": {
-          "points_per_90": 2.523364,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 71.333333,
-          "recent_3_xg": 0.02,
-          "recent_3_xa": 0.013333,
-          "ict_index_per_90": 5.198462,
-          "influence_per_90": 21.330256,
-          "creativity_per_90": 12.937436,
-          "threat_per_90": 18.0,
-          "bps_per_90": 25.979041,
-          "bonus_per_90": 0.4,
-          "xgi_per_90": 0.154196
-        },
-        "current_club": {
-          "points_per_90": 3.646409,
-          "xg_per_90": 0.192265,
-          "xa_per_90": 0.034807,
-          "start_rate": 0.081081
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.273,
-          "goals_for_per_90": 1.0
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.386,
-          "goals_against_per_90": 1.2
-        },
-        "expected_minutes": 70.927483,
-        "home_away": "home",
-        "fixture_environment": 3.143
-      }
-    },
-    {
-      "rank": 15,
-      "name": "Johnson",
-      "prediction": 2.46612,
-      "price": 5.7,
-      "ownership": 0.1,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Everton",
-      "fixture_away": "Aston Villa",
-      "prediction_std": 2.429626,
-      "prediction_p10": 0.141071,
-      "prediction_p90": 6.333333,
-      "prediction_range": 6.192262,
-      "confidence": "low",
-      "fixture_difficulty": 3,
-      "expected_minutes": 47.756325,
-      "start_probability": 0.572022,
-      "sixty_probability": 0.44295,
-      "fixture_context": {
-        "opponent": "Aston Villa",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 3.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.273,
-        "team_xg_against_per90": 1.762,
-        "opponent_xg_for_per90": 1.87,
-        "opponent_xg_against_per90": 1.386,
-        "fixture_attack_mismatch": -0.113,
-        "fixture_defence_mismatch": 0.108,
-        "fixture_xg_environment": 3.143
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 4.494892,
-          "xg_per_90": 0.278621,
-          "xa_per_90": 0.091247,
-          "goals_per_90": 0.255392,
-          "assists_per_90": 0.23496,
-          "start_rate": 0.591837
-        },
-        "current_form": {
-          "points_per_90": 2.926829,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 41.0,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 8.509615,
-          "influence_per_90": 12.0,
-          "creativity_per_90": 2.971154,
-          "threat_per_90": 71.25,
-          "bps_per_90": 43.692308,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.075573
-        },
-        "current_club": {
-          "points_per_90": 2.536443,
-          "xg_per_90": 0.125073,
-          "xa_per_90": 0.076093,
-          "start_rate": 0.705882
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.273,
-          "goals_for_per_90": 1.0
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.386,
-          "goals_against_per_90": 1.2
-        },
-        "expected_minutes": 47.756325,
-        "home_away": "home",
-        "fixture_environment": 3.143
-      }
-    },
-    {
-      "rank": 16,
+      "rank": 18,
       "name": "Goretzka",
       "prediction": 2.459687,
       "price": 5.9,
@@ -18580,24 +18732,24 @@
       }
     },
     {
-      "rank": 17,
-      "name": "George",
-      "prediction": 2.447932,
-      "price": 5.4,
-      "ownership": 0.3,
+      "rank": 19,
+      "name": "Johnson",
+      "prediction": 2.436277,
+      "price": 5.7,
+      "ownership": 0.1,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.150925,
-      "prediction_p10": 0.33,
-      "prediction_p90": 5.805714,
-      "prediction_range": 5.475714,
+      "prediction_std": 2.399715,
+      "prediction_p10": 0.141071,
+      "prediction_p90": 6.145833,
+      "prediction_range": 6.004762,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 45.901538,
-      "start_probability": 0.476418,
-      "sixty_probability": 0.437927,
+      "expected_minutes": 47.756325,
+      "start_probability": 0.572022,
+      "sixty_probability": 0.44295,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -18615,32 +18767,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 5.76,
-          "xg_per_90": 0.1458,
-          "xa_per_90": 0.2592,
-          "goals_per_90": 0.18,
-          "assists_per_90": 0.18,
-          "start_rate": 0.030303
+          "points_per_90": 4.494892,
+          "xg_per_90": 0.278621,
+          "xa_per_90": 0.091247,
+          "goals_per_90": 0.255392,
+          "assists_per_90": 0.23496,
+          "start_rate": 0.591837
         },
         "current_form": {
-          "points_per_90": 2.666667,
+          "points_per_90": 2.926829,
           "recent_3_points": 1.333333,
-          "recent_3_minutes": 45.0,
-          "recent_3_xg": 0.046667,
-          "recent_3_xa": 0.12,
-          "ict_index_per_90": 8.275,
-          "influence_per_90": 14.366667,
-          "creativity_per_90": 41.908333,
-          "threat_per_90": 25.833333,
-          "bps_per_90": 17.833333,
+          "recent_3_minutes": 41.0,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.0,
+          "ict_index_per_90": 8.509615,
+          "influence_per_90": 12.0,
+          "creativity_per_90": 2.971154,
+          "threat_per_90": 71.25,
+          "bps_per_90": 43.192308,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.235714
+          "xgi_per_90": 0.075573
         },
         "current_club": {
-          "points_per_90": 5.469613,
-          "xg_per_90": 0.144199,
-          "xa_per_90": 0.546961,
-          "start_rate": 0.076923
+          "points_per_90": 2.536443,
+          "xg_per_90": 0.125073,
+          "xa_per_90": 0.076093,
+          "start_rate": 0.705882
         },
         "team_attack": {
           "xg_for_per_90": 1.273,
@@ -18650,17 +18802,17 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 45.901538,
+        "expected_minutes": 47.756325,
         "home_away": "home",
         "fixture_environment": 3.143
       }
     },
     {
-      "rank": 18,
+      "rank": 20,
       "name": "Alysson",
       "prediction": 2.402787,
       "price": 5.1,
-      "ownership": 4.2,
+      "ownership": 4.3,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
@@ -18732,87 +18884,11 @@
       }
     },
     {
-      "rank": 19,
-      "name": "Barry",
-      "prediction": 2.39429,
-      "price": 5.6,
-      "ownership": 8.4,
-      "position": "Forward",
-      "team": "",
-      "fixture_home": "Everton",
-      "fixture_away": "Aston Villa",
-      "prediction_std": 2.452408,
-      "prediction_p10": 0.278571,
-      "prediction_p90": 5.7,
-      "prediction_range": 5.421429,
-      "confidence": "low",
-      "fixture_difficulty": 3,
-      "expected_minutes": 37.296389,
-      "start_probability": 0.305293,
-      "sixty_probability": 0.35725,
-      "fixture_context": {
-        "opponent": "Aston Villa",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 3.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.273,
-        "team_xg_against_per90": 1.762,
-        "opponent_xg_for_per90": 1.87,
-        "opponent_xg_against_per90": 1.386,
-        "fixture_attack_mismatch": -0.113,
-        "fixture_defence_mismatch": 0.108,
-        "fixture_xg_environment": 3.143
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 4.61157,
-          "xg_per_90": 0.403636,
-          "xa_per_90": 0.021818,
-          "goals_per_90": 0.396694,
-          "assists_per_90": 0.0,
-          "start_rate": 0.540541
-        },
-        "current_form": {
-          "points_per_90": 3.529412,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 34.0,
-          "recent_3_xg": 0.216667,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 0.66,
-          "influence_per_90": 0.0,
-          "creativity_per_90": 4.082991,
-          "threat_per_90": 4.6,
-          "bps_per_90": 60.541349,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.272835
-        },
-        "current_club": {
-          "points_per_90": 4.61157,
-          "xg_per_90": 0.403636,
-          "xa_per_90": 0.021818,
-          "start_rate": 0.540541
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.273,
-          "goals_for_per_90": 1.0
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.386,
-          "goals_against_per_90": 1.2
-        },
-        "expected_minutes": 37.296389,
-        "home_away": "home",
-        "fixture_environment": 3.143
-      }
-    },
-    {
-      "rank": 20,
+      "rank": 21,
       "name": "Maatsen",
       "prediction": 2.365165,
       "price": 4.4,
-      "ownership": 0.7,
+      "ownership": 0.8,
       "position": "Defender",
       "team": "",
       "fixture_home": "Everton",
@@ -18884,100 +18960,24 @@
       }
     },
     {
-      "rank": 21,
-      "name": "Garner",
-      "prediction": 2.350561,
-      "price": 6.0,
-      "ownership": 0.2,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Everton",
-      "fixture_away": "Aston Villa",
-      "prediction_std": 2.406776,
-      "prediction_p10": 0.0,
-      "prediction_p90": 6.104286,
-      "prediction_range": 6.104286,
-      "confidence": "low",
-      "fixture_difficulty": 3,
-      "expected_minutes": 38.807934,
-      "start_probability": 0.419808,
-      "sixty_probability": 0.435554,
-      "fixture_context": {
-        "opponent": "Aston Villa",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 3.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.273,
-        "team_xg_against_per90": 1.762,
-        "opponent_xg_for_per90": 1.87,
-        "opponent_xg_against_per90": 1.386,
-        "fixture_attack_mismatch": -0.113,
-        "fixture_defence_mismatch": 0.108,
-        "fixture_xg_environment": 3.143
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 3.158262,
-          "xg_per_90": 0.062224,
-          "xa_per_90": 0.114931,
-          "goals_per_90": 0.031373,
-          "assists_per_90": 0.104578,
-          "start_rate": 0.516484
-        },
-        "current_form": {
-          "points_per_90": 2.647059,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 45.333333,
-          "recent_3_xg": 0.02,
-          "recent_3_xa": 0.006667,
-          "ict_index_per_90": 3.7,
-          "influence_per_90": 16.45,
-          "creativity_per_90": 18.825,
-          "threat_per_90": 1.75,
-          "bps_per_90": 20.141304,
-          "bonus_per_90": 0.25,
-          "xgi_per_90": 0.150949
-        },
-        "current_club": {
-          "points_per_90": 3.158262,
-          "xg_per_90": 0.062224,
-          "xa_per_90": 0.114931,
-          "start_rate": 0.657343
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.273,
-          "goals_for_per_90": 1.0
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.386,
-          "goals_against_per_90": 1.2
-        },
-        "expected_minutes": 38.807934,
-        "home_away": "home",
-        "fixture_environment": 3.143
-      }
-    },
-    {
       "rank": 22,
       "name": "Grealish",
-      "prediction": 2.14359,
+      "prediction": 2.264197,
       "price": 6.5,
       "ownership": 0.3,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 1.972189,
-      "prediction_p10": 0.165385,
-      "prediction_p90": 5.0125,
-      "prediction_range": 4.847115,
+      "prediction_std": 2.224671,
+      "prediction_p10": 0.142857,
+      "prediction_p90": 5.290476,
+      "prediction_range": 5.147619,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 45.314833,
-      "start_probability": 0.408501,
-      "sixty_probability": 0.367081,
+      "expected_minutes": 63.995668,
+      "start_probability": 0.687528,
+      "sixty_probability": 0.666963,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -19003,18 +19003,18 @@
           "start_rate": 0.231481
         },
         "current_form": {
-          "points_per_90": 1.978022,
+          "points_per_90": 1.333333,
           "recent_3_points": 0.666667,
-          "recent_3_minutes": 30.333333,
+          "recent_3_minutes": 45.0,
           "recent_3_xg": 0.043333,
-          "recent_3_xa": 0.023333,
+          "recent_3_xa": 0.026667,
           "ict_index_per_90": 2.620161,
           "influence_per_90": 4.412903,
           "creativity_per_90": 17.1,
           "threat_per_90": 4.5,
-          "bps_per_90": 80.040323,
+          "bps_per_90": 16.040323,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.118182
+          "xgi_per_90": 0.100413
         },
         "current_club": {
           "points_per_90": 4.370006,
@@ -19030,7 +19030,7 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 45.314833,
+        "expected_minutes": 63.995668,
         "home_away": "home",
         "fixture_environment": 3.143
       }
@@ -19038,22 +19038,22 @@
     {
       "rank": 23,
       "name": "Alcaraz",
-      "prediction": 2.084681,
+      "prediction": 2.251876,
       "price": 4.7,
       "ownership": 0.1,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Everton",
       "fixture_away": "Aston Villa",
-      "prediction_std": 2.061253,
-      "prediction_p10": 0.181818,
-      "prediction_p90": 5.44127,
-      "prediction_range": 5.259452,
+      "prediction_std": 2.054742,
+      "prediction_p10": 0.4,
+      "prediction_p90": 5.129167,
+      "prediction_range": 4.729167,
       "confidence": "low",
       "fixture_difficulty": 3,
-      "expected_minutes": 38.177744,
-      "start_probability": 0.50104,
-      "sixty_probability": 0.402138,
+      "expected_minutes": 49.901482,
+      "start_probability": 0.533613,
+      "sixty_probability": 0.498438,
       "fixture_context": {
         "opponent": "Aston Villa",
         "is_home": true,
@@ -19079,18 +19079,18 @@
           "start_rate": 0.173333
         },
         "current_form": {
-          "points_per_90": 3.125,
-          "recent_3_points": 1.666667,
-          "recent_3_minutes": 48.0,
-          "recent_3_xg": 0.25,
-          "recent_3_xa": 0.02,
+          "points_per_90": 6.223404,
+          "recent_3_points": 4.333333,
+          "recent_3_minutes": 62.666667,
+          "recent_3_xg": 0.273333,
+          "recent_3_xa": 0.023333,
           "ict_index_per_90": 6.72619,
           "influence_per_90": 20.363095,
           "creativity_per_90": 21.863095,
           "threat_per_90": 24.672619,
-          "bps_per_90": 13.695652,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.547368
+          "bps_per_90": 19.25,
+          "bonus_per_90": 0.5,
+          "xgi_per_90": 0.468837
         },
         "current_club": {
           "points_per_90": 4.468531,
@@ -19106,7 +19106,7 @@
           "xg_against_per_90": 1.386,
           "goals_against_per_90": 1.2
         },
-        "expected_minutes": 38.177744,
+        "expected_minutes": 49.901482,
         "home_away": "home",
         "fixture_environment": 3.143
       }
@@ -19797,6 +19797,82 @@
     },
     {
       "rank": 33,
+      "name": "Keane",
+      "prediction": 1.251741,
+      "price": 4.6,
+      "ownership": 0.5,
+      "position": "Defender",
+      "team": "",
+      "fixture_home": "Everton",
+      "fixture_away": "Aston Villa",
+      "prediction_std": 1.418594,
+      "prediction_p10": 0.0,
+      "prediction_p90": 3.228571,
+      "prediction_range": 3.228571,
+      "confidence": "medium",
+      "fixture_difficulty": 3,
+      "expected_minutes": 21.696542,
+      "start_probability": 0.216538,
+      "sixty_probability": 0.17649,
+      "fixture_context": {
+        "opponent": "Aston Villa",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 3.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.273,
+        "team_xg_against_per90": 1.762,
+        "opponent_xg_for_per90": 1.87,
+        "opponent_xg_against_per90": 1.386,
+        "fixture_attack_mismatch": -0.113,
+        "fixture_defence_mismatch": 0.108,
+        "fixture_xg_environment": 3.143
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 3.818549,
+          "xg_per_90": 0.040437,
+          "xa_per_90": 0.009958,
+          "goals_per_90": 0.121224,
+          "assists_per_90": 0.051953,
+          "start_rate": 0.24424
+        },
+        "current_form": {
+          "points_per_90": 2.727273,
+          "recent_3_points": 0.333333,
+          "recent_3_minutes": 11.0,
+          "recent_3_xg": 0.013333,
+          "recent_3_xa": 0.026667,
+          "ict_index_per_90": 0.0,
+          "influence_per_90": 0.0,
+          "creativity_per_90": 0.0,
+          "threat_per_90": 0.0,
+          "bps_per_90": 16.363636,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.327273
+        },
+        "current_club": {
+          "points_per_90": 3.818549,
+          "xg_per_90": 0.040437,
+          "xa_per_90": 0.009958,
+          "start_rate": 0.24424
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.273,
+          "goals_for_per_90": 1.0
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.386,
+          "goals_against_per_90": 1.2
+        },
+        "expected_minutes": 21.696542,
+        "home_away": "home",
+        "fixture_environment": 3.143
+      }
+    },
+    {
+      "rank": 34,
       "name": "Garnacho",
       "prediction": 1.196775,
       "price": 5.6,
@@ -19872,7 +19948,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Röhl",
       "prediction": 1.196063,
       "price": 4.9,
@@ -19948,7 +20024,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Dibling",
       "prediction": 0.961431,
       "price": 5.3,
@@ -20024,7 +20100,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Beto",
       "prediction": 0.684928,
       "price": 5.4,
@@ -20100,7 +20176,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "George Hemmings",
       "prediction": 0.514286,
       "price": 4.2,
@@ -20176,7 +20252,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Nørgaard",
       "prediction": 0.48423,
       "price": 4.8,
@@ -20252,7 +20328,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Ruggeri",
       "prediction": 0.472108,
       "price": 4.3,
@@ -20328,7 +20404,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Bailey",
       "prediction": 0.456597,
       "price": 5.4,
@@ -20404,7 +20480,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Watkins",
       "prediction": 0.454694,
       "price": 7.8,
@@ -20480,7 +20556,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Abraham",
       "prediction": 0.437029,
       "price": 5.5,
@@ -20556,7 +20632,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Digne",
       "prediction": 0.328071,
       "price": 4.5,
@@ -20632,7 +20708,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "M.Bizot",
       "prediction": 0.324187,
       "price": 4.4,
@@ -20708,7 +20784,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Travers",
       "prediction": 0.263398,
       "price": 5.0,
@@ -20784,7 +20860,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Maitland-Niles",
       "prediction": 0.247841,
       "price": 4.3,
@@ -20860,7 +20936,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Lindelöf",
       "prediction": 0.216801,
       "price": 4.5,
@@ -20932,82 +21008,6 @@
         },
         "expected_minutes": 4.991866,
         "home_away": "away",
-        "fixture_environment": 3.143
-      }
-    },
-    {
-      "rank": 48,
-      "name": "Keane",
-      "prediction": 0.169755,
-      "price": 4.6,
-      "ownership": 0.5,
-      "position": "Defender",
-      "team": "",
-      "fixture_home": "Everton",
-      "fixture_away": "Aston Villa",
-      "prediction_std": 0.413536,
-      "prediction_p10": 0.0,
-      "prediction_p90": 0.6,
-      "prediction_range": 0.6,
-      "confidence": "high",
-      "fixture_difficulty": 3,
-      "expected_minutes": 1.060919,
-      "start_probability": 0.013572,
-      "sixty_probability": 0.017925,
-      "fixture_context": {
-        "opponent": "Aston Villa",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 3.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.273,
-        "team_xg_against_per90": 1.762,
-        "opponent_xg_for_per90": 1.87,
-        "opponent_xg_against_per90": 1.386,
-        "fixture_attack_mismatch": -0.113,
-        "fixture_defence_mismatch": 0.108,
-        "fixture_xg_environment": 3.143
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 3.818549,
-          "xg_per_90": 0.040437,
-          "xa_per_90": 0.009958,
-          "goals_per_90": 0.121224,
-          "assists_per_90": 0.051953,
-          "start_rate": 0.24424
-        },
-        "current_form": {
-          "points_per_90": null,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 0.0,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 0.0,
-          "influence_per_90": 0.0,
-          "creativity_per_90": 0.0,
-          "threat_per_90": 0.0,
-          "bps_per_90": 0.0,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": null
-        },
-        "current_club": {
-          "points_per_90": 3.818549,
-          "xg_per_90": 0.040437,
-          "xa_per_90": 0.009958,
-          "start_rate": 0.24424
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.273,
-          "goals_for_per_90": 1.0
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.386,
-          "goals_against_per_90": 1.2
-        },
-        "expected_minutes": 1.060919,
-        "home_away": "home",
         "fixture_environment": 3.143
       }
     },
@@ -26258,14 +26258,14 @@
     {
       "rank": 55,
       "name": "J.Cuenca",
-      "prediction": 0.143902,
-      "price": 4.4,
+      "prediction": 0.133873,
+      "price": 4.3,
       "ownership": 0.0,
       "position": "Defender",
       "team": "",
       "fixture_home": "Fulham",
       "fixture_away": "Spurs",
-      "prediction_std": 0.394798,
+      "prediction_std": 0.341376,
       "prediction_p10": 0.0,
       "prediction_p90": 0.5,
       "prediction_range": 0.5,
@@ -29449,6 +29449,82 @@
     },
     {
       "rank": 25,
+      "name": "Grimes",
+      "prediction": 1.606067,
+      "price": 4.6,
+      "ownership": 0.1,
+      "position": "Midfielder",
+      "team": "",
+      "fixture_home": "Ipswich Town",
+      "fixture_away": "Coventry City",
+      "prediction_std": 1.811411,
+      "prediction_p10": 0.0,
+      "prediction_p90": 4.473529,
+      "prediction_range": 4.473529,
+      "confidence": "low",
+      "fixture_difficulty": 2,
+      "expected_minutes": 46.566157,
+      "start_probability": 0.343144,
+      "sixty_probability": 0.484932,
+      "fixture_context": {
+        "opponent": "Ipswich Town",
+        "is_home": false,
+        "team_strength": 2.0,
+        "opponent_strength": 2.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.181,
+        "team_xg_against_per90": 1.878,
+        "opponent_xg_for_per90": 0.887,
+        "opponent_xg_against_per90": 1.879,
+        "fixture_attack_mismatch": -0.698,
+        "fixture_defence_mismatch": -0.991,
+        "fixture_xg_environment": 2.068
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 0.0,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "goals_per_90": 0.0,
+          "assists_per_90": 0.0,
+          "start_rate": 0.0
+        },
+        "current_form": {
+          "points_per_90": 2.25,
+          "recent_3_points": 0.666667,
+          "recent_3_minutes": 26.666667,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.003333,
+          "ict_index_per_90": 0.0,
+          "influence_per_90": 0.0,
+          "creativity_per_90": 1.575,
+          "threat_per_90": 0.0,
+          "bps_per_90": 3.375,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.01125
+        },
+        "current_club": {
+          "points_per_90": 0.0,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "start_rate": 0.0
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.181,
+          "goals_for_per_90": 1.2
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.879,
+          "goals_against_per_90": 2.0
+        },
+        "expected_minutes": 46.566157,
+        "home_away": "away",
+        "fixture_environment": 2.068
+      }
+    },
+    {
+      "rank": 26,
       "name": "Rushworth",
       "prediction": 1.60266,
       "price": 4.4,
@@ -29524,7 +29600,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Akpom",
       "prediction": 1.586833,
       "price": 4.9,
@@ -29596,82 +29672,6 @@
         },
         "expected_minutes": 18.080659,
         "home_away": "home",
-        "fixture_environment": 2.068
-      }
-    },
-    {
-      "rank": 27,
-      "name": "Grimes",
-      "prediction": 1.554607,
-      "price": 4.7,
-      "ownership": 0.1,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Ipswich Town",
-      "fixture_away": "Coventry City",
-      "prediction_std": 1.770103,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.404444,
-      "prediction_range": 4.404444,
-      "confidence": "low",
-      "fixture_difficulty": 2,
-      "expected_minutes": 46.566157,
-      "start_probability": 0.343144,
-      "sixty_probability": 0.484932,
-      "fixture_context": {
-        "opponent": "Ipswich Town",
-        "is_home": false,
-        "team_strength": 2.0,
-        "opponent_strength": 2.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.181,
-        "team_xg_against_per90": 1.878,
-        "opponent_xg_for_per90": 0.887,
-        "opponent_xg_against_per90": 1.879,
-        "fixture_attack_mismatch": -0.698,
-        "fixture_defence_mismatch": -0.991,
-        "fixture_xg_environment": 2.068
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 0.0,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.0,
-          "start_rate": 0.0
-        },
-        "current_form": {
-          "points_per_90": 2.25,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 26.666667,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 0.0,
-          "influence_per_90": 0.0,
-          "creativity_per_90": 1.575,
-          "threat_per_90": 0.0,
-          "bps_per_90": 3.375,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.01125
-        },
-        "current_club": {
-          "points_per_90": 0.0,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "start_rate": 0.0
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.181,
-          "goals_for_per_90": 1.2
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.879,
-          "goals_against_per_90": 2.0
-        },
-        "expected_minutes": 46.566157,
-        "home_away": "away",
         "fixture_environment": 2.068
       }
     },
@@ -33250,22 +33250,22 @@
     {
       "rank": 2,
       "name": "Calvert-Lewin",
-      "prediction": 4.250779,
+      "prediction": 4.950775,
       "price": 6.6,
-      "ownership": 33.4,
+      "ownership": 33.5,
       "position": "Forward",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 3.165779,
-      "prediction_p10": 0.922436,
-      "prediction_p90": 8.678571,
-      "prediction_range": 7.756136,
+      "prediction_std": 3.451951,
+      "prediction_p10": 1.22,
+      "prediction_p90": 10.011111,
+      "prediction_range": 8.791111,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 38.72153,
-      "start_probability": 0.462084,
-      "sixty_probability": 0.411761,
+      "expected_minutes": 77.589947,
+      "start_probability": 0.930704,
+      "sixty_probability": 0.898204,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -33291,18 +33291,18 @@
           "start_rate": 0.386047
         },
         "current_form": {
-          "points_per_90": 8.465347,
-          "recent_3_points": 6.333333,
-          "recent_3_minutes": 67.333333,
-          "recent_3_xg": 0.7,
+          "points_per_90": 7.317073,
+          "recent_3_points": 6.666667,
+          "recent_3_minutes": 82.0,
+          "recent_3_xg": 0.72,
           "recent_3_xa": 0.013333,
           "ict_index_per_90": 6.863636,
           "influence_per_90": 25.421818,
           "creativity_per_90": 11.150909,
           "threat_per_90": 32.018182,
-          "bps_per_90": 34.150988,
-          "bonus_per_90": 1.773913,
-          "xgi_per_90": 1.239267
+          "bps_per_90": 27.872727,
+          "bonus_per_90": 1.2,
+          "xgi_per_90": 1.123944
         },
         "current_club": {
           "points_per_90": 4.705423,
@@ -33318,106 +33318,30 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 38.72153,
+        "expected_minutes": 77.589947,
         "home_away": "home",
         "fixture_environment": 3.531
       }
     },
     {
       "rank": 3,
-      "name": "Elvedi",
-      "prediction": 4.191048,
-      "price": 4.6,
-      "ownership": 2.4,
-      "position": "Defender",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 3.237631,
-      "prediction_p10": 0.3,
-      "prediction_p90": 9.156643,
-      "prediction_range": 8.856643,
-      "confidence": "low",
-      "fixture_difficulty": 5,
-      "expected_minutes": 50.558979,
-      "start_probability": 0.574002,
-      "sixty_probability": 0.571743,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 0.0,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.0,
-          "start_rate": 0.0
-        },
-        "current_form": {
-          "points_per_90": 7.570093,
-          "recent_3_points": 6.0,
-          "recent_3_minutes": 71.333333,
-          "recent_3_xg": 0.09,
-          "recent_3_xa": 0.003333,
-          "ict_index_per_90": 3.207692,
-          "influence_per_90": 23.627692,
-          "creativity_per_90": 1.375385,
-          "threat_per_90": 7.107692,
-          "bps_per_90": 24.391973,
-          "bonus_per_90": 0.461538,
-          "xgi_per_90": 0.089086
-        },
-        "current_club": {
-          "points_per_90": 0.0,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "start_rate": 0.0
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 50.558979,
-        "home_away": "home",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 4,
       "name": "Muharemović",
-      "prediction": 3.800057,
+      "prediction": 3.877709,
       "price": 5.6,
       "ownership": 18.1,
       "position": "Defender",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 2.83366,
-      "prediction_p10": 0.428571,
-      "prediction_p90": 7.901667,
-      "prediction_range": 7.473095,
+      "prediction_std": 2.694447,
+      "prediction_p10": 0.748333,
+      "prediction_p90": 7.677778,
+      "prediction_range": 6.929444,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 59.139553,
-      "start_probability": 0.516291,
-      "sixty_probability": 0.60243,
+      "expected_minutes": 74.602908,
+      "start_probability": 0.682173,
+      "sixty_probability": 0.812027,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -33443,18 +33367,18 @@
           "start_rate": 0.0
         },
         "current_form": {
-          "points_per_90": 3.185841,
-          "recent_3_points": 2.666667,
-          "recent_3_minutes": 75.333333,
+          "points_per_90": 3.0,
+          "recent_3_points": 3.0,
+          "recent_3_minutes": 90.0,
           "recent_3_xg": 0.013333,
-          "recent_3_xa": 0.01,
+          "recent_3_xa": 0.013333,
           "ict_index_per_90": 2.94,
           "influence_per_90": 15.24,
           "creativity_per_90": 3.8,
           "threat_per_90": 10.2,
-          "bps_per_90": 21.86087,
+          "bps_per_90": 18.4,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.110837
+          "xgi_per_90": 0.102
         },
         "current_club": {
           "points_per_90": 0.0,
@@ -33470,7 +33394,83 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 59.139553,
+        "expected_minutes": 74.602908,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 4,
+      "name": "Trafford",
+      "prediction": 3.590594,
+      "price": 5.3,
+      "ownership": 12.3,
+      "position": "Goalkeeper",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 2.650492,
+      "prediction_p10": 0.568831,
+      "prediction_p90": 7.579386,
+      "prediction_range": 7.010555,
+      "confidence": "low",
+      "fixture_difficulty": 5,
+      "expected_minutes": 65.375907,
+      "start_probability": 0.771794,
+      "sixty_probability": 0.754563,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 2.6,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.001333,
+          "goals_per_90": 0.0,
+          "assists_per_90": 0.0,
+          "start_rate": 0.29703
+        },
+        "current_form": {
+          "points_per_90": 3.333333,
+          "recent_3_points": 3.333333,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.003333,
+          "ict_index_per_90": 2.52,
+          "influence_per_90": 25.28,
+          "creativity_per_90": 0.0,
+          "threat_per_90": 0.0,
+          "bps_per_90": 24.0,
+          "bonus_per_90": 0.6,
+          "xgi_per_90": 0.002
+        },
+        "current_club": {
+          "points_per_90": 3.666667,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "start_rate": 0.046875
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 65.375907,
         "home_away": "home",
         "fixture_environment": 3.531
       }
@@ -33478,22 +33478,22 @@
     {
       "rank": 5,
       "name": "Longstaff",
-      "prediction": 3.426832,
+      "prediction": 3.357844,
       "price": 4.8,
       "ownership": 0.4,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 2.953837,
-      "prediction_p10": 0.309821,
-      "prediction_p90": 7.739161,
-      "prediction_range": 7.429339,
+      "prediction_std": 2.656678,
+      "prediction_p10": 0.580556,
+      "prediction_p90": 7.145238,
+      "prediction_range": 6.564683,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 59.492126,
-      "start_probability": 0.715877,
-      "sixty_probability": 0.657411,
+      "expected_minutes": 75.840591,
+      "start_probability": 0.909461,
+      "sixty_probability": 0.844058,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -33519,18 +33519,18 @@
           "start_rate": 0.293578
         },
         "current_form": {
-          "points_per_90": 7.964602,
-          "recent_3_points": 6.666667,
-          "recent_3_minutes": 75.333333,
+          "points_per_90": 8.313253,
+          "recent_3_points": 7.666667,
+          "recent_3_minutes": 83.0,
           "recent_3_xg": 0.02,
-          "recent_3_xa": 0.163333,
+          "recent_3_xa": 0.19,
           "ict_index_per_90": 3.46,
           "influence_per_90": 14.36,
           "creativity_per_90": 17.2,
           "threat_per_90": 3.0,
-          "bps_per_90": 24.391304,
-          "bonus_per_90": 0.791304,
-          "xgi_per_90": 0.148522
+          "bps_per_90": 23.347826,
+          "bonus_per_90": 0.921739,
+          "xgi_per_90": 0.157343
         },
         "current_club": {
           "points_per_90": 4.94012,
@@ -33546,30 +33546,30 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 59.492126,
+        "expected_minutes": 75.840591,
         "home_away": "home",
         "fixture_environment": 3.531
       }
     },
     {
       "rank": 6,
-      "name": "Okafor",
-      "prediction": 2.970161,
-      "price": 5.6,
-      "ownership": 0.5,
-      "position": "Midfielder",
+      "name": "Justin",
+      "prediction": 3.051115,
+      "price": 4.6,
+      "ownership": 4.0,
+      "position": "Defender",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 2.50649,
-      "prediction_p10": 0.494444,
-      "prediction_p90": 6.507143,
-      "prediction_range": 6.012698,
+      "prediction_std": 2.620231,
+      "prediction_p10": 0.398889,
+      "prediction_p90": 7.0125,
+      "prediction_range": 6.613611,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 55.502798,
-      "start_probability": 0.512005,
-      "sixty_probability": 0.505886,
+      "expected_minutes": 75.986452,
+      "start_probability": 0.918907,
+      "sixty_probability": 0.859032,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -33587,32 +33587,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 5.749832,
-          "xg_per_90": 0.295965,
-          "xa_per_90": 0.069603,
-          "goals_per_90": 0.423672,
-          "assists_per_90": 0.121049,
-          "start_rate": 0.514286
+          "points_per_90": 3.227257,
+          "xg_per_90": 0.027188,
+          "xa_per_90": 0.019509,
+          "goals_per_90": 0.051885,
+          "assists_per_90": 0.072639,
+          "start_rate": 0.296089
         },
         "current_form": {
-          "points_per_90": 7.38806,
-          "recent_3_points": 3.666667,
-          "recent_3_minutes": 44.666667,
-          "recent_3_xg": 0.21,
-          "recent_3_xa": 0.073333,
-          "ict_index_per_90": 5.335714,
-          "influence_per_90": 3.028571,
-          "creativity_per_90": 28.457143,
-          "threat_per_90": 21.928571,
-          "bps_per_90": 22.375776,
-          "bonus_per_90": 1.304348,
-          "xgi_per_90": 0.570896
+          "points_per_90": 5.487805,
+          "recent_3_points": 5.0,
+          "recent_3_minutes": 82.0,
+          "recent_3_xg": 0.176667,
+          "recent_3_xa": 0.256667,
+          "ict_index_per_90": 5.156155,
+          "influence_per_90": 22.031356,
+          "creativity_per_90": 15.593681,
+          "threat_per_90": 14.025037,
+          "bps_per_90": 25.067958,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.301511
         },
         "current_club": {
-          "points_per_90": 5.749832,
-          "xg_per_90": 0.295965,
-          "xa_per_90": 0.069603,
-          "start_rate": 0.514286
+          "points_per_90": 4.045534,
+          "xg_per_90": 0.06042,
+          "xa_per_90": 0.056743,
+          "start_rate": 0.558824
         },
         "team_attack": {
           "xg_for_per_90": 1.651,
@@ -33622,13 +33622,89 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 55.502798,
+        "expected_minutes": 75.986452,
         "home_away": "home",
         "fixture_environment": 3.531
       }
     },
     {
       "rank": 7,
+      "name": "Bogle",
+      "prediction": 2.926464,
+      "price": 5.0,
+      "ownership": 13.5,
+      "position": "Defender",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 2.279192,
+      "prediction_p10": 0.712088,
+      "prediction_p90": 6.0,
+      "prediction_range": 5.287912,
+      "confidence": "low",
+      "fixture_difficulty": 5,
+      "expected_minutes": 77.741841,
+      "start_probability": 0.838669,
+      "sixty_probability": 0.861668,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 2.658582,
+          "xg_per_90": 0.059468,
+          "xa_per_90": 0.05541,
+          "goals_per_90": 0.083955,
+          "assists_per_90": 0.11194,
+          "start_rate": 0.554545
+        },
+        "current_form": {
+          "points_per_90": 4.333333,
+          "recent_3_points": 4.333333,
+          "recent_3_minutes": 90.0,
+          "recent_3_xg": 0.073333,
+          "recent_3_xa": 0.05,
+          "ict_index_per_90": 4.66,
+          "influence_per_90": 16.28,
+          "creativity_per_90": 14.5,
+          "threat_per_90": 15.8,
+          "bps_per_90": 24.6,
+          "bonus_per_90": 0.2,
+          "xgi_per_90": 0.198
+        },
+        "current_club": {
+          "points_per_90": 3.013699,
+          "xg_per_90": 0.070205,
+          "xa_per_90": 0.097603,
+          "start_rate": 0.833333
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 77.741841,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 8,
       "name": "Guéhi",
       "prediction": 2.90055,
       "price": 5.8,
@@ -33700,82 +33776,6 @@
         },
         "expected_minutes": 56.649406,
         "home_away": "away",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 8,
-      "name": "Bogle",
-      "prediction": 2.88616,
-      "price": 5.0,
-      "ownership": 13.4,
-      "position": "Defender",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 2.679952,
-      "prediction_p10": 0.370833,
-      "prediction_p90": 6.803333,
-      "prediction_range": 6.4325,
-      "confidence": "low",
-      "fixture_difficulty": 5,
-      "expected_minutes": 67.34004,
-      "start_probability": 0.702012,
-      "sixty_probability": 0.676072,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 2.658582,
-          "xg_per_90": 0.059468,
-          "xa_per_90": 0.05541,
-          "goals_per_90": 0.083955,
-          "assists_per_90": 0.11194,
-          "start_rate": 0.554545
-        },
-        "current_form": {
-          "points_per_90": 5.176991,
-          "recent_3_points": 4.333333,
-          "recent_3_minutes": 75.333333,
-          "recent_3_xg": 0.06,
-          "recent_3_xa": 0.033333,
-          "ict_index_per_90": 4.66,
-          "influence_per_90": 16.28,
-          "creativity_per_90": 14.5,
-          "threat_per_90": 15.8,
-          "bps_per_90": 27.26087,
-          "bonus_per_90": 0.2,
-          "xgi_per_90": 0.199507
-        },
-        "current_club": {
-          "points_per_90": 3.013699,
-          "xg_per_90": 0.070205,
-          "xa_per_90": 0.097603,
-          "start_rate": 0.833333
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 67.34004,
-        "home_away": "home",
         "fixture_environment": 3.531
       }
     },
@@ -33857,23 +33857,23 @@
     },
     {
       "rank": 10,
-      "name": "Trafford",
-      "prediction": 2.850275,
-      "price": 5.3,
-      "ownership": 12.3,
-      "position": "Goalkeeper",
+      "name": "Okafor",
+      "prediction": 2.841012,
+      "price": 5.6,
+      "ownership": 0.5,
+      "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 2.419132,
-      "prediction_p10": 0.354762,
-      "prediction_p90": 6.715584,
-      "prediction_range": 6.360823,
+      "prediction_std": 2.446008,
+      "prediction_p10": 0.333333,
+      "prediction_p90": 6.5,
+      "prediction_range": 6.166667,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 58.313519,
-      "start_probability": 0.611966,
-      "sixty_probability": 0.627302,
+      "expected_minutes": 39.51909,
+      "start_probability": 0.461002,
+      "sixty_probability": 0.427589,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -33891,32 +33891,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 2.6,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.001333,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.0,
-          "start_rate": 0.29703
+          "points_per_90": 5.749832,
+          "xg_per_90": 0.295965,
+          "xa_per_90": 0.069603,
+          "goals_per_90": 0.423672,
+          "assists_per_90": 0.121049,
+          "start_rate": 0.514286
         },
         "current_form": {
-          "points_per_90": 3.584071,
-          "recent_3_points": 3.0,
-          "recent_3_minutes": 75.333333,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 2.52,
-          "influence_per_90": 25.28,
-          "creativity_per_90": 0.0,
-          "threat_per_90": 0.0,
-          "bps_per_90": 23.965217,
-          "bonus_per_90": 0.6,
-          "xgi_per_90": 0.0
+          "points_per_90": 6.305732,
+          "recent_3_points": 3.666667,
+          "recent_3_minutes": 52.333333,
+          "recent_3_xg": 0.17,
+          "recent_3_xa": 0.083333,
+          "ict_index_per_90": 5.335714,
+          "influence_per_90": 3.028571,
+          "creativity_per_90": 28.457143,
+          "threat_per_90": 21.928571,
+          "bps_per_90": 17.375776,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.435669
         },
         "current_club": {
-          "points_per_90": 3.666667,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "start_rate": 0.046875
+          "points_per_90": 5.749832,
+          "xg_per_90": 0.295965,
+          "xa_per_90": 0.069603,
+          "start_rate": 0.514286
         },
         "team_attack": {
           "xg_for_per_90": 1.651,
@@ -33926,13 +33926,89 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 58.313519,
+        "expected_minutes": 39.51909,
         "home_away": "home",
         "fixture_environment": 3.531
       }
     },
     {
       "rank": 11,
+      "name": "Elvedi",
+      "prediction": 2.784197,
+      "price": 4.6,
+      "ownership": 2.4,
+      "position": "Defender",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 2.457821,
+      "prediction_p10": 0.28381,
+      "prediction_p90": 6.31978,
+      "prediction_range": 6.035971,
+      "confidence": "low",
+      "fixture_difficulty": 5,
+      "expected_minutes": 71.853447,
+      "start_probability": 0.675764,
+      "sixty_probability": 0.671733,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 0.0,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "goals_per_90": 0.0,
+          "assists_per_90": 0.0,
+          "start_rate": 0.0
+        },
+        "current_form": {
+          "points_per_90": 6.627907,
+          "recent_3_points": 6.333333,
+          "recent_3_minutes": 86.0,
+          "recent_3_xg": 0.09,
+          "recent_3_xa": 0.006667,
+          "ict_index_per_90": 3.207692,
+          "influence_per_90": 23.627692,
+          "creativity_per_90": 1.375385,
+          "threat_per_90": 7.107692,
+          "bps_per_90": 23.661538,
+          "bonus_per_90": 0.461538,
+          "xgi_per_90": 0.082192
+        },
+        "current_club": {
+          "points_per_90": 0.0,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "start_rate": 0.0
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 71.853447,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 12,
       "name": "Anderson",
       "prediction": 2.755507,
       "price": 6.2,
@@ -34008,7 +34084,83 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "name": "Tanaka",
+      "prediction": 2.726275,
+      "price": 4.9,
+      "ownership": 0.3,
+      "position": "Midfielder",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 2.211453,
+      "prediction_p10": 0.5,
+      "prediction_p90": 6.092929,
+      "prediction_range": 5.592929,
+      "confidence": "low",
+      "fixture_difficulty": 5,
+      "expected_minutes": 62.305811,
+      "start_probability": 0.682101,
+      "sixty_probability": 0.642255,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 4.736842,
+          "xg_per_90": 0.111316,
+          "xa_per_90": 0.096316,
+          "goals_per_90": 0.157895,
+          "assists_per_90": 0.078947,
+          "start_rate": 0.333333
+        },
+        "current_form": {
+          "points_per_90": 3.87931,
+          "recent_3_points": 3.333333,
+          "recent_3_minutes": 77.333333,
+          "recent_3_xg": 0.076667,
+          "recent_3_xa": 0.023333,
+          "ict_index_per_90": 2.137798,
+          "influence_per_90": 7.43685,
+          "creativity_per_90": 11.022826,
+          "threat_per_90": 3.058954,
+          "bps_per_90": 21.263022,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.157258
+        },
+        "current_club": {
+          "points_per_90": 4.736842,
+          "xg_per_90": 0.111316,
+          "xa_per_90": 0.096316,
+          "start_rate": 0.333333
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 62.305811,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 14,
       "name": "Semenyo",
       "prediction": 2.598516,
       "price": 8.1,
@@ -34084,100 +34236,24 @@
       }
     },
     {
-      "rank": 13,
-      "name": "Justin",
-      "prediction": 2.560707,
-      "price": 4.6,
-      "ownership": 4.0,
-      "position": "Defender",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 2.369197,
-      "prediction_p10": 0.2,
-      "prediction_p90": 6.225,
-      "prediction_range": 6.025,
-      "confidence": "low",
-      "fixture_difficulty": 5,
-      "expected_minutes": 54.574257,
-      "start_probability": 0.630535,
-      "sixty_probability": 0.586157,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 3.227257,
-          "xg_per_90": 0.027188,
-          "xa_per_90": 0.019509,
-          "goals_per_90": 0.051885,
-          "assists_per_90": 0.072639,
-          "start_rate": 0.296089
-        },
-        "current_form": {
-          "points_per_90": 6.237624,
-          "recent_3_points": 4.666667,
-          "recent_3_minutes": 67.333333,
-          "recent_3_xg": 0.176667,
-          "recent_3_xa": 0.256667,
-          "ict_index_per_90": 5.156155,
-          "influence_per_90": 22.031356,
-          "creativity_per_90": 15.593681,
-          "threat_per_90": 14.025037,
-          "bps_per_90": 26.389697,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.339093
-        },
-        "current_club": {
-          "points_per_90": 4.045534,
-          "xg_per_90": 0.06042,
-          "xa_per_90": 0.056743,
-          "start_rate": 0.558824
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 54.574257,
-        "home_away": "home",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 14,
+      "rank": 15,
       "name": "Wilson",
-      "prediction": 2.474446,
+      "prediction": 2.461812,
       "price": 6.1,
       "ownership": 1.0,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 2.363724,
-      "prediction_p10": 0.2,
-      "prediction_p90": 6.1125,
-      "prediction_range": 5.9125,
+      "prediction_std": 2.328557,
+      "prediction_p10": 0.195385,
+      "prediction_p90": 5.675,
+      "prediction_range": 5.479615,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 30.997936,
-      "start_probability": 0.30857,
-      "sixty_probability": 0.309818,
+      "expected_minutes": 46.010351,
+      "start_probability": 0.523201,
+      "sixty_probability": 0.474164,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -34203,18 +34279,18 @@
           "start_rate": 0.380435
         },
         "current_form": {
-          "points_per_90": 5.294118,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 34.0,
-          "recent_3_xg": 0.056667,
-          "recent_3_xa": 0.026667,
-          "ict_index_per_90": 6.240543,
-          "influence_per_90": 25.510518,
-          "creativity_per_90": 28.776795,
-          "threat_per_90": 7.779463,
-          "bps_per_90": 27.111417,
+          "points_per_90": 5.163934,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 40.666667,
+          "recent_3_xg": 0.136667,
+          "recent_3_xa": 0.03,
+          "ict_index_per_90": 4.992435,
+          "influence_per_90": 20.408414,
+          "creativity_per_90": 23.021436,
+          "threat_per_90": 6.22357,
+          "bps_per_90": 20.789134,
           "bonus_per_90": 0.0,
-          "xgi_per_90": 0.521053
+          "xgi_per_90": 0.563287
         },
         "current_club": {
           "points_per_90": 5.603003,
@@ -34230,13 +34306,13 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 30.997936,
+        "expected_minutes": 46.010351,
         "home_away": "home",
         "fixture_environment": 3.531
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Cherki",
       "prediction": 2.434128,
       "price": 7.4,
@@ -34312,24 +34388,24 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Stach",
-      "prediction": 2.431877,
+      "prediction": 2.409312,
       "price": 5.9,
       "ownership": 1.3,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 2.115432,
-      "prediction_p10": 0.284416,
-      "prediction_p90": 5.505556,
-      "prediction_range": 5.22114,
+      "prediction_std": 2.125788,
+      "prediction_p10": 0.270455,
+      "prediction_p90": 5.633929,
+      "prediction_range": 5.363474,
       "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 26.707883,
-      "start_probability": 0.281736,
-      "sixty_probability": 0.226177,
+      "expected_minutes": 33.705622,
+      "start_probability": 0.480692,
+      "sixty_probability": 0.337641,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -34355,18 +34431,18 @@
           "start_rate": 0.777778
         },
         "current_form": {
-          "points_per_90": 43.448276,
-          "recent_3_points": 4.666667,
-          "recent_3_minutes": 9.666667,
-          "recent_3_xg": 0.06,
-          "recent_3_xa": 0.023333,
-          "ict_index_per_90": 16.160099,
-          "influence_per_90": 108.0,
-          "creativity_per_90": 6.855296,
-          "threat_per_90": 49.987685,
-          "bps_per_90": 71.434729,
-          "bonus_per_90": 4.655172,
-          "xgi_per_90": 0.521053
+          "points_per_90": 27.55102,
+          "recent_3_points": 5.0,
+          "recent_3_minutes": 16.333333,
+          "recent_3_xg": 0.073333,
+          "recent_3_xa": 0.063333,
+          "ict_index_per_90": 10.773399,
+          "influence_per_90": 72.0,
+          "creativity_per_90": 4.570197,
+          "threat_per_90": 33.325123,
+          "bps_per_90": 61.123153,
+          "bonus_per_90": 3.103448,
+          "xgi_per_90": 0.572727
         },
         "current_club": {
           "points_per_90": 5.204728,
@@ -34382,13 +34458,13 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 26.707883,
+        "expected_minutes": 33.705622,
         "home_away": "home",
         "fixture_environment": 3.531
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "O'Reilly",
       "prediction": 2.370404,
       "price": 6.1,
@@ -34464,7 +34540,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Matheus N.",
       "prediction": 2.335636,
       "price": 5.9,
@@ -34536,82 +34612,6 @@
         },
         "expected_minutes": 40.960399,
         "home_away": "away",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 19,
-      "name": "Tanaka",
-      "prediction": 2.229103,
-      "price": 4.9,
-      "ownership": 0.3,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 2.291225,
-      "prediction_p10": 0.124265,
-      "prediction_p90": 5.675,
-      "prediction_range": 5.550735,
-      "confidence": "low",
-      "fixture_difficulty": 5,
-      "expected_minutes": 60.455719,
-      "start_probability": 0.734948,
-      "sixty_probability": 0.699855,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 4.736842,
-          "xg_per_90": 0.111316,
-          "xa_per_90": 0.096316,
-          "goals_per_90": 0.157895,
-          "assists_per_90": 0.078947,
-          "start_rate": 0.333333
-        },
-        "current_form": {
-          "points_per_90": 4.132653,
-          "recent_3_points": 3.0,
-          "recent_3_minutes": 65.333333,
-          "recent_3_xg": 0.01,
-          "recent_3_xa": 0.02,
-          "ict_index_per_90": 2.137798,
-          "influence_per_90": 7.43685,
-          "creativity_per_90": 11.022826,
-          "threat_per_90": 3.058954,
-          "bps_per_90": 24.212121,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.117857
-        },
-        "current_club": {
-          "points_per_90": 4.736842,
-          "xg_per_90": 0.111316,
-          "xa_per_90": 0.096316,
-          "start_rate": 0.333333
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 60.455719,
-        "home_away": "home",
         "fixture_environment": 3.531
       }
     },
@@ -34769,10 +34769,86 @@
     },
     {
       "rank": 22,
+      "name": "Ampadu",
+      "prediction": 2.158598,
+      "price": 5.3,
+      "ownership": 0.6,
+      "position": "Midfielder",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 2.205713,
+      "prediction_p10": 0.0,
+      "prediction_p90": 5.572619,
+      "prediction_range": 5.572619,
+      "confidence": "low",
+      "fixture_difficulty": 5,
+      "expected_minutes": 60.628467,
+      "start_probability": 0.684138,
+      "sixty_probability": 0.674638,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 3.117909,
+          "xg_per_90": 0.035737,
+          "xa_per_90": 0.039384,
+          "goals_per_90": 0.018233,
+          "assists_per_90": 0.072934,
+          "start_rate": 0.185393
+        },
+        "current_form": {
+          "points_per_90": 2.5,
+          "recent_3_points": 1.666667,
+          "recent_3_minutes": 60.0,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.05,
+          "ict_index_per_90": 2.425,
+          "influence_per_90": 10.3,
+          "creativity_per_90": 11.525,
+          "threat_per_90": 2.25,
+          "bps_per_90": 14.0,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.125
+        },
+        "current_club": {
+          "points_per_90": 3.919701,
+          "xg_per_90": 0.06002,
+          "xa_per_90": 0.066145,
+          "start_rate": 0.916667
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 60.628467,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 23,
       "name": "Donnarumma",
       "prediction": 2.062408,
       "price": 5.3,
-      "ownership": 5.7,
+      "ownership": 5.6,
       "position": "Goalkeeper",
       "team": "",
       "fixture_home": "Leeds",
@@ -34844,7 +34920,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Rúben",
       "prediction": 2.039064,
       "price": 5.4,
@@ -34920,7 +34996,83 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
+      "name": "Rodon",
+      "prediction": 1.968304,
+      "price": 4.2,
+      "ownership": 0.4,
+      "position": "Defender",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 2.114288,
+      "prediction_p10": 0.0,
+      "prediction_p90": 5.22,
+      "prediction_range": 5.22,
+      "confidence": "low",
+      "fixture_difficulty": 5,
+      "expected_minutes": 54.029192,
+      "start_probability": 0.639345,
+      "sixty_probability": 0.597893,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 3.409471,
+          "xg_per_90": 0.035097,
+          "xa_per_90": 0.014039,
+          "goals_per_90": 0.050139,
+          "assists_per_90": 0.0,
+          "start_rate": 0.182857
+        },
+        "current_form": {
+          "points_per_90": 6.494845,
+          "recent_3_points": 2.333333,
+          "recent_3_minutes": 32.333333,
+          "recent_3_xg": 0.036667,
+          "recent_3_xa": 0.036667,
+          "ict_index_per_90": 1.65,
+          "influence_per_90": 3.9,
+          "creativity_per_90": 7.15,
+          "threat_per_90": 5.5,
+          "bps_per_90": 33.785714,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.204124
+        },
+        "current_club": {
+          "points_per_90": 3.365956,
+          "xg_per_90": 0.044041,
+          "xa_per_90": 0.017616,
+          "start_rate": 0.888889
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 54.029192,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 26,
       "name": "Gvardiol",
       "prediction": 1.965035,
       "price": 5.5,
@@ -34996,7 +35148,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 27,
       "name": "Enzo",
       "prediction": 1.765459,
       "price": 6.8,
@@ -35072,95 +35224,19 @@
       }
     },
     {
-      "rank": 26,
-      "name": "Nmecha",
-      "prediction": 1.754311,
-      "price": 5.2,
-      "ownership": 0.3,
-      "position": "Forward",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 1.914647,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.576786,
-      "prediction_range": 4.576786,
-      "confidence": "low",
-      "fixture_difficulty": 5,
-      "expected_minutes": 31.686408,
-      "start_probability": 0.257719,
-      "sixty_probability": 0.325126,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 6.468172,
-          "xg_per_90": 0.627413,
-          "xa_per_90": 0.095175,
-          "goals_per_90": 0.554415,
-          "assists_per_90": 0.092402,
-          "start_rate": 0.25
-        },
-        "current_form": {
-          "points_per_90": 4.615385,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 13.0,
-          "recent_3_xg": 0.173333,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 1.571332,
-          "influence_per_90": 5.625,
-          "creativity_per_90": 3.319973,
-          "threat_per_90": 11.494565,
-          "bps_per_90": 43.59375,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.883019
-        },
-        "current_club": {
-          "points_per_90": 6.468172,
-          "xg_per_90": 0.627413,
-          "xa_per_90": 0.095175,
-          "start_rate": 0.25
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 31.686408,
-        "home_away": "home",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 27,
+      "rank": 28,
       "name": "Ndiaye",
-      "prediction": 1.667408,
-      "price": 5.6,
+      "prediction": 1.678353,
+      "price": 5.5,
       "ownership": 3.7,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 1.802186,
+      "prediction_std": 1.81224,
       "prediction_p10": 0.0,
-      "prediction_p90": 4.617778,
-      "prediction_range": 4.617778,
+      "prediction_p90": 4.777778,
+      "prediction_range": 4.777778,
       "confidence": "low",
       "fixture_difficulty": 3,
       "expected_minutes": 43.612483,
@@ -35224,100 +35300,24 @@
       }
     },
     {
-      "rank": 28,
-      "name": "Ampadu",
-      "prediction": 1.644354,
-      "price": 5.3,
-      "ownership": 0.6,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 1.954686,
-      "prediction_p10": 0.0,
-      "prediction_p90": 4.303333,
-      "prediction_range": 4.303333,
-      "confidence": "low",
-      "fixture_difficulty": 5,
-      "expected_minutes": 50.331546,
-      "start_probability": 0.610222,
-      "sixty_probability": 0.536041,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 3.117909,
-          "xg_per_90": 0.035737,
-          "xa_per_90": 0.039384,
-          "goals_per_90": 0.018233,
-          "assists_per_90": 0.072934,
-          "start_rate": 0.185393
-        },
-        "current_form": {
-          "points_per_90": 2.647059,
-          "recent_3_points": 1.333333,
-          "recent_3_minutes": 45.333333,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.033333,
-          "ict_index_per_90": 2.425,
-          "influence_per_90": 10.3,
-          "creativity_per_90": 11.525,
-          "threat_per_90": 2.25,
-          "bps_per_90": 13.184783,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.128165
-        },
-        "current_club": {
-          "points_per_90": 3.919701,
-          "xg_per_90": 0.06002,
-          "xa_per_90": 0.066145,
-          "start_rate": 0.916667
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 50.331546,
-        "home_away": "home",
-        "fixture_environment": 3.531
-      }
-    },
-    {
       "rank": 29,
-      "name": "Rodon",
-      "prediction": 1.480431,
-      "price": 4.2,
-      "ownership": 0.4,
+      "name": "Gudmundsson",
+      "prediction": 1.577001,
+      "price": 4.5,
+      "ownership": 0.2,
       "position": "Defender",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 1.705699,
+      "prediction_std": 1.977716,
       "prediction_p10": 0.0,
-      "prediction_p90": 4.290476,
-      "prediction_range": 4.290476,
-      "confidence": "medium",
+      "prediction_p90": 4.059286,
+      "prediction_range": 4.059286,
+      "confidence": "low",
       "fixture_difficulty": 5,
-      "expected_minutes": 54.997018,
-      "start_probability": 0.597637,
-      "sixty_probability": 0.568799,
+      "expected_minutes": 43.68636,
+      "start_probability": 0.478278,
+      "sixty_probability": 0.424077,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -35335,32 +35335,32 @@
       },
       "model_inputs": {
         "historical_ability": {
-          "points_per_90": 3.409471,
-          "xg_per_90": 0.035097,
-          "xa_per_90": 0.014039,
-          "goals_per_90": 0.050139,
+          "points_per_90": 2.190813,
+          "xg_per_90": 0.038869,
+          "xa_per_90": 0.10212,
+          "goals_per_90": 0.0,
           "assists_per_90": 0.0,
-          "start_rate": 0.182857
+          "start_rate": 0.833333
         },
         "current_form": {
-          "points_per_90": 6.0,
-          "recent_3_points": 2.0,
-          "recent_3_minutes": 30.0,
-          "recent_3_xg": 0.036667,
-          "recent_3_xa": 0.036667,
-          "ict_index_per_90": 3.3,
-          "influence_per_90": 7.8,
-          "creativity_per_90": 14.3,
-          "threat_per_90": 11.0,
-          "bps_per_90": 29.0,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": 0.22
+          "points_per_90": 2.571429,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 35.0,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.006667,
+          "ict_index_per_90": 1.46479,
+          "influence_per_90": 6.902495,
+          "creativity_per_90": 3.858642,
+          "threat_per_90": 3.737705,
+          "bps_per_90": 21.509605,
+          "bonus_per_90": 0.5,
+          "xgi_per_90": 0.049219
         },
         "current_club": {
-          "points_per_90": 3.365956,
-          "xg_per_90": 0.044041,
-          "xa_per_90": 0.017616,
-          "start_rate": 0.888889
+          "points_per_90": 2.190813,
+          "xg_per_90": 0.038869,
+          "xa_per_90": 0.10212,
+          "start_rate": 0.833333
         },
         "team_attack": {
           "xg_for_per_90": 1.651,
@@ -35370,7 +35370,7 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 54.997018,
+        "expected_minutes": 43.68636,
         "home_away": "home",
         "fixture_environment": 3.531
       }
@@ -35378,22 +35378,22 @@
     {
       "rank": 30,
       "name": "James",
-      "prediction": 1.376052,
+      "prediction": 1.382756,
       "price": 4.9,
       "ownership": 0.1,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
       "fixture_away": "Man City",
-      "prediction_std": 1.690952,
+      "prediction_std": 1.681471,
       "prediction_p10": 0.0,
-      "prediction_p90": 4.146753,
-      "prediction_range": 4.146753,
+      "prediction_p90": 3.918182,
+      "prediction_range": 3.918182,
       "confidence": "medium",
       "fixture_difficulty": 5,
-      "expected_minutes": 15.096955,
-      "start_probability": 0.145908,
-      "sixty_probability": 0.084911,
+      "expected_minutes": 13.726997,
+      "start_probability": 0.124717,
+      "sixty_probability": 0.092031,
       "fixture_context": {
         "opponent": "Man City",
         "is_home": true,
@@ -35419,18 +35419,18 @@
           "start_rate": 0.056738
         },
         "current_form": {
-          "points_per_90": 3.214286,
-          "recent_3_points": 0.333333,
-          "recent_3_minutes": 9.333333,
+          "points_per_90": 5.142857,
+          "recent_3_points": 0.666667,
+          "recent_3_minutes": 11.666667,
           "recent_3_xg": 0.0,
           "recent_3_xa": 0.0,
-          "ict_index_per_90": 17.035714,
-          "influence_per_90": 81.964286,
-          "creativity_per_90": 18.642857,
-          "threat_per_90": 70.714286,
+          "ict_index_per_90": 11.357143,
+          "influence_per_90": 54.642857,
+          "creativity_per_90": 12.428571,
+          "threat_per_90": 47.142857,
           "bps_per_90": 64.285714,
-          "bonus_per_90": 3.214286,
-          "xgi_per_90": 1.816071
+          "bonus_per_90": 2.142857,
+          "xgi_per_90": 1.614286
         },
         "current_club": {
           "points_per_90": 3.41853,
@@ -35446,7 +35446,7 @@
           "xg_against_per_90": 1.065,
           "goals_against_per_90": 1.5
         },
-        "expected_minutes": 15.096955,
+        "expected_minutes": 13.726997,
         "home_away": "home",
         "fixture_environment": 3.531
       }
@@ -35529,6 +35529,82 @@
     },
     {
       "rank": 32,
+      "name": "Nmecha",
+      "prediction": 1.358051,
+      "price": 5.2,
+      "ownership": 0.3,
+      "position": "Forward",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 1.505006,
+      "prediction_p10": 0.11,
+      "prediction_p90": 3.01,
+      "prediction_range": 2.9,
+      "confidence": "medium",
+      "fixture_difficulty": 5,
+      "expected_minutes": 33.843156,
+      "start_probability": 0.278176,
+      "sixty_probability": 0.321818,
+      "fixture_context": {
+        "opponent": "Man City",
+        "is_home": true,
+        "team_strength": 3.0,
+        "opponent_strength": 5.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.651,
+        "team_xg_against_per90": 0.991,
+        "opponent_xg_for_per90": 1.88,
+        "opponent_xg_against_per90": 1.065,
+        "fixture_attack_mismatch": 0.586,
+        "fixture_defence_mismatch": 0.889,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 6.468172,
+          "xg_per_90": 0.627413,
+          "xa_per_90": 0.095175,
+          "goals_per_90": 0.554415,
+          "assists_per_90": 0.092402,
+          "start_rate": 0.25
+        },
+        "current_form": {
+          "points_per_90": 6.75,
+          "recent_3_points": 1.0,
+          "recent_3_minutes": 13.333333,
+          "recent_3_xg": 0.173333,
+          "recent_3_xa": 0.0,
+          "ict_index_per_90": 1.257065,
+          "influence_per_90": 4.5,
+          "creativity_per_90": 2.655978,
+          "threat_per_90": 9.195652,
+          "bps_per_90": 88.875,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": 0.866667
+        },
+        "current_club": {
+          "points_per_90": 6.468172,
+          "xg_per_90": 0.627413,
+          "xa_per_90": 0.095175,
+          "start_rate": 0.25
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.651,
+          "goals_for_per_90": 1.3
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 1.065,
+          "goals_against_per_90": 1.5
+        },
+        "expected_minutes": 33.843156,
+        "home_away": "home",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 33,
       "name": "Allan",
       "prediction": 1.184489,
       "price": 6.0,
@@ -35604,7 +35680,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "Rodrigo",
       "prediction": 1.058135,
       "price": 6.5,
@@ -35680,7 +35756,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Bijol",
       "prediction": 0.991855,
       "price": 4.8,
@@ -35756,7 +35832,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Gruev",
       "prediction": 0.947317,
       "price": 5.0,
@@ -35827,82 +35903,6 @@
           "goals_against_per_90": 1.5
         },
         "expected_minutes": 46.968765,
-        "home_away": "home",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 36,
-      "name": "Gudmundsson",
-      "prediction": 0.932441,
-      "price": 4.5,
-      "ownership": 0.2,
-      "position": "Defender",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 1.202775,
-      "prediction_p10": 0.0,
-      "prediction_p90": 2.6,
-      "prediction_range": 2.6,
-      "confidence": "medium",
-      "fixture_difficulty": 5,
-      "expected_minutes": 24.206921,
-      "start_probability": 0.218318,
-      "sixty_probability": 0.180082,
-      "fixture_context": {
-        "opponent": "Man City",
-        "is_home": true,
-        "team_strength": 3.0,
-        "opponent_strength": 5.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.651,
-        "team_xg_against_per90": 0.991,
-        "opponent_xg_for_per90": 1.88,
-        "opponent_xg_against_per90": 1.065,
-        "fixture_attack_mismatch": 0.586,
-        "fixture_defence_mismatch": 0.889,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 2.190813,
-          "xg_per_90": 0.038869,
-          "xa_per_90": 0.10212,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.0,
-          "start_rate": 0.833333
-        },
-        "current_form": {
-          "points_per_90": 2.608696,
-          "recent_3_points": 0.666667,
-          "recent_3_minutes": 23.0,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.006667,
-          "ict_index_per_90": 1.46479,
-          "influence_per_90": 6.902495,
-          "creativity_per_90": 3.858642,
-          "threat_per_90": 3.737705,
-          "bps_per_90": 22.464006,
-          "bonus_per_90": 0.5,
-          "xgi_per_90": 0.057273
-        },
-        "current_club": {
-          "points_per_90": 2.190813,
-          "xg_per_90": 0.038869,
-          "xa_per_90": 0.10212,
-          "start_rate": 0.833333
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.651,
-          "goals_for_per_90": 1.3
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 1.065,
-          "goals_against_per_90": 1.5
-        },
-        "expected_minutes": 24.206921,
         "home_away": "home",
         "fixture_environment": 3.531
       }
@@ -37429,82 +37429,6 @@
     },
     {
       "rank": 57,
-      "name": "Samba",
-      "prediction": 0.04895,
-      "price": 4.4,
-      "ownership": 0.0,
-      "position": "Midfielder",
-      "team": "",
-      "fixture_home": "Leeds",
-      "fixture_away": "Man City",
-      "prediction_std": 0.009885,
-      "prediction_p10": 0.037404,
-      "prediction_p90": 0.061081,
-      "prediction_range": 0.023678,
-      "confidence": "high",
-      "fixture_difficulty": 3,
-      "expected_minutes": 1.022375,
-      "start_probability": 0.001977,
-      "sixty_probability": 0.008525,
-      "fixture_context": {
-        "opponent": "Leeds",
-        "is_home": false,
-        "team_strength": 5.0,
-        "opponent_strength": 3.0,
-        "home_elo": null,
-        "away_elo": null,
-        "team_xg_for_per90": 1.88,
-        "team_xg_against_per90": 1.065,
-        "opponent_xg_for_per90": 1.651,
-        "opponent_xg_against_per90": 0.991,
-        "fixture_attack_mismatch": 0.889,
-        "fixture_defence_mismatch": 0.586,
-        "fixture_xg_environment": 3.531
-      },
-      "model_inputs": {
-        "historical_ability": {
-          "points_per_90": 0.0,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "goals_per_90": 0.0,
-          "assists_per_90": 0.0,
-          "start_rate": 0.0
-        },
-        "current_form": {
-          "points_per_90": null,
-          "recent_3_points": 0.0,
-          "recent_3_minutes": 0.0,
-          "recent_3_xg": 0.0,
-          "recent_3_xa": 0.0,
-          "ict_index_per_90": 0.0,
-          "influence_per_90": 0.0,
-          "creativity_per_90": 0.0,
-          "threat_per_90": 0.0,
-          "bps_per_90": 0.0,
-          "bonus_per_90": 0.0,
-          "xgi_per_90": null
-        },
-        "current_club": {
-          "points_per_90": 0.0,
-          "xg_per_90": 0.0,
-          "xa_per_90": 0.0,
-          "start_rate": 0.0
-        },
-        "team_attack": {
-          "xg_for_per_90": 1.88,
-          "goals_for_per_90": 1.5
-        },
-        "opponent_defence": {
-          "xg_against_per_90": 0.991,
-          "goals_against_per_90": 0.8
-        },
-        "expected_minutes": 1.022375,
-        "home_away": "away",
-        "fixture_environment": 3.531
-      }
-    },
-    {
-      "rank": 58,
       "name": "Mills",
       "prediction": 0.04016,
       "price": 4.5,
@@ -37580,7 +37504,7 @@
       }
     },
     {
-      "rank": 59,
+      "rank": 58,
       "name": "Phillips",
       "prediction": 0.038629,
       "price": 5.0,
@@ -37656,11 +37580,87 @@
       }
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "McAidoo",
       "prediction": 0.025456,
       "price": 4.3,
       "ownership": 0.1,
+      "position": "Midfielder",
+      "team": "",
+      "fixture_home": "Leeds",
+      "fixture_away": "Man City",
+      "prediction_std": 0.00796,
+      "prediction_p10": 0.016031,
+      "prediction_p90": 0.035829,
+      "prediction_range": 0.019799,
+      "confidence": "high",
+      "fixture_difficulty": 3,
+      "expected_minutes": 1.022375,
+      "start_probability": 0.001977,
+      "sixty_probability": 0.008525,
+      "fixture_context": {
+        "opponent": "Leeds",
+        "is_home": false,
+        "team_strength": 5.0,
+        "opponent_strength": 3.0,
+        "home_elo": null,
+        "away_elo": null,
+        "team_xg_for_per90": 1.88,
+        "team_xg_against_per90": 1.065,
+        "opponent_xg_for_per90": 1.651,
+        "opponent_xg_against_per90": 0.991,
+        "fixture_attack_mismatch": 0.889,
+        "fixture_defence_mismatch": 0.586,
+        "fixture_xg_environment": 3.531
+      },
+      "model_inputs": {
+        "historical_ability": {
+          "points_per_90": 0.0,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "goals_per_90": 0.0,
+          "assists_per_90": 0.0,
+          "start_rate": 0.0
+        },
+        "current_form": {
+          "points_per_90": null,
+          "recent_3_points": 0.0,
+          "recent_3_minutes": 0.0,
+          "recent_3_xg": 0.0,
+          "recent_3_xa": 0.0,
+          "ict_index_per_90": 0.0,
+          "influence_per_90": 0.0,
+          "creativity_per_90": 0.0,
+          "threat_per_90": 0.0,
+          "bps_per_90": 0.0,
+          "bonus_per_90": 0.0,
+          "xgi_per_90": null
+        },
+        "current_club": {
+          "points_per_90": 0.0,
+          "xg_per_90": 0.0,
+          "xa_per_90": 0.0,
+          "start_rate": 0.0
+        },
+        "team_attack": {
+          "xg_for_per_90": 1.88,
+          "goals_for_per_90": 1.5
+        },
+        "opponent_defence": {
+          "xg_against_per_90": 0.991,
+          "goals_against_per_90": 0.8
+        },
+        "expected_minutes": 1.022375,
+        "home_away": "away",
+        "fixture_environment": 3.531
+      }
+    },
+    {
+      "rank": 60,
+      "name": "Samba",
+      "prediction": 0.025456,
+      "price": 4.3,
+      "ownership": 0.0,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Leeds",
@@ -38268,7 +38268,7 @@
       "name": "Barnes",
       "prediction": 3.351733,
       "price": 6.8,
-      "ownership": 31.3,
+      "ownership": 31.4,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Man Utd",
@@ -39332,7 +39332,7 @@
       "name": "Burn",
       "prediction": 2.32868,
       "price": 4.8,
-      "ownership": 0.8,
+      "ownership": 0.7,
       "position": "Defender",
       "team": "",
       "fixture_home": "Man Utd",
@@ -43662,17 +43662,17 @@
     {
       "rank": 3,
       "name": "Belloumi",
-      "prediction": 3.285638,
-      "price": 5.0,
+      "prediction": 3.22669,
+      "price": 4.9,
       "ownership": 5.7,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Nott'm Forest",
       "fixture_away": "Hull City",
-      "prediction_std": 2.485488,
-      "prediction_p10": 0.666667,
+      "prediction_std": 2.521339,
+      "prediction_p10": 0.5,
       "prediction_p90": 7.105385,
-      "prediction_range": 6.438718,
+      "prediction_range": 6.605385,
       "confidence": "low",
       "fixture_difficulty": 2,
       "expected_minutes": 42.390312,
@@ -43890,17 +43890,17 @@
     {
       "rank": 6,
       "name": "Delap",
-      "prediction": 2.997659,
-      "price": 5.3,
+      "prediction": 2.99211,
+      "price": 5.4,
       "ownership": 2.9,
       "position": "Forward",
       "team": "",
       "fixture_home": "Nott'm Forest",
       "fixture_away": "Hull City",
-      "prediction_std": 2.722558,
-      "prediction_p10": 0.5,
+      "prediction_std": 2.68717,
+      "prediction_p10": 0.540909,
       "prediction_p90": 7.172222,
-      "prediction_range": 6.672222,
+      "prediction_range": 6.631313,
       "confidence": "low",
       "fixture_difficulty": 3,
       "expected_minutes": 64.972988,
@@ -45714,14 +45714,14 @@
     {
       "rank": 30,
       "name": "Muñoz",
-      "prediction": 1.142137,
-      "price": 5.2,
+      "prediction": 1.148816,
+      "price": 5.1,
       "ownership": 3.2,
       "position": "Defender",
       "team": "",
       "fixture_home": "Nott'm Forest",
       "fixture_away": "Hull City",
-      "prediction_std": 1.522128,
+      "prediction_std": 1.517214,
       "prediction_p10": 0.0,
       "prediction_p90": 3.429464,
       "prediction_range": 3.429464,
@@ -49286,14 +49286,14 @@
     {
       "rank": 2,
       "name": "Wirtz",
-      "prediction": 4.227219,
-      "price": 8.1,
+      "prediction": 4.215156,
+      "price": 8.2,
       "ownership": 39.2,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Sunderland",
       "fixture_away": "Liverpool",
-      "prediction_std": 3.34048,
+      "prediction_std": 3.332299,
       "prediction_p10": 0.598824,
       "prediction_p90": 9.0,
       "prediction_range": 8.401176,
@@ -49668,7 +49668,7 @@
       "name": "Jacquet",
       "prediction": 3.264634,
       "price": 5.4,
-      "ownership": 12.2,
+      "ownership": 12.3,
       "position": "Defender",
       "team": "",
       "fixture_home": "Sunderland",
@@ -50580,7 +50580,7 @@
       "name": "Araujo",
       "prediction": 1.832186,
       "price": 5.5,
-      "ownership": 4.8,
+      "ownership": 4.9,
       "position": "Defender",
       "team": "",
       "fixture_home": "Sunderland",
@@ -51642,17 +51642,17 @@
     {
       "rank": 33,
       "name": "Fofana",
-      "prediction": 1.012201,
-      "price": 5.3,
+      "prediction": 0.967919,
+      "price": 5.2,
       "ownership": 0.0,
       "position": "Midfielder",
       "team": "",
       "fixture_home": "Sunderland",
       "fixture_away": "Liverpool",
-      "prediction_std": 1.373454,
+      "prediction_std": 1.351895,
       "prediction_p10": 0.0,
-      "prediction_p90": 3.1125,
-      "prediction_range": 3.1125,
+      "prediction_p90": 3.092929,
+      "prediction_range": 3.092929,
       "confidence": "medium",
       "fixture_difficulty": 4,
       "expected_minutes": 3.954786,
